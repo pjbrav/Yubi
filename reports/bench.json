@@ -1,0 +1,25 @@
+{
+  "env": {
+    "python": "3.11.9",
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "system": "Linux"
+  },
+  "matching_engine": {
+    "ops": 200000,
+    "seconds": 2.570100524000054,
+    "ops_per_sec": 77817.96787026989,
+    "fills": 67076,
+    "mean_ns_per_op": 12850.50262000027
+  },
+  "agent_latency": {
+    "decisions": 6000,
+    "p50_us": 32.637,
+    "p90_us": 43.901,
+    "p99_us": 107.808,
+    "p999_us": 343.262,
+    "max_us": 751.734,
+    "sim_steps_per_sec": 10335.228279638433,
+    "violations": 0
+  }
+}

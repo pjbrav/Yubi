@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-mm"
+version = "1.0.0"
+description = "Adversarially-robust market-making agent with deterministic exchange simulator"
+requires-python = "==3.11.*"
+# Zero runtime dependencies: the agent, exchange, simulator and reports are
+# pure standard library. Nothing to resolve, nothing to break, no supply chain.
+dependencies = []
+
+[project.optional-dependencies]
+# Exact pins; the hash-locked closure lives in requirements-dev.lock
+dev = ["pytest==8.3.4", "hypothesis==6.122.3"]
+
+[project.scripts]
+aegis-mm = "mm.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q -p no:cacheprovider"

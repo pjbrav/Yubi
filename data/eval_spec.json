@@ -1,0 +1,87 @@
+{
+  "description": "Default (time-boxed) evaluation spec used by `make run`: sized to finish well inside the 3-minute budget on 2 CPU cores. data/eval_spec_full.json has ~1.6x the seeds for tighter confidence intervals. Scenarios are parameter *distributions*; every seed draws fresh environment parameters. Out-of-sample seeds (10001+) are disjoint from development seeds (1-8) and draw from much wider ranges.",
+  "n_steps": 3000,
+  "suites": [
+    {
+      "name": "in_sample",
+      "mode": "isolated",
+      "scenarios": [
+        "calm",
+        "volatile",
+        "toxic",
+        "jumpy",
+        "trending",
+        "flash_crash",
+        "regime_switch"
+      ],
+      "seeds": [
+        1,
+        6
+      ],
+      "strategies": [
+        "aegis",
+        "naive",
+        "avellaneda"
+      ]
+    },
+    {
+      "name": "out_of_sample",
+      "mode": "isolated",
+      "scenarios": [
+        "random"
+      ],
+      "seeds": [
+        10001,
+        10040
+      ],
+      "strategies": [
+        "aegis",
+        "naive",
+        "avellaneda"
+      ]
+    },
+    {
+      "name": "ablation",
+      "mode": "isolated",
+      "scenarios": [
+        "toxic",
+        "jumpy",
+        "trending",
+        "random"
+      ],
+      "seeds": [
+        20001,
+        20006
+      ],
+      "strategies": [
+        "aegis",
+        "aegis_no_toxicity",
+        "aegis_no_alpha",
+        "aegis_no_join"
+      ]
+    },
+    {
+      "name": "head_to_head",
+      "mode": "head_to_head",
+      "scenarios": [
+        "calm",
+        "volatile",
+        "toxic",
+        "jumpy",
+        "trending",
+        "flash_crash",
+        "regime_switch",
+        "random"
+      ],
+      "seeds": [
+        30001,
+        30004
+      ],
+      "strategies": [
+        "aegis",
+        "naive",
+        "avellaneda"
+      ]
+    }
+  ]
+}

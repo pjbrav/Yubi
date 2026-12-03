@@ -1,0 +1,43 @@
+IMAGE ?= aegis-mm:1.0.0
+REPORTS := $(CURDIR)/reports
+
+.PHONY: run run-docker run-local build docker-run test eval eval-full bench local-install clean
+
+## One command: tests + full evaluation + benchmarks.
+## Uses the pinned container when Docker is reachable, otherwise the
+## hash-locked local virtualenv (same scripts/run_all.sh either way).
+run:
+	sh scripts/run.sh
+
+run-docker:
+	MM_MODE=docker sh scripts/run.sh
+
+run-local:
+	MM_MODE=local sh scripts/run.sh
+
+build:
+	docker build -t $(IMAGE) .
+
+docker-run:
+	mkdir -p "$(REPORTS)" && chmod a+rwx "$(REPORTS)"
+	docker run --rm -v "$(REPORTS):/app/reports" $(IMAGE)
+
+## Local (no Docker) workflow - Python 3.11, hash-locked dev deps
+local-install:
+	python3.11 -m venv .venv
+	.venv/bin/pip install --require-hashes --no-deps -r requirements-dev.lock
+
+test:
+	PYTHONPATH=src python -m pytest
+
+eval:
+	PYTHONPATH=src python -m mm eval --out reports
+
+eval-full:
+	PYTHONPATH=src python -m mm eval --spec data/eval_spec_full.json --out reports/full
+
+bench:
+	PYTHONPATH=src python -m mm bench --out reports
+
+clean:
+	rm -rf .pytest_cache .hypothesis **/__pycache__

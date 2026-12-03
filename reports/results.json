@@ -1,0 +1,1511 @@
+{
+  "suites": {
+    "in_sample": {
+      "mode": "isolated",
+      "summary": {
+        "calm": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 11772.054615677314,
+            "pnl_ci95": 1816.7612368904613,
+            "sharpe_mean": 25.784427249103533,
+            "max_dd_mean": 174.16666666666666,
+            "edge_per_lot": 1.9398783903776693,
+            "toxic_share": 0.002180763792314644,
+            "volume_mean": 6221.5,
+            "max_abs_inv": 37,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 58.3145,
+            "latency_p99_us": 4378.86,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 6,
+            "pnl_mean": 8673.221132828512,
+            "pnl_ci95": 2964.9203819198574,
+            "sharpe_mean": 6.0480499225918365,
+            "max_dd_mean": 1201.6666666666667,
+            "edge_per_lot": 1.7526315611683005,
+            "toxic_share": 0.0049604504202380795,
+            "volume_mean": 5012.5,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 6,
+            "pnl_mean": 7831.466682867661,
+            "pnl_ci95": 1652.4310854004545,
+            "sharpe_mean": 20.690494877903053,
+            "max_dd_mean": 158.91666666666666,
+            "edge_per_lot": 1.9249621317454881,
+            "toxic_share": 0.0032240311719512263,
+            "volume_mean": 3993.3333333333335,
+            "max_abs_inv": 54,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "volatile": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 17097.438419832917,
+            "pnl_ci95": 5233.2976157316125,
+            "sharpe_mean": 9.082027959285348,
+            "max_dd_mean": 791.25,
+            "edge_per_lot": 2.4209003010143237,
+            "toxic_share": 0.1719324918877977,
+            "volume_mean": 7066.166666666667,
+            "max_abs_inv": 43,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 59.27266666666666,
+            "latency_p99_us": 2088.602,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 6,
+            "pnl_mean": 5652.844184189405,
+            "pnl_ci95": 9413.856514370586,
+            "sharpe_mean": 0.7243240955617366,
+            "max_dd_mean": 7782.916666666667,
+            "edge_per_lot": 0.25822069843336953,
+            "toxic_share": 0.33421270218530674,
+            "volume_mean": 9649.0,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.6666666666666666,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 6,
+            "pnl_mean": 4027.6392310721494,
+            "pnl_ci95": 1631.0506439347137,
+            "sharpe_mean": 6.438944530279659,
+            "max_dd_mean": 794.0,
+            "edge_per_lot": 0.7551767260857213,
+            "toxic_share": 0.29016998527635235,
+            "volume_mean": 5633.833333333333,
+            "max_abs_inv": 54,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "toxic": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 12271.029047258102,
+            "pnl_ci95": 1485.5205594571332,
+            "sharpe_mean": 10.32303938238377,
+            "max_dd_mean": 542.4166666666666,
+            "edge_per_lot": 1.9460359779533816,
+            "toxic_share": 0.1084424395239292,
+            "volume_mean": 6215.166666666667,
+            "max_abs_inv": 49,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 56.66716666666667,
+            "latency_p99_us": 1022.859,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 6,
+            "pnl_mean": 5460.049821089856,
+            "pnl_ci95": 7398.969732671225,
+            "sharpe_mean": 1.4125760136902945,
+            "max_dd_mean": 4129.416666666667,
+            "edge_per_lot": 0.736358624678152,
+            "toxic_share": 0.20685037865049125,
+            "volume_mean": 7379.833333333333,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.6666666666666666,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 6,
+            "pnl_mean": 6341.085539329523,
+            "pnl_ci95": 1170.1831483290796,
+            "sharpe_mean": 8.47708388287334,
+            "max_dd_mean": 567.25,
+            "edge_per_lot": 1.2340652359956372,
+            "toxic_share": 0.1575218527793177,
+            "volume_mean": 5195.333333333333,
+            "max_abs_inv": 77,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "jumpy": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 5891.123929089287,
+            "pnl_ci95": 3444.6163117535857,
+            "sharpe_mean": 2.2132278438277946,
+            "max_dd_mean": 2047.5,
+            "edge_per_lot": 1.1052536128006412,
+            "toxic_share": 0.06405630593810559,
+            "volume_mean": 4168.666666666667,
+            "max_abs_inv": 37,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 57.53816666666666,
+            "latency_p99_us": 10537.228,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 6,
+            "pnl_mean": -3440.709348269971,
+            "pnl_ci95": 13702.101684048679,
+            "sharpe_mean": -0.26224634839295624,
+            "max_dd_mean": 16551.916666666668,
+            "edge_per_lot": -0.28100987616756373,
+            "toxic_share": 0.1554315159461271,
+            "volume_mean": 6132.0,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.5,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 6,
+            "pnl_mean": 3500.819764714064,
+            "pnl_ci95": 1842.3845092441923,
+            "sharpe_mean": 2.3214141984309813,
+            "max_dd_mean": 768.1666666666666,
+            "edge_per_lot": 0.9961438124547034,
+            "toxic_share": 0.12337813749044645,
+            "volume_mean": 2948.5,
+            "max_abs_inv": 34,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "trending": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 16933.413601456898,
+            "pnl_ci95": 3368.794441400989,
+            "sharpe_mean": 12.768117535631598,
+            "max_dd_mean": 686.5833333333334,
+            "edge_per_lot": 2.0569889301759283,
+            "toxic_share": 0.018877523774496637,
+            "volume_mean": 6029.666666666667,
+            "max_abs_inv": 53,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 58.84433333333334,
+            "latency_p99_us": 4024.354,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 6,
+            "pnl_mean": -18385.60465302524,
+            "pnl_ci95": 9812.369501212454,
+            "sharpe_mean": -2.750434112788559,
+            "max_dd_mean": 20771.166666666668,
+            "edge_per_lot": 1.3665244312066491,
+            "toxic_share": 0.044150143357730716,
+            "volume_mean": 6486.666666666667,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 6,
+            "pnl_mean": 6577.721306965122,
+            "pnl_ci95": 987.3531041986056,
+            "sharpe_mean": 9.869958599773332,
+            "max_dd_mean": 539.75,
+            "edge_per_lot": 1.6033482261332985,
+            "toxic_share": 0.03585507941786209,
+            "volume_mean": 4700.5,
+            "max_abs_inv": 65,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "flash_crash": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 22787.809111709324,
+            "pnl_ci95": 3815.9310983461196,
+            "sharpe_mean": 5.643680062094105,
+            "max_dd_mean": 466.25,
+            "edge_per_lot": 2.8860928053097177,
+            "toxic_share": 0.018831816067397974,
+            "volume_mean": 7303.666666666667,
+            "max_abs_inv": 53,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 59.16133333333334,
+            "latency_p99_us": 963.854,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 6,
+            "pnl_mean": 7943.472260703839,
+            "pnl_ci95": 5966.589487566387,
+            "sharpe_mean": 1.8352177854232217,
+            "max_dd_mean": 5366.166666666667,
+            "edge_per_lot": 1.2580159885168893,
+            "toxic_share": 0.07902503354441465,
+            "volume_mean": 7979.5,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 6,
+            "pnl_mean": 9227.557934998918,
+            "pnl_ci95": 966.6866302151535,
+            "sharpe_mean": 8.489419881306064,
+            "max_dd_mean": 403.5833333333333,
+            "edge_per_lot": 1.7373588422940998,
+            "toxic_share": 0.09438115772133066,
+            "volume_mean": 5201.666666666667,
+            "max_abs_inv": 92,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "regime_switch": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 12704.877431508838,
+            "pnl_ci95": 1678.4673073678582,
+            "sharpe_mean": 12.677839942154362,
+            "max_dd_mean": 437.0833333333333,
+            "edge_per_lot": 2.0773563245608466,
+            "toxic_share": 0.03144128977849881,
+            "volume_mean": 5956.5,
+            "max_abs_inv": 45,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 57.83733333333333,
+            "latency_p99_us": 594.484,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 6,
+            "pnl_mean": 7728.33796996663,
+            "pnl_ci95": 4437.421504769981,
+            "sharpe_mean": 1.8343682703500759,
+            "max_dd_mean": 3179.0833333333335,
+            "edge_per_lot": 1.0852074411094768,
+            "toxic_share": 0.08775839166084844,
+            "volume_mean": 6151.833333333333,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 6,
+            "pnl_mean": 6167.562681399118,
+            "pnl_ci95": 947.5803995673011,
+            "sharpe_mean": 10.024998817398325,
+            "max_dd_mean": 420.6666666666667,
+            "edge_per_lot": 1.4427996583282408,
+            "toxic_share": 0.06478957772231597,
+            "volume_mean": 4293.166666666667,
+            "max_abs_inv": 79,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        }
+      },
+      "paired_vs_aegis": {
+        "avellaneda": {
+          "calm": {
+            "mean_diff": 3940.5879328096526,
+            "ci95": 789.7468402823728,
+            "t_stat": 12.812338270272505,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "volatile": {
+            "mean_diff": 13069.799188760766,
+            "ci95": 4034.537437216731,
+            "t_stat": 8.318220633447032,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "toxic": {
+            "mean_diff": 5929.943507928579,
+            "ci95": 1688.7728234343795,
+            "t_stat": 9.016429574333051,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "jumpy": {
+            "mean_diff": 2390.304164375222,
+            "ci95": 4816.001502332281,
+            "t_stat": 1.2744471330265563,
+            "win_rate": 0.6666666666666666,
+            "n": 6
+          },
+          "trending": {
+            "mean_diff": 10355.692294491777,
+            "ci95": 3880.9392136868123,
+            "t_stat": 6.851687820236745,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "flash_crash": {
+            "mean_diff": 13560.251176710402,
+            "ci95": 3253.1648962722693,
+            "t_stat": 10.703280990152347,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "regime_switch": {
+            "mean_diff": 6537.314750109718,
+            "ci95": 1651.549514662832,
+            "t_stat": 10.163962800744512,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "__pooled__": {
+            "mean_diff": 7969.127573598017,
+            "ci95": 1557.1258666821166,
+            "t_stat": 10.335693114919804,
+            "win_rate": 0.9523809523809523,
+            "n": 42
+          }
+        },
+        "naive": {
+          "calm": {
+            "mean_diff": 3098.833482848802,
+            "ci95": 2406.302233816209,
+            "t_stat": 3.306765027916968,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "volatile": {
+            "mean_diff": 11444.594235643512,
+            "ci95": 11068.208219347413,
+            "t_stat": 2.6550845107236856,
+            "win_rate": 0.8333333333333334,
+            "n": 6
+          },
+          "toxic": {
+            "mean_diff": 6810.979226168245,
+            "ci95": 8429.912012739562,
+            "t_stat": 2.074635400710785,
+            "win_rate": 0.8333333333333334,
+            "n": 6
+          },
+          "jumpy": {
+            "mean_diff": 9331.833277359257,
+            "ci95": 16758.541089592993,
+            "t_stat": 1.4298353593104167,
+            "win_rate": 0.6666666666666666,
+            "n": 6
+          },
+          "trending": {
+            "mean_diff": 35319.01825448214,
+            "ci95": 13013.494511647792,
+            "t_stat": 6.968991907716729,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "flash_crash": {
+            "mean_diff": 14844.33685100548,
+            "ci95": 5900.826795252382,
+            "t_stat": 6.459563978242135,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "regime_switch": {
+            "mean_diff": 4976.539461542206,
+            "ci95": 5899.751282685242,
+            "t_stat": 2.1659529532945263,
+            "win_rate": 0.6666666666666666,
+            "n": 6
+          },
+          "__pooled__": {
+            "mean_diff": 12260.876398435663,
+            "ci95": 4230.996028140579,
+            "t_stat": 5.85236551378239,
+            "win_rate": 0.8571428571428571,
+            "n": 42
+          }
+        }
+      }
+    },
+    "out_of_sample": {
+      "mode": "isolated",
+      "summary": {
+        "random": {
+          "aegis": {
+            "n": 40,
+            "pnl_mean": 30417.6496216639,
+            "pnl_ci95": 6787.460623246577,
+            "sharpe_mean": 10.525558928930348,
+            "max_dd_mean": 1957.95,
+            "edge_per_lot": 2.895205719620635,
+            "toxic_share": 0.06675058704104916,
+            "volume_mean": 9791.825,
+            "max_abs_inv": 98,
+            "limit": 100,
+            "win_frac_positive": 0.95,
+            "latency_p50_us": 62.583074999999994,
+            "latency_p99_us": 5458.476,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 40,
+            "pnl_mean": 12035.074166252587,
+            "pnl_ci95": 6186.554934606824,
+            "sharpe_mean": 2.519593064873323,
+            "max_dd_mean": 10528.475,
+            "edge_per_lot": 0.8636292013749326,
+            "toxic_share": 0.14046010114741178,
+            "volume_mean": 12012.525,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.775,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 40,
+            "pnl_mean": 13031.960748671932,
+            "pnl_ci95": 4227.365575603737,
+            "sharpe_mean": 9.895219258175048,
+            "max_dd_mean": 764.075,
+            "edge_per_lot": 1.3097492749755997,
+            "toxic_share": 0.14295521901871938,
+            "volume_mean": 7069.15,
+            "max_abs_inv": 65,
+            "limit": 100,
+            "win_frac_positive": 0.9,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        }
+      },
+      "paired_vs_aegis": {
+        "avellaneda": {
+          "random": {
+            "mean_diff": 17385.688872991966,
+            "ci95": 4282.23930557339,
+            "t_stat": 8.212026564327617,
+            "win_rate": 0.95,
+            "n": 40
+          },
+          "__pooled__": {
+            "mean_diff": 17385.688872991966,
+            "ci95": 4282.23930557339,
+            "t_stat": 8.212026564327617,
+            "win_rate": 0.95,
+            "n": 40
+          }
+        },
+        "naive": {
+          "random": {
+            "mean_diff": 18382.575455411312,
+            "ci95": 6464.570396702139,
+            "t_stat": 5.751697853965274,
+            "win_rate": 0.925,
+            "n": 40
+          },
+          "__pooled__": {
+            "mean_diff": 18382.575455411312,
+            "ci95": 6464.570396702139,
+            "t_stat": 5.751697853965274,
+            "win_rate": 0.925,
+            "n": 40
+          }
+        }
+      }
+    },
+    "ablation": {
+      "mode": "isolated",
+      "summary": {
+        "toxic": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 11274.340123234817,
+            "pnl_ci95": 1257.1533851478127,
+            "sharpe_mean": 9.381107166651729,
+            "max_dd_mean": 561.25,
+            "edge_per_lot": 1.91021859279332,
+            "toxic_share": 0.08288117406499837,
+            "volume_mean": 6070.5,
+            "max_abs_inv": 53,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 58.0665,
+            "latency_p99_us": 773.421,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_toxicity": {
+            "n": 6,
+            "pnl_mean": 11676.080672611663,
+            "pnl_ci95": 1275.1343912700725,
+            "sharpe_mean": 10.56269042716783,
+            "max_dd_mean": 775.5,
+            "edge_per_lot": 1.6785148839949944,
+            "toxic_share": 0.09788905293567728,
+            "volume_mean": 7253.166666666667,
+            "max_abs_inv": 62,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 58.46533333333334,
+            "latency_p99_us": 762.091,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_alpha": {
+            "n": 6,
+            "pnl_mean": 11484.265306391351,
+            "pnl_ci95": 801.5640383212215,
+            "sharpe_mean": 9.477776806346668,
+            "max_dd_mean": 676.8333333333334,
+            "edge_per_lot": 1.8157910843628835,
+            "toxic_share": 0.09164163833096627,
+            "volume_mean": 6479.666666666667,
+            "max_abs_inv": 59,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 58.077666666666666,
+            "latency_p99_us": 988.44,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_join": {
+            "n": 6,
+            "pnl_mean": 3184.663150433775,
+            "pnl_ci95": 1758.64756416055,
+            "sharpe_mean": 3.827645197047589,
+            "max_dd_mean": 514.0833333333334,
+            "edge_per_lot": 1.838069254530418,
+            "toxic_share": 0.1022017883086717,
+            "volume_mean": 1849.1666666666667,
+            "max_abs_inv": 35,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 54.2425,
+            "latency_p99_us": 845.955,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "jumpy": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 457.8923361924074,
+            "pnl_ci95": 5180.43056110557,
+            "sharpe_mean": 0.8023548215432342,
+            "max_dd_mean": 3576.6666666666665,
+            "edge_per_lot": 0.8442211926730904,
+            "toxic_share": 0.07272836477964313,
+            "volume_mean": 4122.333333333333,
+            "max_abs_inv": 36,
+            "limit": 100,
+            "win_frac_positive": 0.5,
+            "latency_p50_us": 59.461999999999996,
+            "latency_p99_us": 11067.824,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_toxicity": {
+            "n": 6,
+            "pnl_mean": 2082.716061192669,
+            "pnl_ci95": 5315.213908938364,
+            "sharpe_mean": 1.5216229115499524,
+            "max_dd_mean": 2843.0,
+            "edge_per_lot": 0.4945176148215282,
+            "toxic_share": 0.10109238910570084,
+            "volume_mean": 6441.5,
+            "max_abs_inv": 28,
+            "limit": 100,
+            "win_frac_positive": 0.6666666666666666,
+            "latency_p50_us": 60.024499999999996,
+            "latency_p99_us": 10805.858,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_alpha": {
+            "n": 6,
+            "pnl_mean": -814.3692643765607,
+            "pnl_ci95": 4069.887751676839,
+            "sharpe_mean": 0.2024925099717044,
+            "max_dd_mean": 3510.5,
+            "edge_per_lot": 0.306633736252126,
+            "toxic_share": 0.0917038603416047,
+            "volume_mean": 3765.8333333333335,
+            "max_abs_inv": 58,
+            "limit": 100,
+            "win_frac_positive": 0.16666666666666666,
+            "latency_p50_us": 58.969,
+            "latency_p99_us": 10803.88,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_join": {
+            "n": 6,
+            "pnl_mean": -5272.024997429169,
+            "pnl_ci95": 2672.9265529770078,
+            "sharpe_mean": -2.1144064288053896,
+            "max_dd_mean": 5696.666666666667,
+            "edge_per_lot": -2.8590491390738992,
+            "toxic_share": 0.19512991665261473,
+            "volume_mean": 1136.5,
+            "max_abs_inv": 28,
+            "limit": 100,
+            "win_frac_positive": 0.0,
+            "latency_p50_us": 55.23499999999999,
+            "latency_p99_us": 4784.517,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "trending": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 17318.01775382789,
+            "pnl_ci95": 1454.8333991478405,
+            "sharpe_mean": 10.184245298392044,
+            "max_dd_mean": 755.1666666666666,
+            "edge_per_lot": 2.127723149854449,
+            "toxic_share": 0.024850768965043235,
+            "volume_mean": 6445.333333333333,
+            "max_abs_inv": 51,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 60.56283333333334,
+            "latency_p99_us": 10918.223,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_toxicity": {
+            "n": 6,
+            "pnl_mean": 15840.825650516745,
+            "pnl_ci95": 1513.7680787254865,
+            "sharpe_mean": 14.367338115216214,
+            "max_dd_mean": 588.75,
+            "edge_per_lot": 1.9259996516164668,
+            "toxic_share": 0.034330629525819834,
+            "volume_mean": 8127.5,
+            "max_abs_inv": 41,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 60.940666666666665,
+            "latency_p99_us": 6523.851,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_alpha": {
+            "n": 6,
+            "pnl_mean": 16825.62207217596,
+            "pnl_ci95": 1615.289591457698,
+            "sharpe_mean": 12.00777239864138,
+            "max_dd_mean": 672.6666666666666,
+            "edge_per_lot": 2.093318100557195,
+            "toxic_share": 0.02572487561118118,
+            "volume_mean": 6705.166666666667,
+            "max_abs_inv": 47,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 60.786333333333324,
+            "latency_p99_us": 11134.913,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_join": {
+            "n": 6,
+            "pnl_mean": 5476.786391130041,
+            "pnl_ci95": 1134.6892717915186,
+            "sharpe_mean": 5.054486034490829,
+            "max_dd_mean": 693.1666666666666,
+            "edge_per_lot": 1.8991441154937931,
+            "toxic_share": 0.04386873660212587,
+            "volume_mean": 1674.6666666666667,
+            "max_abs_inv": 36,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 56.58866666666666,
+            "latency_p99_us": 11353.808,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "random": {
+          "aegis": {
+            "n": 6,
+            "pnl_mean": 33102.33471864014,
+            "pnl_ci95": 19240.721361505304,
+            "sharpe_mean": 10.718494699702882,
+            "max_dd_mean": 2160.5,
+            "edge_per_lot": 3.818689713977712,
+            "toxic_share": 0.10756644989397224,
+            "volume_mean": 8822.833333333334,
+            "max_abs_inv": 58,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 61.5205,
+            "latency_p99_us": 761.653,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_toxicity": {
+            "n": 6,
+            "pnl_mean": 27854.427743879573,
+            "pnl_ci95": 22760.21446055885,
+            "sharpe_mean": 8.985379980343778,
+            "max_dd_mean": 3745.1666666666665,
+            "edge_per_lot": 2.657963583088961,
+            "toxic_share": 0.14019752102794045,
+            "volume_mean": 10465.5,
+            "max_abs_inv": 67,
+            "limit": 100,
+            "win_frac_positive": 0.8333333333333334,
+            "latency_p50_us": 61.8365,
+            "latency_p99_us": 732.384,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_alpha": {
+            "n": 6,
+            "pnl_mean": 32401.212031157553,
+            "pnl_ci95": 21081.589611328145,
+            "sharpe_mean": 10.007835474942576,
+            "max_dd_mean": 2594.5833333333335,
+            "edge_per_lot": 3.7182170215905406,
+            "toxic_share": 0.10929806580790023,
+            "volume_mean": 8955.666666666666,
+            "max_abs_inv": 69,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 60.98666666666667,
+            "latency_p99_us": 1204.095,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "aegis_no_join": {
+            "n": 6,
+            "pnl_mean": 17683.34219016855,
+            "pnl_ci95": 15114.85437749765,
+            "sharpe_mean": 5.573284095014624,
+            "max_dd_mean": 1410.25,
+            "edge_per_lot": 4.340952728149476,
+            "toxic_share": 0.12359072401623221,
+            "volume_mean": 3709.0,
+            "max_abs_inv": 49,
+            "limit": 100,
+            "win_frac_positive": 0.8333333333333334,
+            "latency_p50_us": 57.29516666666667,
+            "latency_p99_us": 980.579,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        }
+      },
+      "paired_vs_aegis": {
+        "aegis_no_alpha": {
+          "toxic": {
+            "mean_diff": -209.92518315653493,
+            "ci95": 571.6687946551322,
+            "t_stat": -0.9429210361480458,
+            "win_rate": 0.3333333333333333,
+            "n": 6
+          },
+          "jumpy": {
+            "mean_diff": 1272.261600568968,
+            "ci95": 2443.2223355508936,
+            "t_stat": 1.3371148120548033,
+            "win_rate": 0.5,
+            "n": 6
+          },
+          "trending": {
+            "mean_diff": 492.39568165193003,
+            "ci95": 931.5271558025418,
+            "t_stat": 1.3572941767309512,
+            "win_rate": 0.6666666666666666,
+            "n": 6
+          },
+          "random": {
+            "mean_diff": 701.1226874825819,
+            "ci95": 3560.1635663061506,
+            "t_stat": 0.5056841476322206,
+            "win_rate": 0.5,
+            "n": 6
+          },
+          "__pooled__": {
+            "mean_diff": 563.9636966367362,
+            "ci95": 867.2264178482804,
+            "t_stat": 1.3452594374782454,
+            "win_rate": 0.5,
+            "n": 24
+          }
+        },
+        "aegis_no_join": {
+          "toxic": {
+            "mean_diff": 8089.676972801041,
+            "ci95": 877.5585078511291,
+            "t_stat": 23.670660115644804,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "jumpy": {
+            "mean_diff": 5729.917333621576,
+            "ci95": 2954.133077130821,
+            "t_stat": 4.980507188197441,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "trending": {
+            "mean_diff": 11841.23136269785,
+            "ci95": 1266.147699278704,
+            "t_stat": 24.01418029167056,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "random": {
+            "mean_diff": 15418.992528471585,
+            "ci95": 7468.499631243761,
+            "t_stat": 5.301245348231417,
+            "win_rate": 1.0,
+            "n": 6
+          },
+          "__pooled__": {
+            "mean_diff": 10269.954549398013,
+            "ci95": 2210.6446084084196,
+            "t_stat": 9.610300999364814,
+            "win_rate": 1.0,
+            "n": 24
+          }
+        },
+        "aegis_no_toxicity": {
+          "toxic": {
+            "mean_diff": -401.7405493768438,
+            "ci95": 1180.4430783117064,
+            "t_stat": -0.8738882287018862,
+            "win_rate": 0.16666666666666666,
+            "n": 6
+          },
+          "jumpy": {
+            "mean_diff": -1624.8237250002614,
+            "ci95": 847.0356785362898,
+            "t_stat": -4.925607685169854,
+            "win_rate": 0.0,
+            "n": 6
+          },
+          "trending": {
+            "mean_diff": 1477.1921033111455,
+            "ci95": 1103.0715248159017,
+            "t_stat": 3.4386547521597546,
+            "win_rate": 0.8333333333333334,
+            "n": 6
+          },
+          "random": {
+            "mean_diff": 5247.906974760564,
+            "ci95": 8486.780120111904,
+            "t_stat": 1.587809689762412,
+            "win_rate": 0.6666666666666666,
+            "n": 6
+          },
+          "__pooled__": {
+            "mean_diff": 1174.6337009236508,
+            "ci95": 1978.4023803840266,
+            "t_stat": 1.2282173526145612,
+            "win_rate": 0.4166666666666667,
+            "n": 24
+          }
+        }
+      }
+    },
+    "head_to_head": {
+      "mode": "head_to_head",
+      "summary": {
+        "calm": {
+          "aegis": {
+            "n": 4,
+            "pnl_mean": 10194.202487553612,
+            "pnl_ci95": 2773.051599032384,
+            "sharpe_mean": 20.72482837237885,
+            "max_dd_mean": 145.75,
+            "edge_per_lot": 1.5364174365829975,
+            "toxic_share": 0.003253915086520747,
+            "volume_mean": 6238.75,
+            "max_abs_inv": 49,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 59.1685,
+            "latency_p99_us": 781.051,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 4,
+            "pnl_mean": 2633.7950549645466,
+            "pnl_ci95": 3643.052144876723,
+            "sharpe_mean": 2.2996432388637835,
+            "max_dd_mean": 2027.25,
+            "edge_per_lot": 1.5976688183000176,
+            "toxic_share": 0.005356027696361091,
+            "volume_mean": 2165.75,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 4,
+            "pnl_mean": 1968.6826652566879,
+            "pnl_ci95": 1286.9873469031822,
+            "sharpe_mean": 9.168169137275012,
+            "max_dd_mean": 113.75,
+            "edge_per_lot": 1.5742812859577409,
+            "toxic_share": 0.0061600413016102504,
+            "volume_mean": 1270.5,
+            "max_abs_inv": 33,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "volatile": {
+          "aegis": {
+            "n": 4,
+            "pnl_mean": 484.74484858501455,
+            "pnl_ci95": 6008.719260652588,
+            "sharpe_mean": 0.14697638867010057,
+            "max_dd_mean": 2821.25,
+            "edge_per_lot": 0.04280313655820827,
+            "toxic_share": 0.35748582754990066,
+            "volume_mean": 5270.5,
+            "max_abs_inv": 43,
+            "limit": 100,
+            "win_frac_positive": 0.5,
+            "latency_p50_us": 59.51575,
+            "latency_p99_us": 673.406,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 4,
+            "pnl_mean": -8299.248092518712,
+            "pnl_ci95": 9429.299216107433,
+            "sharpe_mean": -0.5702537468734463,
+            "max_dd_mean": 13688.375,
+            "edge_per_lot": -0.7284252410426075,
+            "toxic_share": 0.43078817998141083,
+            "volume_mean": 6809.0,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 4,
+            "pnl_mean": -3778.475952620767,
+            "pnl_ci95": 936.2657914641618,
+            "sharpe_mean": -5.280838556071354,
+            "max_dd_mean": 3869.875,
+            "edge_per_lot": -1.1751756488058993,
+            "toxic_share": 0.4951584588991995,
+            "volume_mean": 2706.5,
+            "max_abs_inv": 71,
+            "limit": 100,
+            "win_frac_positive": 0.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "toxic": {
+          "aegis": {
+            "n": 4,
+            "pnl_mean": 5148.7842545423555,
+            "pnl_ci95": 2175.625190795902,
+            "sharpe_mean": 3.0760977628521142,
+            "max_dd_mean": 1787.25,
+            "edge_per_lot": 1.2363368351462642,
+            "toxic_share": 0.16060936791112734,
+            "volume_mean": 5140.75,
+            "max_abs_inv": 58,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 58.667500000000004,
+            "latency_p99_us": 1168.829,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 4,
+            "pnl_mean": -3831.7311911624274,
+            "pnl_ci95": 8283.57066510329,
+            "sharpe_mean": -0.4923587297389852,
+            "max_dd_mean": 9048.625,
+            "edge_per_lot": -0.555715447862559,
+            "toxic_share": 0.3153011255372925,
+            "volume_mean": 3660.25,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.25,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 4,
+            "pnl_mean": -1008.8696927962083,
+            "pnl_ci95": 1086.7044701924167,
+            "sharpe_mean": -0.7744908536589279,
+            "max_dd_mean": 1360.125,
+            "edge_per_lot": -0.23222739016047012,
+            "toxic_share": 0.33741099032510063,
+            "volume_mean": 1842.75,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "jumpy": {
+          "aegis": {
+            "n": 4,
+            "pnl_mean": 1818.3400525090183,
+            "pnl_ci95": 5398.167897643979,
+            "sharpe_mean": 0.748360401643098,
+            "max_dd_mean": 3025.25,
+            "edge_per_lot": 0.5159495833330033,
+            "toxic_share": 0.07974979484931427,
+            "volume_mean": 3591.5,
+            "max_abs_inv": 55,
+            "limit": 100,
+            "win_frac_positive": 0.5,
+            "latency_p50_us": 57.778999999999996,
+            "latency_p99_us": 1243.637,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 4,
+            "pnl_mean": -14817.57386604147,
+            "pnl_ci95": 19930.794862244224,
+            "sharpe_mean": -0.8829605681773218,
+            "max_dd_mean": 22936.875,
+            "edge_per_lot": -1.5172773840308555,
+            "toxic_share": 0.1973380028669839,
+            "volume_mean": 3771.75,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 4,
+            "pnl_mean": -2485.6439473605324,
+            "pnl_ci95": 420.8424488058994,
+            "sharpe_mean": -2.657037352754988,
+            "max_dd_mean": 2624.875,
+            "edge_per_lot": -2.6520064497464473,
+            "toxic_share": 0.25522158128587846,
+            "volume_mean": 1116.5,
+            "max_abs_inv": 49,
+            "limit": 100,
+            "win_frac_positive": 0.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "trending": {
+          "aegis": {
+            "n": 4,
+            "pnl_mean": 15433.157359742536,
+            "pnl_ci95": 11422.912880160415,
+            "sharpe_mean": 5.50320294008199,
+            "max_dd_mean": 1185.25,
+            "edge_per_lot": 1.3657689913631896,
+            "toxic_share": 0.047333115075631,
+            "volume_mean": 4642.25,
+            "max_abs_inv": 75,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 58.23875,
+            "latency_p99_us": 808.83,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 4,
+            "pnl_mean": -27633.16489379917,
+            "pnl_ci95": 28476.31578449047,
+            "sharpe_mean": -3.4270131049350474,
+            "max_dd_mean": 30758.625,
+            "edge_per_lot": 0.830253775367642,
+            "toxic_share": 0.07001097143017687,
+            "volume_mean": 3106.0,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.0,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 4,
+            "pnl_mean": 235.56578714322677,
+            "pnl_ci95": 1281.0201513765912,
+            "sharpe_mean": 0.3760141233723166,
+            "max_dd_mean": 1129.375,
+            "edge_per_lot": 0.6099242564061743,
+            "toxic_share": 0.08312710866130713,
+            "volume_mean": 1663.5,
+            "max_abs_inv": 70,
+            "limit": 100,
+            "win_frac_positive": 0.75,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "flash_crash": {
+          "aegis": {
+            "n": 4,
+            "pnl_mean": 5552.559409335434,
+            "pnl_ci95": 1970.0407222777924,
+            "sharpe_mean": 3.246432600132418,
+            "max_dd_mean": 1551.25,
+            "edge_per_lot": 1.098562488495062,
+            "toxic_share": 0.09452992508666411,
+            "volume_mean": 5540.5,
+            "max_abs_inv": 59,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 57.86425,
+            "latency_p99_us": 521.008,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 4,
+            "pnl_mean": 2905.3936372972894,
+            "pnl_ci95": 17056.065975508052,
+            "sharpe_mean": 0.7170703448296091,
+            "max_dd_mean": 7706.125,
+            "edge_per_lot": 0.5010747717703126,
+            "toxic_share": 0.1470990622748729,
+            "volume_mean": 4454.25,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.75,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 4,
+            "pnl_mean": 359.19560396043744,
+            "pnl_ci95": 1769.87123818668,
+            "sharpe_mean": 0.5789306690530531,
+            "max_dd_mean": 892.75,
+            "edge_per_lot": 0.7744862817459255,
+            "toxic_share": 0.16367005898465412,
+            "volume_mean": 1626.5,
+            "max_abs_inv": 97,
+            "limit": 100,
+            "win_frac_positive": 0.5,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "regime_switch": {
+          "aegis": {
+            "n": 4,
+            "pnl_mean": 6199.769923726561,
+            "pnl_ci95": 1407.4650400385872,
+            "sharpe_mean": 4.578028497397975,
+            "max_dd_mean": 795.625,
+            "edge_per_lot": 1.331501071352773,
+            "toxic_share": 0.08854342576610869,
+            "volume_mean": 4963.5,
+            "max_abs_inv": 47,
+            "limit": 100,
+            "win_frac_positive": 1.0,
+            "latency_p50_us": 53.625,
+            "latency_p99_us": 444.693,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 4,
+            "pnl_mean": -1162.6301643968982,
+            "pnl_ci95": 6254.343947207003,
+            "sharpe_mean": -0.19329662460279914,
+            "max_dd_mean": 6866.375,
+            "edge_per_lot": 0.17608662619533857,
+            "toxic_share": 0.14086087529104022,
+            "volume_mean": 2995.5,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.25,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 4,
+            "pnl_mean": -204.0616839038703,
+            "pnl_ci95": 415.0584470270628,
+            "sharpe_mean": 0.13340819114275454,
+            "max_dd_mean": 778.625,
+            "edge_per_lot": -0.04263058453106093,
+            "toxic_share": 0.18321124404793854,
+            "volume_mean": 1221.5,
+            "max_abs_inv": 72,
+            "limit": 100,
+            "win_frac_positive": 0.25,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        },
+        "random": {
+          "aegis": {
+            "n": 4,
+            "pnl_mean": 7001.6274628184365,
+            "pnl_ci95": 12769.973254436529,
+            "sharpe_mean": 1.171748265291957,
+            "max_dd_mean": 4746.75,
+            "edge_per_lot": 0.8580442482279986,
+            "toxic_share": 0.19271006509944827,
+            "volume_mean": 7286.0,
+            "max_abs_inv": 59,
+            "limit": 100,
+            "win_frac_positive": 0.75,
+            "latency_p50_us": 59.31575,
+            "latency_p99_us": 662.626,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "naive": {
+            "n": 4,
+            "pnl_mean": 341.3334904782896,
+            "pnl_ci95": 44187.115779786276,
+            "sharpe_mean": 0.22144069819050707,
+            "max_dd_mean": 23899.875,
+            "edge_per_lot": 0.6665739202476382,
+            "toxic_share": 0.20841457501450497,
+            "volume_mean": 12697.25,
+            "max_abs_inv": 100,
+            "limit": 100,
+            "win_frac_positive": 0.5,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          },
+          "avellaneda": {
+            "n": 4,
+            "pnl_mean": 2076.203570606617,
+            "pnl_ci95": 6406.034852808337,
+            "sharpe_mean": 0.9732000582119366,
+            "max_dd_mean": 1320.375,
+            "edge_per_lot": 0.524499444412434,
+            "toxic_share": 0.255436199307137,
+            "volume_mean": 4063.0,
+            "max_abs_inv": 41,
+            "limit": 100,
+            "win_frac_positive": 0.75,
+            "latency_p50_us": 0.0,
+            "latency_p99_us": 0.0,
+            "kill_switch_trips": 0,
+            "errors": 0
+          }
+        }
+      },
+      "paired_vs_aegis": {}
+    }
+  },
+  "total_violations": 0,
+  "total_runs": 374,
+  "elapsed_s": 18.54593820900004,
+  "n_jobs": 374,
+  "sim_steps_total": 1122000,
+  "workers": 16,
+  "spec": {
+    "description": "Default (time-boxed) evaluation spec used by `make run`: sized to finish well inside the 3-minute budget on 2 CPU cores. data/eval_spec_full.json has ~1.6x the seeds for tighter confidence intervals. Scenarios are parameter *distributions*; every seed draws fresh environment parameters. Out-of-sample seeds (10001+) are disjoint from development seeds (1-8) and draw from much wider ranges.",
+    "n_steps": 3000,
+    "suites": [
+      {
+        "name": "in_sample",
+        "mode": "isolated",
+        "scenarios": [
+          "calm",
+          "volatile",
+          "toxic",
+          "jumpy",
+          "trending",
+          "flash_crash",
+          "regime_switch"
+        ],
+        "seeds": [
+          1,
+          6
+        ],
+        "strategies": [
+          "aegis",
+          "naive",
+          "avellaneda"
+        ]
+      },
+      {
+        "name": "out_of_sample",
+        "mode": "isolated",
+        "scenarios": [
+          "random"
+        ],
+        "seeds": [
+          10001,
+          10040
+        ],
+        "strategies": [
+          "aegis",
+          "naive",
+          "avellaneda"
+        ]
+      },
+      {
+        "name": "ablation",
+        "mode": "isolated",
+        "scenarios": [
+          "toxic",
+          "jumpy",
+          "trending",
+          "random"
+        ],
+        "seeds": [
+          20001,
+          20006
+        ],
+        "strategies": [
+          "aegis",
+          "aegis_no_toxicity",
+          "aegis_no_alpha",
+          "aegis_no_join"
+        ]
+      },
+      {
+        "name": "head_to_head",
+        "mode": "head_to_head",
+        "scenarios": [
+          "calm",
+          "volatile",
+          "toxic",
+          "jumpy",
+          "trending",
+          "flash_crash",
+          "regime_switch",
+          "random"
+        ],
+        "seeds": [
+          30001,
+          30004
+        ],
+        "strategies": [
+          "aegis",
+          "naive",
+          "avellaneda"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+# Force LF everywhere: a CRLF shell script breaks the container entrypoint
+* text=auto eol=lf
+*.png binary

@@ -1,0 +1,87 @@
+{
+  "description": "Full evaluation spec (more seeds, tighter CIs). Run: python -m mm eval --spec data/eval_spec_full.json",
+  "n_steps": 3000,
+  "suites": [
+    {
+      "name": "in_sample",
+      "mode": "isolated",
+      "scenarios": [
+        "calm",
+        "volatile",
+        "toxic",
+        "jumpy",
+        "trending",
+        "flash_crash",
+        "regime_switch"
+      ],
+      "seeds": [
+        1,
+        8
+      ],
+      "strategies": [
+        "aegis",
+        "naive",
+        "avellaneda"
+      ]
+    },
+    {
+      "name": "out_of_sample",
+      "mode": "isolated",
+      "scenarios": [
+        "random"
+      ],
+      "seeds": [
+        10001,
+        10060
+      ],
+      "strategies": [
+        "aegis",
+        "naive",
+        "avellaneda"
+      ]
+    },
+    {
+      "name": "ablation",
+      "mode": "isolated",
+      "scenarios": [
+        "toxic",
+        "jumpy",
+        "trending",
+        "random"
+      ],
+      "seeds": [
+        20001,
+        20010
+      ],
+      "strategies": [
+        "aegis",
+        "aegis_no_toxicity",
+        "aegis_no_alpha",
+        "aegis_no_join"
+      ]
+    },
+    {
+      "name": "head_to_head",
+      "mode": "head_to_head",
+      "scenarios": [
+        "calm",
+        "volatile",
+        "toxic",
+        "jumpy",
+        "trending",
+        "flash_crash",
+        "regime_switch",
+        "random"
+      ],
+      "seeds": [
+        30001,
+        30006
+      ],
+      "strategies": [
+        "aegis",
+        "naive",
+        "avellaneda"
+      ]
+    }
+  ]
+}
