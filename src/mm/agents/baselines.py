@@ -4,6 +4,9 @@
   step, hard inventory cap. The "textbook" first attempt.
 * ``ASMM``     - classical Avellaneda-Stoikov (2008) with EWMA volatility and
   fixed k, inventory skew, no toxicity defences (Hummingbot-style AS).
+* ``TouchMM``  - joins the best bid and best ask every step with a hard
+  inventory cap: the simplest "pure market making" bot, and the strongest
+  naive competitor for queue-driven fills on real 1-tick-spread markets.
 """
 
 from __future__ import annotations
@@ -89,3 +92,34 @@ class ASMM(Strategy):
         return _capped_quotes(
             obs, math.floor(r - half), math.ceil(r + half), self.size, self.max_position
         )
+
+
+class TouchMM(Strategy):
+    def __init__(self, name: str = "touch", size: int = 5, max_position: int = 100):
+        self.name = name
+        self.size = size
+        self.max_position = max_position
+
+    def on_observation(self, obs: Observation) -> list[Action]:
+        bb, ba = obs.book.best_bid, obs.book.best_ask
+        if bb is None or ba is None:
+            return [CancelOrder(o.order_id) for o in obs.open_orders]
+        want = {Side.BUY: bb, Side.SELL: ba}
+        acts: list[Action] = []
+        live = {Side.BUY: 0, Side.SELL: 0}
+        for o in obs.open_orders:   # keep orders already at the touch (queue priority)
+            if o.price == want[o.side] and live[o.side] == 0:
+                live[o.side] = o.qty
+            else:
+                acts.append(CancelOrder(o.order_id))
+        pos = obs.position
+        room = {Side.BUY: self.max_position - pos, Side.SELL: self.max_position + pos}
+        for side in (Side.BUY, Side.SELL):
+            if live[side] > room[side]:
+                acts.extend(CancelOrder(o.order_id) for o in obs.open_orders
+                            if o.side == side and o.price == want[side])
+                live[side] = 0
+            q = min(self.size, room[side])
+            if live[side] == 0 and q > 0:
+                acts.append(PlaceOrder(side, want[side], q))
+        return acts

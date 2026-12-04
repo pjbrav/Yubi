@@ -17,9 +17,35 @@ Partly, and that is why the claims are split:
 * **Safety claims** (limits, no double fills, conservation) are *structural*.
   They hold for any input stream: they are property-tested on arbitrary action
   lists and fuzzed observations, independent of the simulator.
-* **Profitability claims** are relative (paired against two baselines under
-  common random numbers) and are reported with CIs. The live tournament is the
-  real out-of-sample test, and the stdio adapter is ready for it.
+* **Profitability claims** are relative (paired against the baselines under
+  common random numbers) and are reported with CIs.
+* **Real data:** the same agent, with its configuration frozen, is replayed on
+  recorded Binance perpetual futures (`python -m mm replay`). See the next
+  question for what that shows. The live tournament is the final
+  out-of-sample test, and the stdio adapter is ready for it.
+
+**Q: Aegis loses money on real data. Isn't that a failure?**
+Every passive strategy loses before fees on those tapes, because the
+conditions are hostile to slow makers:
+* one-tick spreads (about 0.8 to 1.4 bps);
+* decisions every 250 ms;
+* a conservative queue model that only advances on trades.
+
+The adverse selection paid (about 1.8 bps over 30 s) exceeds the spread
+captured. That is what the industry expects: one-tick crypto books are a
+queue-priority game won by microsecond infrastructure and maker rebates.
+
+What the replay *does* show:
+* Aegis loses half as much per traded dollar as the simple touch-joiner
+  (edge −1.0 vs −2.1 bps) and beats it by +18.6 USDT per segment (t = 2.8).
+* The toxicity layer is significantly positive on real flow (t = 2.4).
+* Aegis never breaches its position limit. The touch-joiner and the
+  fixed-spread maker breach theirs 23 to 113 times once cancels take time to land.
+
+What I would change for a real desk: faster decisions (event-driven, not
+250 ms), a minimum-edge filter that stops quoting when the expected markout
+exceeds the spread, and calibration to the venue's fee tier. I did **not**
+re-tune on this data, because that would overfit the test set.
 
 **Q: Why GLFT and not Avellaneda–Stoikov?**
 AS quotes depend on the time remaining (T − t). For a continuously running
@@ -27,7 +53,7 @@ desk that is an artefact: spreads collapse toward the session end. GLFT is the
 T → ∞ (ergodic) solution of the same control problem, in closed form. AS is
 included as a baseline, and Aegis beats it by +16.7k OOS (t = 10.5).
 
-**Q: Why did the toxicity layer barely help mean PnL?**
+**Q: Why did the toxicity layer barely help mean PnL in the simulator?**
 * In this simulator the informed flow is partly pre-priced by the
   microprice/flow alpha. Touch joining also already demands a minimum edge.
 * The overlays measurably raise edge per lot (2.92 → 3.88) and cut toxic fill
@@ -36,7 +62,11 @@ included as a baseline, and Aegis beats it by +16.7k OOS (t = 10.5).
   *smarter* adversaries than the ones simulated, which is what the live round
   is likely to contain.
 
-The report states this honestly rather than inflating it.
+On **real** Binance flow the same layer is significantly positive (+3.3 USDT
+per segment, t = 2.4, 81% of segments). Real toxic flow is better at
+picking off stale quotes than the simulated adversaries are.
+
+The report states both results rather than inflating either.
 
 **Q: What if the venue has latency and your cancel doesn't land?**
 `assume_cancel_latency=True` (the default) counts orders being cancelled as

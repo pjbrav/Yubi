@@ -1,7 +1,7 @@
 IMAGE ?= aegis-mm:1.0.0
 REPORTS := $(CURDIR)/reports
 
-.PHONY: run run-docker run-local build docker-run test eval eval-full bench local-install clean
+.PHONY: run run-docker run-local build docker-run test eval eval-full bench replay fetch-data local-install clean
 
 ## One command: tests + full evaluation + benchmarks.
 ## Uses the pinned container when Docker is reachable, otherwise the
@@ -38,6 +38,14 @@ eval-full:
 
 bench:
 	PYTHONPATH=src python -m mm bench --out reports
+
+## Real-market replay on the committed Binance excerpt (data/real)
+replay:
+	PYTHONPATH=src python -m mm replay --out reports
+
+## Rebuild data/real from Binance public data (network; checksums verified)
+fetch-data:
+	python scripts/fetch_binance.py --date 2024-03-05 --symbols TRXUSDT AAVEUSDT NEARUSDT --windows 06:00/60 15:00/60
 
 clean:
 	rm -rf .pytest_cache .hypothesis **/__pycache__

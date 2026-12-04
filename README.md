@@ -18,8 +18,9 @@ Runtime dependencies: **none** (pure Python 3.11 standard library).
 make run
 ```
 
-`make run` runs the 74-test invariant suite, all four evaluation suites (374
-simulated sessions, 1.12 M steps) and the benchmarks. Reports go to
+`make run` runs the 90-test invariant suite, all four simulator evaluation
+suites (374 sessions, 1.12 M steps), the real-market replay on recorded
+Binance data, and the benchmarks. Reports go to
 `./reports/`. It picks the runtime automatically, through `scripts/run.sh`:
 
 | Path | When | What it does |
@@ -54,6 +55,7 @@ observed, so CI can gate on it directly.
 | `reports/summary.md` | Every table: PnL ± CI, Sharpe, max drawdown, edge/lot, toxic share, inventory vs. limit, paired tests |
 | `reports/results.json` | Raw aggregates plus the exact spec used |
 | `reports/bench.json` | Matching-engine throughput, agent decision-latency percentiles, simulator steps/s |
+| `reports/real/summary.md` | Real-market replay: PnL, markouts, adverse selection, edge vs. fees, latency sweep |
 
 The repo already contains a committed `reports/` from the default run, plus
 `reports/full/` from the larger spec.
@@ -102,8 +104,11 @@ src/mm/
   sim/market.py            adversarial multi-agent simulator, common random numbers
   eval/                    registry (incl. ablations), runner (parallel), metrics, report, bench
   adapters/stdio.py        JSON-lines tournament adapter (fail-safe)
-tests/                     74 tests: unit, Hypothesis property tests, fuzzing, chaos agent, stress
+  replay/                  real-market replay: tape loader, queue-aware fill engine, evaluation
+tests/                     90 tests: unit, Hypothesis property tests, fuzzing, chaos agent, stress, replay fill rules
 data/eval_spec.json        default evaluation spec (time-boxed); eval_spec_full.json (more seeds)
+data/real/                 recorded Binance USD-M excerpts (SHA-256-verified source, see header)
+scripts/fetch_binance.py   rebuilds data/real from data.binance.vision (stdlib only)
 scripts/run.sh             `make run`: Docker if reachable, else hash-locked local venv
 scripts/run_all.sh         shared entrypoint: tests -> evaluation -> benchmarks
 .github/workflows/ci.yml   clean-machine check of both paths, 3-minute budget enforced
@@ -117,8 +122,17 @@ Run these inside the container, or locally with `PYTHONPATH=src`:
 python -m mm run --scenario toxic --seed 3 --strategies aegis naive avellaneda --h2h   # one session, JSON metrics
 python -m mm eval --spec data/eval_spec_full.json --out reports/full                  # bigger study
 python -m mm bench                                                                    # latency/throughput only
+python -m mm replay --latency-ms 100                                                  # real-data replay, slower venue
 MM_SPEC=my_spec.json MM_WORKERS=4 sh scripts/run_all.sh                                # custom data
 ```
+
+**Real-market data.** `data/real/` holds one-hour excerpts of Binance USD-M
+perpetual futures (top of book plus every trade). They are rebuilt by
+`make fetch-data` from data.binance.vision, with each source file checked
+against Binance's SHA-256. To test another day or symbol, run
+`python scripts/fetch_binance.py --date YYYY-MM-DD --symbols XUSDT --windows HH:MM/60 --out my_tapes`
+and then `python -m mm replay --data my_tapes`. Fill rules and their
+limits are in `docs/ARCHITECTURE.md §7`.
 
 **Evaluating against your own data.** Copy `data/eval_spec.json` and change the
 scenarios, seed ranges or `overrides` (any `MarketParams` field, such as

@@ -5,6 +5,7 @@
     python -m mm bench     [--out ...]
     python -m mm serve-stdio
     python -m mm run       --scenario toxic --seed 1 --strategies aegis naive [--h2h]
+    python -m mm replay    [--data data/real] [--out reports/real] [--workers N]
 
 Exit code is non-zero if any invariant violation was observed.
 """
@@ -36,6 +37,24 @@ def _print_eval(agg: dict, out: Path) -> None:
     print(f"reports: {out / 'summary.md'}, {out / 'dashboard.html'}, {out / 'results.json'}")
 
 
+def _print_replay(r: dict, out: Path) -> None:
+    print(f"\n== real-market replay: {r['n_jobs']} replays of {len(r['tapes'])} Binance tapes, "
+          f"{r['segment_minutes']}-min segments, {r['latency_ms']} ms latency, {r['elapsed_s']:.1f}s ==")
+    print(f"  {'strategy':<18}{'PnL USDT':>16}{'edge bps':>10}{'spread':>8}{'mk30s':>8}{'adverse':>9}{'net@2bps':>12}")
+    for name, t in r["table"].items():
+        print(f"  {name:<18}{t['pnl'][0]:>9,.2f}+/-{t['pnl'][1]:<5,.2f}{t['edge_bps'][0]:>9.2f}"
+              f"{t['spread_bps'][0]:>8.2f}{t['markout_30s_bps'][0]:>8.2f}{t['adverse_bps'][0]:>9.2f}"
+              f"{t['net_retail_pnl'][0]:>12,.2f}")
+    for other, t in r["paired_vs_aegis"].items():
+        print(f"  aegis - {other:<18} diff={t['mean_diff']:>8,.2f} +/-{t['ci95']:,.2f} USDT "
+              f"t={t['t_stat']:.2f} win-rate={t['win_rate']:.0%} (n={t['n']})")
+    if r["violations_by_strategy"]:
+        print("  baseline limit breaches under latency: "
+              + ", ".join(f"{k}: {v}" for k, v in r["violations_by_strategy"].items()))
+    print(f"  aegis limit violations: {r['agent_violations']}, strategy errors: {r['total_errors']}; "
+          f"report: {out / 'summary.md'}")
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="mm", description="Aegis adversarial market-making agent")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -53,6 +72,13 @@ def main(argv: list[str] | None = None) -> int:
     pr.add_argument("--steps", type=int, default=3000)
     pr.add_argument("--strategies", nargs="+", default=["aegis"])
     pr.add_argument("--h2h", action="store_true", help="all strategies in one book")
+    pp = sub.add_parser("replay", help="replay strategies on recorded Binance market data")
+    pp.add_argument("--data", default=None)
+    pp.add_argument("--out", default="reports")
+    pp.add_argument("--workers", type=int, default=None)
+    pp.add_argument("--segment-minutes", type=int, default=10)
+    pp.add_argument("--step-ms", type=int, default=250)
+    pp.add_argument("--latency-ms", type=int, default=25)
     a = ap.parse_args(argv)
 
     if a.cmd == "serve-stdio":
@@ -83,6 +109,19 @@ def main(argv: list[str] | None = None) -> int:
         agg = evaluate(a.spec, out, a.workers)
         _print_eval(agg, out)
         rc = 1 if agg["total_violations"] else 0
+    if a.cmd in ("all", "replay"):
+        from mm.replay.evaluate import DATA_DIR, evaluate as replay_eval
+
+        kw = {}
+        if a.cmd == "replay":
+            kw = {"minutes": a.segment_minutes, "step_ms": a.step_ms, "latency_ms": a.latency_ms}
+        data = getattr(a, "data", None) or DATA_DIR
+        if any(Path(data).glob("*.csv.gz")):
+            r = replay_eval(out / "real", data, workers=a.workers, **kw)
+            _print_replay(r, out / "real")
+            rc = rc or (1 if r["agent_violations"] or r["total_errors"] else 0)
+        else:
+            print(f"\n(no real-market tapes in {data}; skipping replay)")
     if a.cmd in ("all", "bench"):
         from mm.eval.bench import run_bench
 

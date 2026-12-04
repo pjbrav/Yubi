@@ -209,8 +209,56 @@ failed every time:
 
 | Bottleneck | Measured | Remediation |
 |---|---|---|
-| CPython matching engine | about 11–13 µs/op, 78–88k ops/s | Rust core with a fixed-range array ladder (O(1) level access) and incremental level totals |
+| CPython matching engine | about 10–13 µs/op, 78–100k ops/s | Rust core with a fixed-range array ladder (O(1) level access) and incremental level totals |
 | Snapshot rebuilt per maker per step | O(depth × orders at level) | maintained level aggregates plus delta feeds |
 | Agent hot path | p50 32–35 µs, p99 77–108 µs (object allocation) | PyO3 or Rust estimators, preallocated buffers |
 | Evaluation | embarrassingly parallel; 20 s for 556 sessions on 16 cores | shard jobs across nodes (k8s jobs or Ray); deterministic per job |
 | Multi-instrument | n/a | one agent per instrument plus a shared risk aggregator in risk units; multi-asset GLFT (Guéant 2017) |
+
+## 7. Real-market replay (`replay/`)
+
+The simulator tests behaviour against adversaries we can control. The replay
+tests the same, unchanged agent against **recorded Binance USD-M perpetual
+futures data** that it was never tuned on.
+
+**Data** (`scripts/fetch_binance.py`):
+* Binance public daily files from data.binance.vision: `bookTicker` (every
+  best bid/offer change) and `aggTrades` (every print, with its aggressor side).
+* Every zip is checked against Binance's published SHA-256 before use.
+* The committed excerpt in `data/real/` stores integer ticks and quantity
+  steps. Tick size and quantity step are inferred from the data (GCD of all
+  observed values), and book states are thinned to 100 ms.
+
+**Fill model** (`replay/engine.py`) follows the conservative conventions of
+open-source HFT backtesters (hftbacktest's risk-averse queue model):
+
+| Rule | Treatment |
+|---|---|
+| Latency | Decisions every 250 ms. Orders and cancels land 25 ms later. A cancel in flight can still be filled. |
+| Post-only | Rejected if it would cross on arrival |
+| Joining the touch | Queue behind the entire displayed size |
+| Improving the touch | Nothing ahead |
+| Behind the touch | Cannot fill until the price becomes the touch (depth is unknown) |
+| Queue advance | Only through trades at our price, or the displayed size shrinking below our queue. Cancellations ahead are never assumed. |
+| Fills | Trade through our price: up to the traded size. Trade at our price: only the excess over the queue. Book crossing our price: up to the displayed size. Whole lots only. |
+| Market impact | None: orders are virtual. A lot is 1/100 of the median touch size, so our orders stay small relative to the queue. |
+
+**Metrics** follow desk practice:
+* PnL in USDT;
+* captured spread and markouts at 1 s, 5 s and 30 s, in bps of notional;
+* adverse selection = captured spread − 30 s markout;
+* edge in bps (the maker fee at which the strategy breaks even), compared
+  with Binance's retail maker fee of 2 bps;
+* Sharpe on 1-minute increments, max drawdown, max inventory.
+
+Segments are 10 minutes from a cold start, paired across strategies by
+segment. A latency sweep (5, 25, 100 and 200 ms) shows how much edge
+survives slower infrastructure.
+
+**What it cannot show:**
+* market impact and queue displacement by our own size;
+* hidden or iceberg liquidity;
+* fee or rebate tiers beyond the flat comparison;
+* behaviour of other makers reacting to us.
+
+These are the same limits any top-of-book replay has.

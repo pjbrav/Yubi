@@ -6,7 +6,7 @@ from collections.abc import Callable
 
 from mm.agents.aegis import AegisAgent, AegisConfig
 from mm.agents.base import Strategy
-from mm.agents.baselines import ASMM, NaiveMM
+from mm.agents.baselines import ASMM, NaiveMM, TouchMM
 
 Factory = Callable[[int], Strategy]  # n_steps -> strategy
 
@@ -14,6 +14,7 @@ REGISTRY: dict[str, Factory] = {
     "aegis": lambda n: AegisAgent(name="aegis"),
     "naive": lambda n: NaiveMM(name="naive"),
     "avellaneda": lambda n: ASMM(name="avellaneda", session_steps=n),
+    "touch": lambda n: TouchMM(name="touch"),
     # ablations: remove one defence at a time
     "aegis_no_toxicity": lambda n: AegisAgent(
         AegisConfig(markout_coef=0.0, vpin_coef=0.0, jump_widen_sigmas=0.0, toxic_size_floor=1.0),
