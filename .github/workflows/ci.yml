@@ -1,0 +1,51 @@
+# Proves both one-command paths work on a clean machine:
+#   * docker: builds the pinned image and runs the full end-to-end evaluation
+#   * local:  hash-locked virtualenv on Python 3.11 (the no-Docker fallback)
+# Each job fails if any test fails, any invariant is violated, or the run
+# exceeds the 3-minute budget.
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: make run (Docker path, timed)
+        run: |
+          start=$(date +%s)
+          MM_MODE=docker make run
+          elapsed=$(( $(date +%s) - start ))
+          echo "end-to-end: ${elapsed}s"
+          echo "### Docker path: ${elapsed}s end to end" >> "$GITHUB_STEP_SUMMARY"
+          test "$elapsed" -le 180
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports-docker
+          path: reports/
+
+  local:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11.9"
+      - name: make run (no-Docker path, timed)
+        run: |
+          start=$(date +%s)
+          MM_MODE=local make run
+          elapsed=$(( $(date +%s) - start ))
+          echo "end-to-end: ${elapsed}s"
+          echo "### Local path: ${elapsed}s end to end" >> "$GITHUB_STEP_SUMMARY"
+          test "$elapsed" -le 180
