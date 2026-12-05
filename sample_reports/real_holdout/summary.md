@@ -1,8 +1,8 @@
 # Real-market replay (Binance USD-M perpetuals)
 
-1620 replays, 10-minute segments, decisions every 250 ms, order latency 25 ms. Aegis position-limit violations: **0**; strategy errors: **0**.
+756 replays, 10-minute segments, decisions every 250 ms, order latency 25 ms. Aegis position-limit violations: **0**; strategy errors: **0**.
 
-Baseline limit breaches (cancel/replace that ignores in-flight orders): naive @ 25 ms: 22, touch @ 25 ms: 12, touch @ 100 ms: 34, touch @ 200 ms: 37.
+Baseline limit breaches (cancel/replace that ignores in-flight orders): naive @ 25 ms: 22, touch @ 25 ms: 6.
 
 | Tape | Tick | Lot | Trades | Book updates |
 |---|---|---|---|---|
@@ -59,16 +59,3 @@ Baseline limit breaches (cancel/replace that ignores in-flight orders): naive @ 
 | aegis_no_gate | -2.17 ± 0.56 | -2.67 ± 1.04 | -0.51 ± 0.19 |
 | aegis_no_toxicity | -1.43 ± 0.57 | -0.59 ± 0.43 | -0.10 ± 0.11 |
 | aegis_no_join | -0.62 ± 0.27 | -0.30 ± 0.18 | -0.05 ± 0.04 |
-
-## Latency sensitivity (order latency in ms)
-
-| Strategy | Latency | PnL (USDT) | Edge (bps) | Adverse (bps) |
-|---|---|---|---|---|
-| aegis | 5 | -0.56 ± 0.19 | -0.75 ± 0.17 | 0.85 ± 0.26 |
-| aegis | 25 | -0.59 ± 0.19 | -0.73 ± 0.17 | 0.76 ± 0.26 |
-| aegis | 100 | -0.62 ± 0.22 | -0.71 ± 0.16 | 0.90 ± 0.20 |
-| aegis | 200 | -0.56 ± 0.18 | -0.85 ± 0.20 | 1.07 ± 0.30 |
-| touch | 5 | -6.96 ± 1.33 | -1.33 ± 0.20 | 1.28 ± 0.14 |
-| touch | 25 | -6.90 ± 1.31 | -1.35 ± 0.21 | 1.27 ± 0.14 |
-| touch | 100 | -5.49 ± 1.18 | -1.40 ± 0.25 | 1.35 ± 0.15 |
-| touch | 200 | -4.26 ± 1.14 | -1.36 ± 0.30 | 1.30 ± 0.13 |

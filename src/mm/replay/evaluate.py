@@ -106,14 +106,15 @@ def run_job(job: dict) -> dict:
             "first_error": r.first_error, "violation_samples": r.violations[:5]}
 
 
-def expand(paths: list[Path], minutes: int, step_ms: int, latency_ms: int) -> list[dict]:
+def expand(paths: list[Path], minutes: int, step_ms: int, latency_ms: int,
+           latency_sweep: bool = True) -> list[dict]:
     jobs: list[dict] = []
     for p in paths:
         for s in range(len(_segments(str(p), minutes))):
             base = {"path": str(p), "seg": s, "minutes": minutes, "step_ms": step_ms}
             for name in STRATEGIES:
                 jobs.append({**base, "strategy": name, "latency_ms": latency_ms, "suite": "main"})
-            for lat in LATENCY_SWEEP:
+            for lat in (LATENCY_SWEEP if latency_sweep else ()):
                 for name in LATENCY_STRATEGIES:
                     jobs.append({**base, "strategy": name, "latency_ms": lat, "suite": "latency"})
     return jobs
@@ -180,11 +181,12 @@ def _count_violations(results: list[dict]) -> dict[tuple[str, int], int]:
 
 
 def evaluate(out_dir: str | Path, data_dir: str | Path = DATA_DIR, minutes: int = 10,
-             step_ms: int = 250, latency_ms: int = 25, workers: int | None = None) -> dict:
+             step_ms: int = 250, latency_ms: int = 25, workers: int | None = None,
+             latency_sweep: bool = True) -> dict:
     paths = sorted(Path(data_dir).glob("*.csv.gz"))
     if not paths:
         raise SystemExit(f"no tapes in {data_dir}; run scripts/fetch_binance.py first")
-    jobs = expand(paths, minutes, step_ms, latency_ms)
+    jobs = expand(paths, minutes, step_ms, latency_ms, latency_sweep)
     t0 = time.perf_counter()
     workers = workers or available_cpus()
     if workers > 1:
@@ -246,6 +248,8 @@ def summary_markdown(agg: dict) -> str:
           "|---" * (1 + len(next(iter(agg["table"].values()))["per_symbol_pnl"])) + "|"]
     for name, r in agg["table"].items():
         L.append(f"| {name} | " + " | ".join(_f(v) for _, v in sorted(r["per_symbol_pnl"].items())) + " |")
+    if not agg["latency"]:
+        return "\n".join(L) + "\n"
     L += ["", "## Latency sensitivity (order latency in ms)", "",
           "| Strategy | Latency | PnL (USDT) | Edge (bps) | Adverse (bps) |", "|---|---|---|---|---|"]
     for s, d in agg["latency"].items():

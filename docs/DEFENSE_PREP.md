@@ -45,7 +45,7 @@ What the replay *does* show:
   (−0.73 vs −1.05 bps); without it, Aegis lost to AS on those days (t = −6.3).
 * Aegis beats the touch-joiner by +6.3 USDT per segment held out (t = 10.3).
 * Aegis never breaches its position limit. The touch-joiner and the
-  fixed-spread maker breach theirs 12 to 113 times once cancels take time to land.
+  fixed-spread maker breach theirs 6 to 113 times once cancels take time to land.
 
 What did *not* work: deciding faster (50–100 ms) bought more toxic fills and
 lost more; a queue-imbalance filter had no effect. What would make it

@@ -1,6 +1,6 @@
 # Evaluation summary
 
-* runs: **374**, simulated steps: **1,122,000**, wall time: **13.0s** on 16 worker(s)
+* runs: **374**, simulated steps: **1,122,000**, wall time: **13.6s** on 16 worker(s)
 * invariant violations across all runs: **0**
 * PnL in tick-lots, marked to the true fundamental at session end; mean +/- 95% CI across seeds
 

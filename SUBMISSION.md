@@ -8,7 +8,7 @@
 A market maker earns the spread from uninformed flow but faces **adverse selection** (informed traders and snipers hit quotes before moves) and **inventory risk** (one-sided flow builds positions that trends and jumps punish). Goal: profitable quoting under hard limits against unseen regimes and opponents.
 
 ## 2. Solution Approach with Use Case
-1. `make run` (pinned container, or hash-locked virtualenv without Docker) runs 93 tests, 374 simulated sessions and 2,430 real-data replays in under a minute; CI checks both.
+1. `make run` (pinned container, or hash-locked virtualenv without Docker) runs 93 tests, 374 simulated sessions and 1,566 real-data replays in under a minute; CI checks both.
 2. The agent sees only venue data (book, tape, own fills/orders) and returns place/cancel actions; `serve-stdio` (JSON lines) plugs into tournaments.
 
 **Trade-offs:** makers act one step stale (realistic latency); integer-only ledger, zero dependencies (exact conservation); disjoint, wider out-of-sample (OOS) scenarios.
@@ -57,7 +57,7 @@ Tests: Hypothesis properties, fuzzing, degenerate books, duplicated/missed fills
 * Nobody profits, even before fees; half a tick is below the 2 bps retail fee.
 * Held out (108 segments), edge: Aegis −0.73 bps, Avellaneda–Stoikov −1.05, touch −1.35, naive −1.73. Aegis beats touch +6.3 USDT/segment (t=10.3), ties Avellaneda–Stoikov.
 * The spread gate, chosen on 5 Mar, adds +1.19 USDT/segment held out (t=8.0, every symbol-day).
-* Baselines breach limits under latency 12–113 times; Aegis never.
+* Baselines breach limits under latency 6–113 times; Aegis never.
 
 ## 7. Trade-Off Analysis & Scalability Limits
 **Trade-offs:** Python trades throughput for auditability; discrete time misses intra-step queue races; one level per side gives up volume.

@@ -116,12 +116,12 @@ def main(argv: list[str] | None = None) -> int:
         if a.cmd == "replay":
             kw = {"minutes": a.segment_minutes, "step_ms": a.step_ms, "latency_ms": a.latency_ms}
         if getattr(a, "data", None):
-            runs = [(Path(a.data), "real")]
-        else:  # the development day, then the held-out days
-            runs = [(DATA_DIR, "real"), (HOLDOUT_DIR, "real_holdout")]
-        for data, sub_dir in runs:
+            runs = [(Path(a.data), "real", True)]
+        else:  # the development day, then the held-out days (latency sweep: dev day only)
+            runs = [(DATA_DIR, "real", True), (HOLDOUT_DIR, "real_holdout", False)]
+        for data, sub_dir, sweep in runs:
             if any(Path(data).glob("*.csv.gz")):
-                r = replay_eval(out / sub_dir, data, workers=a.workers, **kw)
+                r = replay_eval(out / sub_dir, data, workers=a.workers, latency_sweep=sweep, **kw)
                 print(f"\n[{sub_dir}: {Path(data).name}]")
                 _print_replay(r, out / sub_dir)
                 rc = rc or (1 if r["agent_violations"] or r["total_errors"] else 0)

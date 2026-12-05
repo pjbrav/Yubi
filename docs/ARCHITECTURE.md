@@ -244,7 +244,8 @@ futures data** that it was never tuned on.
 * `data/real/` is the **development day** (5 Mar 2024). `data/real_holdout/`
   holds **two held-out days** (12 and 20 Mar 2024) downloaded only after the
   spread gate was fixed; no decision was ever made on them. `make run`
-  replays both and reports them separately.
+  replays both and reports them separately (the latency sweep runs on the
+  development day only, to stay inside the 3-minute budget).
 * The committed excerpts store integer ticks and quantity
   steps. Tick size and quantity step are inferred from the data (GCD of all
   observed values), and book states are thinned to 100 ms.
