@@ -8,7 +8,7 @@
 A market maker earns the spread from uninformed flow but faces **adverse selection** (informed traders and snipers hit quotes before moves) and **inventory risk** (one-sided flow builds risky positions). Goal: profitable quoting under hard limits against unseen regimes and opponents.
 
 ## 2. Solution Approach with Use Case
-1. `make run` (pinned container, or hash-locked virtualenv without Docker) runs 100 tests, 342 simulated sessions and 1,458 real-data replays in about a minute; CI checks both.
+1. `make run` (pinned container, or hash-locked virtualenv without Docker) runs 100 tests, 342 simulated sessions and 1,458 real-data replays; CI checks both within 3 minutes.
 2. The agent sees only venue data (book, tape, own fills/orders) and returns place/cancel actions; `serve-stdio` (JSON lines) plugs into tournaments.
 
 **Trade-offs:** makers act one step stale (realistic latency); integer-only ledger, zero dependencies (exact conservation); disjoint, wider out-of-sample (OOS) scenarios.
@@ -52,7 +52,7 @@ Tests: Hypothesis properties, fuzzing, degenerate books, duplicate/missed fills,
 
 **Real Binance data** (TRX/AAVE/NEAR perpetuals, 25 ms latency; tuned 5 Mar, held out 12/20 Mar, confirmed 26/28 Mar):
 * Held out (108 segments): Aegis beats Avellaneda–Stoikov (+0.40 USDT/segment, t=6.6) and touch-joining (+6.6, t=10.5).
-* Spread gate: +1.19 USDT/segment held out (t=8.0); widening it to 3 ticks added +0.09 on confirmation days (t=4.6).
+* Spread gate: +1.19 USDT/segment held out (t=8.0); 3 ticks add +0.09 on confirmation days (t=4.6).
 * **Real product:** in hftbacktest's engine, its GLFT grid example beats Aegis held out (+3.4 USDT/hour, t=2.4; only one profitable before fees) with ~4× the inventory; Aegis beats its queue-based example (t=3.6). All lose at the 2 bps retail fee.
 * Baselines breach limits 6–113 times under latency; Aegis never.
 
@@ -62,7 +62,7 @@ Tests: Hypothesis properties, fuzzing, degenerate books, duplicate/missed fills,
 **At 10×:** Rust tick ladder for the engine (10–20 µs/op); delta feeds and a PyO3 hot path; a shared risk aggregator for many instruments.
 
 ## 8. AI Assistance Audit Log
-**Tool:** Claude Opus 5.5 (Claude Code).
+**Tools:** Claude Opus 5.5 and Sonnet 5.5 (Claude Code).
 
 **AI flaws caught and fixed:**
 1. **Wrong markout reference.** Markouts used the post-fill mid, hiding adverse moves; fixed: pre-fill mid.
