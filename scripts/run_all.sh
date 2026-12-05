@@ -6,8 +6,18 @@ set -eu
 START=$(date +%s)
 OUT="${MM_OUT:-/app/reports}"
 mkdir -p "$OUT" 2>/dev/null || true
-if [ ! -w "$OUT" ]; then
-  echo "warning: $OUT is not writable by uid $(id -u); writing reports to /tmp/reports instead"
+# A bind-mounted reports/ dir can hold files from an earlier run (or a fresh
+# git checkout) owned by another uid, e.g. the host user. We may not be able to
+# overwrite those, but a writable directory lets us delete them first.
+for f in summary.md dashboard.html results.json bench.json; do rm -f "$OUT/$f" 2>/dev/null || true; done
+# a stale subdirectory we cannot empty (foreign owner, mode 755) is moved aside
+rm -rf "$OUT/real" 2>/dev/null || mv "$OUT/real" "$OUT/real.stale.$$" 2>/dev/null || true
+STALE=""
+for f in summary.md dashboard.html results.json bench.json real/results.json; do
+  [ -e "$OUT/$f" ] && [ ! -w "$OUT/$f" ] && STALE="$f"
+done
+if [ ! -w "$OUT" ] || [ -n "$STALE" ]; then
+  echo "warning: $OUT (or $STALE in it) is not writable by uid $(id -u); writing reports to /tmp/reports instead"
   OUT=/tmp/reports
   mkdir -p "$OUT"
 fi

@@ -57,8 +57,9 @@ observed, so CI can gate on it directly.
 | `reports/bench.json` | Matching-engine throughput, agent decision-latency percentiles, simulator steps/s |
 | `reports/real/summary.md` | Real-market replay: PnL, markouts, adverse selection, edge vs. fees, latency sweep |
 
-The repo already contains a committed `reports/` from the default run, plus
-`reports/full/` from the larger spec.
+`reports/` is output-only (untracked). The repo ships `sample_reports/` from the
+default run, plus `sample_reports/full/` from the larger spec, so you can read
+the results without running anything.
 
 ## Architecture and execution flow
 
