@@ -2,7 +2,7 @@
 **Candidate Name:** Parth Jaiswal
 **Institution & Roll Identifier:** Vellore Institute of Technology (VIT) | 23BRS1323
 **GitHub Repository Link:** https://github.com/pjbrav/Yubi
-**Target Commit Hash:** c972c2318f6a2db430fcf2c1a08ad6a3ecf88586
+**Target Commit Hash:** a43d9c39bba7435ebcd2dbf257e97c7425a4017a
 
 ## 1. Problem Definition
 A market maker earns the spread from uninformed flow but faces **adverse selection** (informed traders and snipers hit quotes before moves) and **inventory risk** (one-sided flow builds risky positions). Goal: profitable quoting under hard limits against unseen regimes and opponents.

@@ -35,7 +35,7 @@ when `make` is not installed.
 
 Measured on a 16-core Windows laptop: Docker path **57 s** with a cached
 image (the very first build adds the base-image pull); local path **50 s**.
-On a 4-core GitHub runner: Docker 139 s, local 96 s, base image pull included. CI (`.github/workflows/ci.yml`) runs both paths
+On a 4-core GitHub runner: Docker 139–158 s, local 96–104 s, base image pull included. CI (`.github/workflows/ci.yml`) runs both paths
 on a clean Ubuntu runner on every push and fails if either exceeds 3 minutes.
 
 Without `make` or Git Bash (Windows PowerShell 5.1 has no `&&`):
