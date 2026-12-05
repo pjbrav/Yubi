@@ -114,7 +114,10 @@ def expand(paths: list[Path], minutes: int, step_ms: int, latency_ms: int,
             base = {"path": str(p), "seg": s, "minutes": minutes, "step_ms": step_ms}
             for name in STRATEGIES:
                 jobs.append({**base, "strategy": name, "latency_ms": latency_ms, "suite": "main"})
+            # the main run already covers latency_ms; replaying it would only duplicate it
             for lat in (LATENCY_SWEEP if latency_sweep else ()):
+                if lat == latency_ms:
+                    continue
                 for name in LATENCY_STRATEGIES:
                     jobs.append({**base, "strategy": name, "latency_ms": lat, "suite": "latency"})
     return jobs
@@ -154,7 +157,10 @@ def aggregate(results: list[dict]) -> dict:
             paired[other] = paired_test([a[c] for c in common], [b[c] for c in common])
 
     lat: dict = {}
-    for r in (x for x in results if x["suite"] == "latency"):
+    swept = any(x["suite"] == "latency" for x in results)
+    # the main run is the sweep's point at the main latency (it is not replayed twice)
+    for r in (x for x in results if x["suite"] == "latency"
+              or (swept and x["suite"] == "main" and x["strategy"] in LATENCY_STRATEGIES)):
         lat.setdefault(r["strategy"], {}).setdefault(r["latency_ms"], []).append(r)
     latency = {s: {str(l): {"pnl": _summ(rs, "pnl"), "edge_bps": _summ(rs, "edge_bps"),
                             "adverse_bps": _summ(rs, "adverse_bps")}

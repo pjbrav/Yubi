@@ -1,8 +1,8 @@
 # Real-market replay (Binance USD-M perpetuals)
 
-810 replays, 10-minute segments, decisions every 250 ms, order latency 25 ms. Aegis position-limit violations: **0**; strategy errors: **0**.
+702 replays, 10-minute segments, decisions every 250 ms, order latency 25 ms. Aegis position-limit violations: **0**; strategy errors: **0**.
 
-Baseline limit breaches (cancel/replace that ignores in-flight orders): naive @ 25 ms: 23, touch @ 25 ms: 46, touch @ 100 ms: 54, touch @ 200 ms: 113.
+Baseline limit breaches (cancel/replace that ignores in-flight orders): naive @ 25 ms: 23, touch @ 25 ms: 23, touch @ 100 ms: 54, touch @ 200 ms: 113.
 
 | Tape | Tick | Lot | Trades | Book updates |
 |---|---|---|---|---|

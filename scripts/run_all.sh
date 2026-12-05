@@ -24,14 +24,26 @@ if [ ! -w "$OUT" ] || [ -n "$STALE" ]; then
   mkdir -p "$OUT"
 fi
 
-echo "== [1/2] invariant, property-based, edge-case and adversarial test suite =="
-python -m pytest
-
-echo "== [2/2] evaluation suites + benchmarks (spec: ${MM_SPEC:-data/eval_spec.json}) =="
+echo "== [1/2] test suite (runs alongside the evaluation; its report follows) and [2/2] evaluation suites + benchmarks (spec: ${MM_SPEC:-data/eval_spec.json}) =="
+# The tests use one core and the evaluation spreads over all of them, so running
+# them together hides the tests' wall time. Both must pass.
+TEST_LOG=$(mktemp)
+python -m pytest > "$TEST_LOG" 2>&1 &
+TEST_PID=$!
+EVAL_RC=0
 if [ -n "${MM_WORKERS:-}" ]; then
-  python -m mm all --spec "${MM_SPEC:-data/eval_spec.json}" --out "$OUT" --workers "$MM_WORKERS"
+  python -m mm all --spec "${MM_SPEC:-data/eval_spec.json}" --out "$OUT" --workers "$MM_WORKERS" || EVAL_RC=$?
 else
-  python -m mm all --spec "${MM_SPEC:-data/eval_spec.json}" --out "$OUT"
+  python -m mm all --spec "${MM_SPEC:-data/eval_spec.json}" --out "$OUT" || EVAL_RC=$?
+fi
+TEST_RC=0
+wait "$TEST_PID" || TEST_RC=$?
+echo "== test suite =="
+cat "$TEST_LOG"
+rm -f "$TEST_LOG"
+if [ "$TEST_RC" -ne 0 ] || [ "$EVAL_RC" -ne 0 ]; then
+  echo "FAILED: tests exit $TEST_RC, evaluation exit $EVAL_RC"
+  exit 1
 fi
 
 echo "== done in $(( $(date +%s) - START ))s; reports in $OUT (summary.md, dashboard.html, results.json, bench.json) =="

@@ -37,6 +37,7 @@ and its invariants are checked on every fill.
 from __future__ import annotations
 
 import time
+from collections import deque
 from dataclasses import dataclass, field
 
 from mm.agents.base import Strategy
@@ -44,6 +45,9 @@ from mm.core.types import (
     BookSnapshot, CancelOrder, Observation, OpenOrder, OwnFill, PlaceOrder, Side, Trade,
 )
 from mm.replay.tape import BOOK, Tape
+
+
+SIDE_OF = {1: Side.BUY, -1: Side.SELL}   # aggressor code -> Side (the tape stores +1 / -1)
 
 
 @dataclass(slots=True)
@@ -95,7 +99,7 @@ def replay(strategy: Strategy, tape: Tape, lot: int, step_ms: int = 250,
     res = ReplayResult(strategy.name, lot, step_ms, latency_ms)
     limit = strategy.max_position
     orders: dict[int, _VOrder] = {}
-    pending: list[tuple[int, object, int]] = []  # (arrival_ms, action, venue order id), FIFO
+    pending: deque[tuple[int, object, int]] = deque()  # (arrival_ms, action, venue order id), FIFO
     book: list[int] | None = None                # [bid, bid_qty, ask, ask_qty]
     next_oid = 1
     next_fill = 1
@@ -126,7 +130,7 @@ def replay(strategy: Strategy, tape: Tape, lot: int, step_ms: int = 250,
 
     def arrive(t_now: int) -> None:
         while pending and pending[0][0] <= t_now:
-            _, act, oid = pending.pop(0)
+            _, act, oid = pending.popleft()
             if isinstance(act, CancelOrder):
                 orders.pop(act.order_id, None)
                 continue
@@ -149,6 +153,8 @@ def replay(strategy: Strategy, tape: Tape, lot: int, step_ms: int = 250,
             orders[oid] = _VOrder(oid, act.side, act.price, act.qty * lot, q)
 
     def on_book(t: int, bid: int, bq: int, ask: int, aq: int) -> None:
+        if not orders:
+            return
         for o in list(orders.values()):
             if o.side is Side.BUY:
                 if ask <= o.price:            # a seller now quotes at/through us: at most its size
@@ -166,6 +172,8 @@ def replay(strategy: Strategy, tape: Tape, lot: int, step_ms: int = 250,
                     o.queue = 0
 
     def on_trade(t: int, px: int, q: int, agg: int) -> None:
+        if not orders:
+            return
         hit = Side.BUY if agg == -1 else Side.SELL   # a sell aggressor hits resting buys
         for o in list(orders.values()):
             if o.side is not hit:
@@ -188,12 +196,13 @@ def replay(strategy: Strategy, tape: Tape, lot: int, step_ms: int = 250,
         t_end = tape.t_start + (k + 1) * step_ms
         while i < len(ev) and ev[i][0] < t_end:
             e = ev[i]
-            arrive(e[0])
+            if pending and pending[0][0] <= e[0]:
+                arrive(e[0])
             if e[1] == BOOK:
                 book = [e[2], e[3], e[4], e[5]]
                 on_book(e[0], *book)
             else:
-                step_trades.append(Trade(e[2], max(1, e[3] // lot), Side(e[4])))
+                step_trades.append(Trade(e[2], max(1, e[3] // lot), SIDE_OF[e[4]]))
                 on_trade(e[0], e[2], e[3], e[4])
             i += 1
         arrive(t_end)

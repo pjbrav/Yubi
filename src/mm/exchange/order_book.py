@@ -81,6 +81,20 @@ class OrderBook:
             out.append(OpenOrder(o.order_id, o.side, o.price, o.qty))
         return tuple(out)
 
+    def resting_totals(self, owner: str) -> tuple[int, int]:
+        """(total resting buy qty, total resting sell qty) of ``owner``."""
+        buys = sells = 0
+        ids = self._by_owner.get(owner)
+        if ids:
+            orders = self._orders
+            for oid in ids:
+                o = orders[oid]
+                if o.side is Side.BUY:
+                    buys += o.qty
+                else:
+                    sells += o.qty
+        return buys, sells
+
     def get_order(self, order_id: int) -> Order | None:
         return self._orders.get(order_id)
 

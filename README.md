@@ -33,9 +33,9 @@ Both paths run the same `scripts/run_all.sh` with the same environment
 `make run-docker` / `make run-local`, or with `MM_MODE=docker|local sh scripts/run.sh`
 when `make` is not installed.
 
-Measured on a 16-core Windows laptop: Docker path **57 s** with a cached
-image (the very first build adds the base-image pull); local path **50 s**.
-On a 4-core GitHub runner: Docker 139–158 s, local 96–104 s, base image pull included. CI (`.github/workflows/ci.yml`) runs both paths
+Measured on a 16-core Windows laptop: Docker path **37 s** with a cached
+image (the very first build adds the base-image pull); local path **43 s**.
+On a 4-core GitHub runner both paths are being re-timed after the latest speed-up. CI (`.github/workflows/ci.yml`) runs both paths
 on a clean Ubuntu runner on every push and fails if either exceeds 3 minutes.
 
 Without `make` or Git Bash (Windows PowerShell 5.1 has no `&&`):
@@ -44,8 +44,10 @@ Without `make` or Git Bash (Windows PowerShell 5.1 has no `&&`):
 docker build -t aegis-mm:1.0.0 .; if ($?) { docker run --rm -v "${PWD}/reports:/app/reports" aegis-mm:1.0.0 }
 ```
 
-The process exits non-zero if any test fails or any invariant violation is
-observed, so CI can gate on it directly.
+The test suite runs alongside the evaluation (it uses one core, the evaluation
+uses all of them), and its report is printed after it. The process exits
+non-zero if any test fails or any invariant violation is observed, so CI can
+gate on it directly.
 
 ## What you get
 

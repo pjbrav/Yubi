@@ -297,12 +297,7 @@ class Market:
             if lim <= 0:
                 continue
             pos = self.pos[s.name]
-            buys = sells = 0
-            for o in self.book.open_orders(s.name):
-                if o.side is Side.BUY:
-                    buys += o.qty
-                else:
-                    sells += o.qty
+            buys, sells = self.book.resting_totals(s.name)
             if abs(pos) > lim:
                 self.violations.append(f"t={self.t} {s.name} |position| {pos} > {lim}")
             if pos + buys > lim or pos - sells < -lim:

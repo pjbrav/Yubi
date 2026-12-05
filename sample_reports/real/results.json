@@ -611,11 +611,11 @@
    }
   }
  },
- "total_violations": 236,
+ "total_violations": 213,
  "agent_violations": 0,
  "violations_by_strategy": {
   "naive @ 25 ms": 23,
-  "touch @ 25 ms": 46,
+  "touch @ 25 ms": 23,
   "touch @ 100 ms": 54,
   "touch @ 200 ms": 113
  },
@@ -833,8 +833,8 @@
    ]
   }
  ],
- "n_jobs": 810,
- "elapsed_s": 8.192694299999857,
+ "n_jobs": 702,
+ "elapsed_s": 6.904956800019136,
  "workers": 16,
  "segment_minutes": 10,
  "step_ms": 250,
