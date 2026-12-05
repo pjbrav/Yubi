@@ -22,6 +22,7 @@ REGISTRY: dict[str, Factory] = {
     "aegis_no_alpha": lambda n: AegisAgent(
         AegisConfig(alpha_flow=0.0, alpha_ofi=0.0), name="aegis_no_alpha"),
     "aegis_no_join": lambda n: AegisAgent(AegisConfig(join_touch=False), name="aegis_no_join"),
+    "aegis_no_gate": lambda n: AegisAgent(AegisConfig(min_street_spread=0), name="aegis_no_gate"),
 }
 
 

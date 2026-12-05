@@ -58,6 +58,11 @@ class AegisConfig:
     toxic_size_floor: float = 0.3       # min fraction of base size under toxicity
 
     join_touch: bool = True             # move up to the street touch when edge allows
+    # Spread gate: when the street spread (own orders excluded) is narrower than
+    # this many ticks, only inventory-reducing quotes are kept. At a 1-tick
+    # spread the half-tick captured is below the expected adverse move
+    # (measured on real Binance data, confirmed on held-out days). 0 = off.
+    min_street_spread: int = 2
 
     # --- execution hygiene ----------------------------------------------------------
     reprice_hysteresis: int = 1         # keep a resting quote up to N ticks *more passive*
@@ -79,5 +84,7 @@ class AegisConfig:
             raise ValueError("max_position must be >= base_size")
         if self.min_half_spread <= 0 or self.max_half_spread < self.min_half_spread:
             raise ValueError("bad half-spread bounds")
+        if self.min_street_spread < 0:
+            raise ValueError("min_street_spread must be >= 0")
         if self.markout_horizon < 1:
             raise ValueError("markout_horizon must be >= 1")

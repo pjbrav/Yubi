@@ -2,24 +2,24 @@
   "env": {
     "python": "3.11.9",
     "implementation": "CPython",
-    "machine": "x86_64",
-    "system": "Linux"
+    "machine": "AMD64",
+    "system": "Windows"
   },
   "matching_engine": {
     "ops": 200000,
-    "seconds": 1.9913649320000033,
-    "ops_per_sec": 100433.62559324193,
+    "seconds": 3.84825290000299,
+    "ops_per_sec": 51971.63627157784,
     "fills": 67076,
-    "mean_ns_per_op": 9956.824660000017
+    "mean_ns_per_op": 19241.26450001495
   },
   "agent_latency": {
     "decisions": 6000,
-    "p50_us": 31.945,
-    "p90_us": 40.042,
-    "p99_us": 89.826,
-    "p999_us": 193.437,
-    "max_us": 689.572,
-    "sim_steps_per_sec": 10863.201290367255,
+    "p50_us": 40.4,
+    "p90_us": 69.9,
+    "p99_us": 163.4,
+    "p999_us": 322.5,
+    "max_us": 694.9,
+    "sim_steps_per_sec": 7807.875257104655,
     "violations": 0
   }
 }

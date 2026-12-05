@@ -148,6 +148,22 @@ the street spread is ≥ 3 ticks, **but never closer to r than
 can be and is never loosened. The ablation measures this component at
 +10.8k PnL per session (t = 13).
 
+### 4.5b Spread gate (`min_street_spread = 2`)
+
+When the street spread (own orders excluded) is a single tick, the agent keeps
+only quotes that *reduce* inventory. Half a tick is less than the adverse move
+that typically follows a fill there: on the development day, Aegis fills taken
+at a 1-tick spread lost 0.95 ticks per lot after 30 s, while fills at wider
+spreads were about break-even (−0.05). The gate was fixed on that day, then
+tested on two later days it had never seen (§7): +1.19 USDT per segment,
+t = 8.0, better on all six symbol-days. It never fires in isolated simulator
+runs (the street spread there is ≥ 3 ticks) and is neutral in crowded
+head-to-head runs (+148 tick-lots, t = 1.3).
+
+Two other ideas were tested and rejected on the same evidence: deciding
+faster (100 ms or 50 ms steps) bought more toxic fills and lost money
+(t = −1.2 and −2.2), and a queue-imbalance filter showed no effect (t = −0.5).
+
 ### 4.6 Risk (`risk.py`): defence in depth
 
 **Stage 1, `shape`:**
@@ -225,7 +241,11 @@ futures data** that it was never tuned on.
 * Binance public daily files from data.binance.vision: `bookTicker` (every
   best bid/offer change) and `aggTrades` (every print, with its aggressor side).
 * Every zip is checked against Binance's published SHA-256 before use.
-* The committed excerpt in `data/real/` stores integer ticks and quantity
+* `data/real/` is the **development day** (5 Mar 2024). `data/real_holdout/`
+  holds **two held-out days** (12 and 20 Mar 2024) downloaded only after the
+  spread gate was fixed; no decision was ever made on them. `make run`
+  replays both and reports them separately.
+* The committed excerpts store integer ticks and quantity
   steps. Tick size and quantity step are inferred from the data (GCD of all
   observed values), and book states are thinned to 100 ms.
 
@@ -254,6 +274,22 @@ open-source HFT backtesters (hftbacktest's risk-averse queue model):
 Segments are 10 minutes from a cold start, paired across strategies by
 segment. A latency sweep (5, 25, 100 and 200 ms) shows how much edge
 survives slower infrastructure.
+
+**Results** (25 ms latency; PnL in USDT per 10-minute segment; edge in bps):
+
+| | Dev day (54 segments) | Held-out days (108 segments) |
+|---|---|---|
+| Aegis | +0.04 PnL, −0.70 bps | −0.59 PnL, −0.73 bps |
+| Aegis without spread gate | −0.80, −1.01 | −1.79, −1.15 |
+| Avellaneda–Stoikov | −0.75, −0.43 | −0.65, −1.05 |
+| Touch-joiner | −19.35, −2.07 | −6.90, −1.35 |
+| Naive | −11.39, −2.61 | −1.62, −1.73 |
+
+No passive strategy profits after Binance's 2 bps retail fee: half a tick is
+0.36 bps (TRX) to 1.17 bps (NEAR). Touch joining, worth +10.8k in the
+simulator, slightly hurts on real data (−0.27 USDT per segment held out,
+t = −4.9); it is kept because the simulator and tournament reward competing
+for flow, and the gate already removes its worst fills.
 
 **What it cannot show:**
 * market impact and queue displacement by our own size;

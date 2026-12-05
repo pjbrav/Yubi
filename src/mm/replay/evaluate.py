@@ -36,7 +36,9 @@ from mm.replay.engine import ReplayResult, replay
 from mm.replay.tape import Tape, load, lot_steps, segments
 
 DATA_DIR = Path(__file__).resolve().parents[3] / "data" / "real"
-STRATEGIES = ["aegis", "touch", "naive", "avellaneda", "aegis_no_toxicity", "aegis_no_join"]
+# days recorded after the agent was frozen on DATA_DIR; never used for any decision
+HOLDOUT_DIR = Path(__file__).resolve().parents[3] / "data" / "real_holdout"
+STRATEGIES = ["aegis", "touch", "naive", "avellaneda", "aegis_no_gate", "aegis_no_toxicity", "aegis_no_join"]
 LATENCY_SWEEP = [5, 25, 100, 200]
 LATENCY_STRATEGIES = ["aegis", "touch"]
 MARKOUT_S = (1, 5, 30)

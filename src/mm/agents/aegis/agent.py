@@ -185,7 +185,11 @@ class AegisAgent(Strategy):
         frac = clamp(1.0 - tox_score, cfg.toxic_size_floor, 1.0)
         size = max(cfg.min_size, int(round(cfg.base_size * frac)))
 
-        desired = {Side.BUY: Quote(bid_px, size), Side.SELL: Quote(ask_px, size)}
+        desired: dict[Side, Quote | None] = {Side.BUY: Quote(bid_px, size), Side.SELL: Quote(ask_px, size)}
+        if cfg.min_street_spread and book.best_ask - book.best_bid < cfg.min_street_spread:
+            for side in (Side.BUY, Side.SELL):
+                if position * int(side) >= 0:     # would add to (or open) inventory
+                    desired[side] = None
         shaped = self.risk.shape(desired, position, book)
         actions = reconcile(shaped, obs.open_orders, cfg.reprice_hysteresis)
         actions = self.risk.pre_trade_check(actions, position, obs.open_orders, mid)

@@ -1,0 +1,1041 @@
+{
+ "table": {
+  "aegis": {
+   "pnl": [
+    -0.5913641203703703,
+    0.19243755297548695
+   ],
+   "net_retail_pnl": [
+    -1.6235196518703703,
+    0.4471745512078808
+   ],
+   "edge_bps": [
+    -0.7340672609607772,
+    0.16988867935113094
+   ],
+   "spread_bps": [
+    0.23847822117815537,
+    0.0844903662891594
+   ],
+   "markout_1s_bps": [
+    -0.7953029357939629,
+    0.1394640114802385
+   ],
+   "markout_5s_bps": [
+    -0.6570567632794615,
+    0.2110532432700871
+   ],
+   "markout_30s_bps": [
+    -0.5260467524628792,
+    0.2412463649442283
+   ],
+   "adverse_bps": [
+    0.7645249736410347,
+    0.259565450802751
+   ],
+   "sharpe": [
+    -1.7849252589678484,
+    0.37653866351326515
+   ],
+   "max_drawdown": [
+    0.6473375,
+    0.19850844754672028
+   ],
+   "notional": [
+    5160.777657500001,
+    1320.0809497686773
+   ],
+   "per_symbol_pnl": {
+    "AAVEUSDT": [
+     -1.14575,
+     0.40883927648035434
+    ],
+    "NEARUSDT": [
+     -0.5307916666666667,
+     0.34382232930392004
+    ],
+    "TRXUSDT": [
+     -0.09755069444444445,
+     0.07408053440261685
+    ]
+   },
+   "n": 108,
+   "win_frac_positive": 0.09259259259259259,
+   "max_abs_inventory": 38,
+   "limit": 100
+  },
+  "touch": {
+   "pnl": [
+    -6.903819120370371,
+    1.3134221875985521
+   ],
+   "net_retail_pnl": [
+    -16.421510142537038,
+    2.221661245468075
+   ],
+   "edge_bps": [
+    -1.3468189152990249,
+    0.20580999483962817
+   ],
+   "spread_bps": [
+    -0.039606475686624926,
+    0.025526855435750458
+   ],
+   "markout_1s_bps": [
+    -1.1104459039937873,
+    0.06669734484077137
+   ],
+   "markout_5s_bps": [
+    -1.2195530531672292,
+    0.075510871828545
+   ],
+   "markout_30s_bps": [
+    -1.305726271617684,
+    0.13682392467257487
+   ],
+   "adverse_bps": [
+    1.2661197959310593,
+    0.14252309796496246
+   ],
+   "sharpe": [
+    -1.4950286974860556,
+    0.2282341534750658
+   ],
+   "max_drawdown": [
+    8.816185231481482,
+    1.3752740822992189
+   ],
+   "notional": [
+    47588.45511083333,
+    5283.206489889094
+   ],
+   "per_symbol_pnl": {
+    "AAVEUSDT": [
+     -7.684124999999999,
+     2.1899122508758704
+    ],
+    "NEARUSDT": [
+     -10.156430555555556,
+     2.6203193506720224
+    ],
+    "TRXUSDT": [
+     -2.8709018055555555,
+     1.3030508033171273
+    ]
+   },
+   "n": 108,
+   "win_frac_positive": 0.09259259259259259,
+   "max_abs_inventory": 105,
+   "limit": 100
+  },
+  "naive": {
+   "pnl": [
+    -1.6215414814814817,
+    1.0017367467637435
+   ],
+   "net_retail_pnl": [
+    -3.4849587271111115,
+    1.280707870766825
+   ],
+   "edge_bps": [
+    -1.7343448604679397,
+    1.457798556658942
+   ],
+   "spread_bps": [
+    0.6977341519887992,
+    0.1027640548830744
+   ],
+   "markout_1s_bps": [
+    -1.0614587307390406,
+    0.10120497456177523
+   ],
+   "markout_5s_bps": [
+    -1.135658908178504,
+    0.18784889322689338
+   ],
+   "markout_30s_bps": [
+    -1.194031250757573,
+    0.30534770469645955
+   ],
+   "adverse_bps": [
+    1.8917654027463724,
+    0.330288562035175
+   ],
+   "sharpe": [
+    -0.3693237593846425,
+    0.2731487338590055
+   ],
+   "max_drawdown": [
+    4.625232638888889,
+    1.139406440839398
+   ],
+   "notional": [
+    9317.086228148148,
+    1998.9436914366047
+   ],
+   "per_symbol_pnl": {
+    "AAVEUSDT": [
+     -1.9940138888888892,
+     1.9383793815075612
+    ],
+    "NEARUSDT": [
+     -2.491541666666667,
+     2.3050006952647593
+    ],
+    "TRXUSDT": [
+     -0.37906888888888896,
+     0.5423829957725862
+    ]
+   },
+   "n": 108,
+   "win_frac_positive": 0.4351851851851852,
+   "max_abs_inventory": 105,
+   "limit": 100
+  },
+  "avellaneda": {
+   "pnl": [
+    -0.6493935648148148,
+    0.12309041896859307
+   ],
+   "net_retail_pnl": [
+    -1.770802103962963,
+    0.2716126679900643
+   ],
+   "edge_bps": [
+    -1.0455031341927155,
+    0.2872322341842179
+   ],
+   "spread_bps": [
+    0.7297803783720576,
+    0.10697500603418093
+   ],
+   "markout_1s_bps": [
+    -1.0219124534982675,
+    0.10180685290988134
+   ],
+   "markout_5s_bps": [
+    -1.0620730185760885,
+    0.14953840033543792
+   ],
+   "markout_30s_bps": [
+    -1.1868625757000455,
+    0.18637342503856547
+   ],
+   "adverse_bps": [
+    1.916642954072103,
+    0.2276450703179677
+   ],
+   "sharpe": [
+    -2.1892451522011496,
+    0.38067275443606635
+   ],
+   "max_drawdown": [
+    0.8366030092592593,
+    0.1211279920422437
+   ],
+   "notional": [
+    5607.042695740741,
+    800.7561547864585
+   ],
+   "per_symbol_pnl": {
+    "AAVEUSDT": [
+     -0.8065694444444444,
+     0.2029737178577872
+    ],
+    "NEARUSDT": [
+     -0.9784027777777778,
+     0.22302013422208714
+    ],
+    "TRXUSDT": [
+     -0.16320847222222223,
+     0.10632118663539225
+    ]
+   },
+   "n": 108,
+   "win_frac_positive": 0.12037037037037036,
+   "max_abs_inventory": 39,
+   "limit": 100
+  },
+  "aegis_no_gate": {
+   "pnl": [
+    -1.785145601851852,
+    0.4249933713677082
+   ],
+   "net_retail_pnl": [
+    -4.578733443907407,
+    0.7651348300730347
+   ],
+   "edge_bps": [
+    -1.145558138124456,
+    0.1442838195643647
+   ],
+   "spread_bps": [
+    0.2730111076344479,
+    0.06457065309795275
+   ],
+   "markout_1s_bps": [
+    -1.0636999060971537,
+    0.08181618452491832
+   ],
+   "markout_5s_bps": [
+    -1.1493754977073378,
+    0.09892941877679153
+   ],
+   "markout_30s_bps": [
+    -1.18669860038371,
+    0.1378703173324239
+   ],
+   "adverse_bps": [
+    1.459709708018158,
+    0.16147561436836363
+   ],
+   "sharpe": [
+    -2.592340819146312,
+    0.35630667404563376
+   ],
+   "max_drawdown": [
+    2.034779537037037,
+    0.41791875456702104
+   ],
+   "notional": [
+    13967.939210277777,
+    1919.539065156373
+   ],
+   "per_symbol_pnl": {
+    "AAVEUSDT": [
+     -2.1720833333333336,
+     0.5550033538020814
+    ],
+    "NEARUSDT": [
+     -2.673513888888889,
+     1.0444877685801883
+    ],
+    "TRXUSDT": [
+     -0.5098395833333333,
+     0.19026149316138044
+    ]
+   },
+   "n": 108,
+   "win_frac_positive": 0.06481481481481481,
+   "max_abs_inventory": 49,
+   "limit": 100
+  },
+  "aegis_no_toxicity": {
+   "pnl": [
+    -0.7074550925925926,
+    0.2553518377823796
+   ],
+   "net_retail_pnl": [
+    -1.9305804194814815,
+    0.6133414186307881
+   ],
+   "edge_bps": [
+    -0.7099052592989459,
+    0.19621683524915584
+   ],
+   "spread_bps": [
+    0.23358856234067424,
+    0.08744284489167435
+   ],
+   "markout_1s_bps": [
+    -0.7067283450297543,
+    0.16544978884108552
+   ],
+   "markout_5s_bps": [
+    -0.6120190303769725,
+    0.24750290277244688
+   ],
+   "markout_30s_bps": [
+    -0.48510498032706945,
+    0.24638810842161185
+   ],
+   "adverse_bps": [
+    0.7186935426677437,
+    0.27228863470096637
+   ],
+   "sharpe": [
+    -1.8352052815158526,
+    0.4246417456878762
+   ],
+   "max_drawdown": [
+    0.7586064351851852,
+    0.2551783687565796
+   ],
+   "notional": [
+    6115.626634444444,
+    1815.3394511068504
+   ],
+   "per_symbol_pnl": {
+    "AAVEUSDT": [
+     -1.4337638888888888,
+     0.5708501755618077
+    ],
+    "NEARUSDT": [
+     -0.5910694444444444,
+     0.4259205696388973
+    ],
+    "TRXUSDT": [
+     -0.09753194444444445,
+     0.11119150528451045
+    ]
+   },
+   "n": 108,
+   "win_frac_positive": 0.09259259259259259,
+   "max_abs_inventory": 25,
+   "limit": 100
+  },
+  "aegis_no_join": {
+   "pnl": [
+    -0.32475601851851854,
+    0.11346218846311605
+   ],
+   "net_retail_pnl": [
+    -0.944698730074074,
+    0.2597941357173317
+   ],
+   "edge_bps": [
+    -0.7397718768385244,
+    0.24403971659982476
+   ],
+   "spread_bps": [
+    0.32264949372444685,
+    0.11414042808818574
+   ],
+   "markout_1s_bps": [
+    -0.7265174065291595,
+    0.18790618925515795
+   ],
+   "markout_5s_bps": [
+    -0.5847094814291494,
+    0.24215968764643395
+   ],
+   "markout_30s_bps": [
+    -0.47722690795815736,
+    0.2826141588691651
+   ],
+   "adverse_bps": [
+    0.7998764016826043,
+    0.3228386717373383
+   ],
+   "sharpe": [
+    -1.1724035483957815,
+    0.3039562108045314
+   ],
+   "max_drawdown": [
+    0.3942873148148148,
+    0.1201901908341248
+   ],
+   "notional": [
+    3099.7135577777776,
+    784.450343263964
+   ],
+   "per_symbol_pnl": {
+    "AAVEUSDT": [
+     -0.6248472222222223,
+     0.2668667464384103
+    ],
+    "NEARUSDT": [
+     -0.2995138888888889,
+     0.1771416647793184
+    ],
+    "TRXUSDT": [
+     -0.04990694444444445,
+     0.040640719464602494
+    ]
+   },
+   "n": 108,
+   "win_frac_positive": 0.1111111111111111,
+   "max_abs_inventory": 37,
+   "limit": 100
+  }
+ },
+ "paired_vs_aegis": {
+  "touch": {
+   "mean_diff": 6.312455,
+   "ci95": 1.21487202456302,
+   "t_stat": 10.300431228221854,
+   "win_rate": 0.9074074074074074,
+   "n": 108
+  },
+  "naive": {
+   "mean_diff": 1.0301773611111111,
+   "ci95": 0.916667720276018,
+   "t_stat": 2.2278590281727473,
+   "win_rate": 0.5092592592592593,
+   "n": 108
+  },
+  "avellaneda": {
+   "mean_diff": 0.05802944444444446,
+   "ci95": 0.15559075088540078,
+   "t_stat": 0.7393537487660866,
+   "win_rate": 0.5370370370370371,
+   "n": 108
+  },
+  "aegis_no_gate": {
+   "mean_diff": 1.1937814814814816,
+   "ci95": 0.2972956082490295,
+   "t_stat": 7.960200138547009,
+   "win_rate": 0.9259259259259259,
+   "n": 108
+  },
+  "aegis_no_toxicity": {
+   "mean_diff": 0.11609097222222224,
+   "ci95": 0.09861826040835224,
+   "t_stat": 2.3336125621567025,
+   "win_rate": 0.4074074074074074,
+   "n": 108
+  },
+  "aegis_no_join": {
+   "mean_diff": -0.2666081018518518,
+   "ci95": 0.10777454523124307,
+   "t_stat": -4.903935925539337,
+   "win_rate": 0.12962962962962962,
+   "n": 108
+  }
+ },
+ "latency": {
+  "aegis": {
+   "5": {
+    "pnl": [
+     -0.5633122222222222,
+     0.1936838973176953
+    ],
+    "edge_bps": [
+     -0.7515201619680537,
+     0.16907345099623464
+    ],
+    "adverse_bps": [
+     0.8490679963449027,
+     0.25873968337648134
+    ]
+   },
+   "25": {
+    "pnl": [
+     -0.5913641203703703,
+     0.19243755297548695
+    ],
+    "edge_bps": [
+     -0.7340672609607772,
+     0.16988867935113094
+    ],
+    "adverse_bps": [
+     0.7645249736410347,
+     0.259565450802751
+    ]
+   },
+   "100": {
+    "pnl": [
+     -0.6158255555555556,
+     0.2231880309001811
+    ],
+    "edge_bps": [
+     -0.7106425865828281,
+     0.15697636903210452
+    ],
+    "adverse_bps": [
+     0.8982846211792072,
+     0.2031614117248837
+    ]
+   },
+   "200": {
+    "pnl": [
+     -0.5569586111111111,
+     0.18266493096600706
+    ],
+    "edge_bps": [
+     -0.8465356711803852,
+     0.2035311753110897
+    ],
+    "adverse_bps": [
+     1.0700173928410135,
+     0.30354511785608185
+    ]
+   }
+  },
+  "touch": {
+   "5": {
+    "pnl": [
+     -6.960751666666666,
+     1.3252334769041227
+    ],
+    "edge_bps": [
+     -1.3318020816475427,
+     0.20228900346892784
+    ],
+    "adverse_bps": [
+     1.2823223337764686,
+     0.14371893794032795
+    ]
+   },
+   "25": {
+    "pnl": [
+     -6.903819120370371,
+     1.3134221875985521
+    ],
+    "edge_bps": [
+     -1.3468189152990249,
+     0.20580999483962817
+    ],
+    "adverse_bps": [
+     1.2661197959310593,
+     0.14252309796496246
+    ]
+   },
+   "100": {
+    "pnl": [
+     -5.486326018518519,
+     1.1785474697166212
+    ],
+    "edge_bps": [
+     -1.4040149493223553,
+     0.254147794566258
+    ],
+    "adverse_bps": [
+     1.347288112239825,
+     0.15261674824748678
+    ]
+   },
+   "200": {
+    "pnl": [
+     -4.259014861111111,
+     1.1418795752321715
+    ],
+    "edge_bps": [
+     -1.3554263899813859,
+     0.30182530993253914
+    ],
+    "adverse_bps": [
+     1.2985365944023488,
+     0.13334646150433227
+    ]
+   }
+  }
+ },
+ "total_violations": 105,
+ "agent_violations": 0,
+ "violations_by_strategy": {
+  "naive @ 25 ms": 22,
+  "touch @ 25 ms": 12,
+  "touch @ 100 ms": 34,
+  "touch @ 200 ms": 37
+ },
+ "total_errors": 0,
+ "violation_samples": [
+  "t=497961 |position| -103 > limit 100",
+  "t=412061 |position| 105 > limit 100",
+  "t=446567 |position| 103 > limit 100",
+  "t=446656 |position| 105 > limit 100",
+  "t=930098 |position| 105 > limit 100",
+  "t=930506 |position| 103 > limit 100",
+  "t=930098 |position| 105 > limit 100",
+  "t=930506 |position| 103 > limit 100",
+  "t=961273 |position| 103 > limit 100",
+  "t=1454275 |position| 104 > limit 100"
+ ],
+ "error_samples": [],
+ "tapes": [
+  {
+   "file": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+   "symbol": "AAVEUSDT",
+   "date": "2024-03-12",
+   "start_utc": "11:00",
+   "minutes": 60,
+   "tick_size": "0.01",
+   "qty_step": "0.1",
+   "lot_qty": "0.1",
+   "n_trades": 5953,
+   "n_book": 15363,
+   "sources": [
+    {
+     "sha256": "85f276552c659ee5abb41ee4b67b8eda65b02bac33a5876d1cd22c63a0eeecd5",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/AAVEUSDT/AAVEUSDT-bookTicker-2024-03-12.zip"
+    },
+    {
+     "sha256": "6165fe8a591369c9d0d41829db3bc20d762767fe491ade187bcf88d62d0b6567",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/AAVEUSDT/AAVEUSDT-aggTrades-2024-03-12.zip"
+    }
+   ]
+  },
+  {
+   "file": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+   "symbol": "AAVEUSDT",
+   "date": "2024-03-12",
+   "start_utc": "16:00",
+   "minutes": 60,
+   "tick_size": "0.01",
+   "qty_step": "0.1",
+   "lot_qty": "0.1",
+   "n_trades": 17326,
+   "n_book": 24665,
+   "sources": [
+    {
+     "sha256": "85f276552c659ee5abb41ee4b67b8eda65b02bac33a5876d1cd22c63a0eeecd5",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/AAVEUSDT/AAVEUSDT-bookTicker-2024-03-12.zip"
+    },
+    {
+     "sha256": "6165fe8a591369c9d0d41829db3bc20d762767fe491ade187bcf88d62d0b6567",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/AAVEUSDT/AAVEUSDT-aggTrades-2024-03-12.zip"
+    }
+   ]
+  },
+  {
+   "file": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+   "symbol": "AAVEUSDT",
+   "date": "2024-03-12",
+   "start_utc": "19:00",
+   "minutes": 60,
+   "tick_size": "0.01",
+   "qty_step": "0.1",
+   "lot_qty": "0.1",
+   "n_trades": 10077,
+   "n_book": 18057,
+   "sources": [
+    {
+     "sha256": "85f276552c659ee5abb41ee4b67b8eda65b02bac33a5876d1cd22c63a0eeecd5",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/AAVEUSDT/AAVEUSDT-bookTicker-2024-03-12.zip"
+    },
+    {
+     "sha256": "6165fe8a591369c9d0d41829db3bc20d762767fe491ade187bcf88d62d0b6567",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/AAVEUSDT/AAVEUSDT-aggTrades-2024-03-12.zip"
+    }
+   ]
+  },
+  {
+   "file": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+   "symbol": "AAVEUSDT",
+   "date": "2024-03-20",
+   "start_utc": "11:00",
+   "minutes": 60,
+   "tick_size": "0.01",
+   "qty_step": "0.1",
+   "lot_qty": "0.1",
+   "n_trades": 5796,
+   "n_book": 16743,
+   "sources": [
+    {
+     "sha256": "379b2d244bee3de7343823587548b7f34d1ea6b6793d5fb36fa123356683460f",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/AAVEUSDT/AAVEUSDT-bookTicker-2024-03-20.zip"
+    },
+    {
+     "sha256": "2e97fd0d46994d3d6e6c20c069617b59ea2c7ae9f9f63b586c4bbab8f95749d8",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/AAVEUSDT/AAVEUSDT-aggTrades-2024-03-20.zip"
+    }
+   ]
+  },
+  {
+   "file": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+   "symbol": "AAVEUSDT",
+   "date": "2024-03-20",
+   "start_utc": "16:00",
+   "minutes": 60,
+   "tick_size": "0.01",
+   "qty_step": "0.1",
+   "lot_qty": "0.1",
+   "n_trades": 19774,
+   "n_book": 26853,
+   "sources": [
+    {
+     "sha256": "379b2d244bee3de7343823587548b7f34d1ea6b6793d5fb36fa123356683460f",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/AAVEUSDT/AAVEUSDT-bookTicker-2024-03-20.zip"
+    },
+    {
+     "sha256": "2e97fd0d46994d3d6e6c20c069617b59ea2c7ae9f9f63b586c4bbab8f95749d8",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/AAVEUSDT/AAVEUSDT-aggTrades-2024-03-20.zip"
+    }
+   ]
+  },
+  {
+   "file": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+   "symbol": "AAVEUSDT",
+   "date": "2024-03-20",
+   "start_utc": "19:00",
+   "minutes": 60,
+   "tick_size": "0.01",
+   "qty_step": "0.1",
+   "lot_qty": "0.1",
+   "n_trades": 9103,
+   "n_book": 22504,
+   "sources": [
+    {
+     "sha256": "379b2d244bee3de7343823587548b7f34d1ea6b6793d5fb36fa123356683460f",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/AAVEUSDT/AAVEUSDT-bookTicker-2024-03-20.zip"
+    },
+    {
+     "sha256": "2e97fd0d46994d3d6e6c20c069617b59ea2c7ae9f9f63b586c4bbab8f95749d8",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/AAVEUSDT/AAVEUSDT-aggTrades-2024-03-20.zip"
+    }
+   ]
+  },
+  {
+   "file": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+   "symbol": "NEARUSDT",
+   "date": "2024-03-12",
+   "start_utc": "11:00",
+   "minutes": 60,
+   "tick_size": "0.001",
+   "qty_step": "1",
+   "lot_qty": "1",
+   "n_trades": 22404,
+   "n_book": 25202,
+   "sources": [
+    {
+     "sha256": "f8ad917035ebba3d748a48a841be19581b53b0f8099d35c6c24fc1d624c70e4b",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/NEARUSDT/NEARUSDT-bookTicker-2024-03-12.zip"
+    },
+    {
+     "sha256": "3a9c144b38807d95a7f3f6d2a5e0364dcc434ab32a6bfedf8c3b319013718b11",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/NEARUSDT/NEARUSDT-aggTrades-2024-03-12.zip"
+    }
+   ]
+  },
+  {
+   "file": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+   "symbol": "NEARUSDT",
+   "date": "2024-03-12",
+   "start_utc": "16:00",
+   "minutes": 60,
+   "tick_size": "0.001",
+   "qty_step": "1",
+   "lot_qty": "1",
+   "n_trades": 46482,
+   "n_book": 31306,
+   "sources": [
+    {
+     "sha256": "f8ad917035ebba3d748a48a841be19581b53b0f8099d35c6c24fc1d624c70e4b",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/NEARUSDT/NEARUSDT-bookTicker-2024-03-12.zip"
+    },
+    {
+     "sha256": "3a9c144b38807d95a7f3f6d2a5e0364dcc434ab32a6bfedf8c3b319013718b11",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/NEARUSDT/NEARUSDT-aggTrades-2024-03-12.zip"
+    }
+   ]
+  },
+  {
+   "file": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+   "symbol": "NEARUSDT",
+   "date": "2024-03-12",
+   "start_utc": "19:00",
+   "minutes": 60,
+   "tick_size": "0.001",
+   "qty_step": "1",
+   "lot_qty": "2",
+   "n_trades": 17160,
+   "n_book": 24476,
+   "sources": [
+    {
+     "sha256": "f8ad917035ebba3d748a48a841be19581b53b0f8099d35c6c24fc1d624c70e4b",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/NEARUSDT/NEARUSDT-bookTicker-2024-03-12.zip"
+    },
+    {
+     "sha256": "3a9c144b38807d95a7f3f6d2a5e0364dcc434ab32a6bfedf8c3b319013718b11",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/NEARUSDT/NEARUSDT-aggTrades-2024-03-12.zip"
+    }
+   ]
+  },
+  {
+   "file": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+   "symbol": "NEARUSDT",
+   "date": "2024-03-20",
+   "start_utc": "11:00",
+   "minutes": 60,
+   "tick_size": "0.001",
+   "qty_step": "1",
+   "lot_qty": "3",
+   "n_trades": 26583,
+   "n_book": 30552,
+   "sources": [
+    {
+     "sha256": "1bf92f8cfeaf473d7b8a15140dc96a6fc030e9a6e7ffc9d72b014b5d00a02081",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/NEARUSDT/NEARUSDT-bookTicker-2024-03-20.zip"
+    },
+    {
+     "sha256": "742d66cc9cab5c67f07b3ad72329df00bc5234abc137e696c277d8feec721f22",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/NEARUSDT/NEARUSDT-aggTrades-2024-03-20.zip"
+    }
+   ]
+  },
+  {
+   "file": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+   "symbol": "NEARUSDT",
+   "date": "2024-03-20",
+   "start_utc": "16:00",
+   "minutes": 60,
+   "tick_size": "0.001",
+   "qty_step": "1",
+   "lot_qty": "2",
+   "n_trades": 42499,
+   "n_book": 33355,
+   "sources": [
+    {
+     "sha256": "1bf92f8cfeaf473d7b8a15140dc96a6fc030e9a6e7ffc9d72b014b5d00a02081",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/NEARUSDT/NEARUSDT-bookTicker-2024-03-20.zip"
+    },
+    {
+     "sha256": "742d66cc9cab5c67f07b3ad72329df00bc5234abc137e696c277d8feec721f22",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/NEARUSDT/NEARUSDT-aggTrades-2024-03-20.zip"
+    }
+   ]
+  },
+  {
+   "file": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+   "symbol": "NEARUSDT",
+   "date": "2024-03-20",
+   "start_utc": "19:00",
+   "minutes": 60,
+   "tick_size": "0.001",
+   "qty_step": "1",
+   "lot_qty": "2",
+   "n_trades": 33609,
+   "n_book": 31841,
+   "sources": [
+    {
+     "sha256": "1bf92f8cfeaf473d7b8a15140dc96a6fc030e9a6e7ffc9d72b014b5d00a02081",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/NEARUSDT/NEARUSDT-bookTicker-2024-03-20.zip"
+    },
+    {
+     "sha256": "742d66cc9cab5c67f07b3ad72329df00bc5234abc137e696c277d8feec721f22",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/NEARUSDT/NEARUSDT-aggTrades-2024-03-20.zip"
+    }
+   ]
+  },
+  {
+   "file": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+   "symbol": "TRXUSDT",
+   "date": "2024-03-12",
+   "start_utc": "11:00",
+   "minutes": 60,
+   "tick_size": "0.00001",
+   "qty_step": "1",
+   "lot_qty": "624",
+   "n_trades": 2959,
+   "n_book": 15496,
+   "sources": [
+    {
+     "sha256": "d8da090c4a772e2f7bcfd024efe17a2c8d5358f7d79a6c9e4471306e3dafb370",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/TRXUSDT/TRXUSDT-bookTicker-2024-03-12.zip"
+    },
+    {
+     "sha256": "4729008ee4db4e43d29ce4730c9cd5c09721df2b8673502a5e15918d1c2ae9f3",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/TRXUSDT/TRXUSDT-aggTrades-2024-03-12.zip"
+    }
+   ]
+  },
+  {
+   "file": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+   "symbol": "TRXUSDT",
+   "date": "2024-03-12",
+   "start_utc": "16:00",
+   "minutes": 60,
+   "tick_size": "0.00001",
+   "qty_step": "1",
+   "lot_qty": "261",
+   "n_trades": 5044,
+   "n_book": 19374,
+   "sources": [
+    {
+     "sha256": "d8da090c4a772e2f7bcfd024efe17a2c8d5358f7d79a6c9e4471306e3dafb370",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/TRXUSDT/TRXUSDT-bookTicker-2024-03-12.zip"
+    },
+    {
+     "sha256": "4729008ee4db4e43d29ce4730c9cd5c09721df2b8673502a5e15918d1c2ae9f3",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/TRXUSDT/TRXUSDT-aggTrades-2024-03-12.zip"
+    }
+   ]
+  },
+  {
+   "file": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+   "symbol": "TRXUSDT",
+   "date": "2024-03-12",
+   "start_utc": "19:00",
+   "minutes": 60,
+   "tick_size": "0.00001",
+   "qty_step": "1",
+   "lot_qty": "516",
+   "n_trades": 2712,
+   "n_book": 15601,
+   "sources": [
+    {
+     "sha256": "d8da090c4a772e2f7bcfd024efe17a2c8d5358f7d79a6c9e4471306e3dafb370",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/TRXUSDT/TRXUSDT-bookTicker-2024-03-12.zip"
+    },
+    {
+     "sha256": "4729008ee4db4e43d29ce4730c9cd5c09721df2b8673502a5e15918d1c2ae9f3",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/TRXUSDT/TRXUSDT-aggTrades-2024-03-12.zip"
+    }
+   ]
+  },
+  {
+   "file": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+   "symbol": "TRXUSDT",
+   "date": "2024-03-20",
+   "start_utc": "11:00",
+   "minutes": 60,
+   "tick_size": "0.00001",
+   "qty_step": "1",
+   "lot_qty": "159",
+   "n_trades": 5972,
+   "n_book": 15843,
+   "sources": [
+    {
+     "sha256": "ec2889519f6a7c0907843a58db194e038b061bff5fe65b45de830f10cc74868b",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/TRXUSDT/TRXUSDT-bookTicker-2024-03-20.zip"
+    },
+    {
+     "sha256": "567fa872467e24ad0e9cf0062fffde6f662f4dae5309dab09ff6e2db5d89afa4",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/TRXUSDT/TRXUSDT-aggTrades-2024-03-20.zip"
+    }
+   ]
+  },
+  {
+   "file": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+   "symbol": "TRXUSDT",
+   "date": "2024-03-20",
+   "start_utc": "16:00",
+   "minutes": 60,
+   "tick_size": "0.00001",
+   "qty_step": "1",
+   "lot_qty": "68",
+   "n_trades": 11814,
+   "n_book": 20804,
+   "sources": [
+    {
+     "sha256": "ec2889519f6a7c0907843a58db194e038b061bff5fe65b45de830f10cc74868b",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/TRXUSDT/TRXUSDT-bookTicker-2024-03-20.zip"
+    },
+    {
+     "sha256": "567fa872467e24ad0e9cf0062fffde6f662f4dae5309dab09ff6e2db5d89afa4",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/TRXUSDT/TRXUSDT-aggTrades-2024-03-20.zip"
+    }
+   ]
+  },
+  {
+   "file": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+   "symbol": "TRXUSDT",
+   "date": "2024-03-20",
+   "start_utc": "19:00",
+   "minutes": 60,
+   "tick_size": "0.00001",
+   "qty_step": "1",
+   "lot_qty": "66",
+   "n_trades": 6867,
+   "n_book": 17796,
+   "sources": [
+    {
+     "sha256": "ec2889519f6a7c0907843a58db194e038b061bff5fe65b45de830f10cc74868b",
+     "url": "https://data.binance.vision/data/futures/um/daily/bookTicker/TRXUSDT/TRXUSDT-bookTicker-2024-03-20.zip"
+    },
+    {
+     "sha256": "567fa872467e24ad0e9cf0062fffde6f662f4dae5309dab09ff6e2db5d89afa4",
+     "url": "https://data.binance.vision/data/futures/um/daily/aggTrades/TRXUSDT/TRXUSDT-aggTrades-2024-03-20.zip"
+    }
+   ]
+  }
+ ],
+ "n_jobs": 1620,
+ "elapsed_s": 13.874203800020041,
+ "workers": 16,
+ "segment_minutes": 10,
+ "step_ms": 250,
+ "latency_ms": 25,
+ "retail_maker_bps": 2.0
+}

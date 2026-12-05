@@ -40,3 +40,8 @@ idea sits in which file.
    Binance data every passive strategy loses before fees at 250 ms decision
    speed. What separates them is how *much* adverse selection they absorb
    and whether their risk limits survive cancel latency.
+7. **Choose when to trade, not only where to quote.** Refusing new inventory
+   at a 1-tick spread improved real-data PnL on held-out days (t = 8.0),
+   while reacting faster made things worse. Test fixes on data you did not
+   look at: an attractive imbalance pattern in bucketed fills failed the
+   paired test.

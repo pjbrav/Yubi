@@ -127,3 +127,29 @@ def test_agent_never_violates_limits_on_arbitrary_observations(bids, asks, pos, 
         if book.is_two_sided and book.bids[0][0] < book.asks[0][0]:
             for a in p:
                 assert (a.side is B and a.price < book.asks[0][0]) or (a.side is S and a.price > book.bids[0][0])
+
+
+TIGHT = BookSnapshot(((9999, 10), (9998, 10)), ((10000, 10), (10001, 10)))   # 1-tick street spread
+
+
+def test_spread_gate_on_by_default_and_open_at_wide_spread():
+    assert AegisConfig().min_street_spread == 2
+    off = AegisAgent(AegisConfig(min_street_spread=0))
+    assert {a.side for a in places(off.on_observation(obs(book=TIGHT)))} == {B, S}
+    assert {a.side for a in places(AegisAgent().on_observation(obs()))} == {B, S}   # 4-tick spread
+
+
+def test_spread_gate_keeps_only_inventory_reducing_quotes():
+    cfg = AegisConfig(min_street_spread=2)
+    assert places(AegisAgent(cfg).on_observation(obs(book=TIGHT))) == []          # flat: nothing
+    long_ = places(AegisAgent(cfg).on_observation(obs(book=TIGHT, position=10, cash=-99990)))
+    assert {a.side for a in long_} == {S}
+    short = places(AegisAgent(cfg).on_observation(obs(book=TIGHT, position=-10, cash=99990)))
+    assert {a.side for a in short} == {B}
+
+
+def test_spread_gate_cancels_resting_inventory_adding_quotes():
+    cfg = AegisConfig(min_street_spread=2)
+    live = (OpenOrder(1, B, 9998, 5), OpenOrder(2, S, 10001, 5))
+    acts = AegisAgent(cfg).on_observation(obs(book=TIGHT, open_orders=live))
+    assert set(acts) == {CancelOrder(1), CancelOrder(2)}

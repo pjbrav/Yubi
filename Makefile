@@ -45,7 +45,8 @@ replay:
 
 ## Rebuild data/real from Binance public data (network; checksums verified)
 fetch-data:
-	python scripts/fetch_binance.py --date 2024-03-05 --symbols TRXUSDT AAVEUSDT NEARUSDT --windows 06:00/60 15:00/60
+	python scripts/fetch_binance.py --date 2024-03-05 --symbols TRXUSDT AAVEUSDT NEARUSDT --windows 11:00/60 16:00/60 19:00/60
+	for d in 2024-03-12 2024-03-20; do python scripts/fetch_binance.py --date $$d --symbols TRXUSDT AAVEUSDT NEARUSDT --windows 11:00/60 16:00/60 19:00/60 --out data/real_holdout || exit 1; done
 
 clean:
 	rm -rf .pytest_cache .hypothesis **/__pycache__

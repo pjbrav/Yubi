@@ -11,9 +11,11 @@ mkdir -p "$OUT" 2>/dev/null || true
 # overwrite those, but a writable directory lets us delete them first.
 for f in summary.md dashboard.html results.json bench.json; do rm -f "$OUT/$f" 2>/dev/null || true; done
 # a stale subdirectory we cannot empty (foreign owner, mode 755) is moved aside
-rm -rf "$OUT/real" 2>/dev/null || mv "$OUT/real" "$OUT/real.stale.$$" 2>/dev/null || true
+for d in real real_holdout; do
+  rm -rf "$OUT/$d" 2>/dev/null || mv "$OUT/$d" "$OUT/$d.stale.$$" 2>/dev/null || true
+done
 STALE=""
-for f in summary.md dashboard.html results.json bench.json real/results.json; do
+for f in summary.md dashboard.html results.json bench.json real/results.json real_holdout/results.json; do
   [ -e "$OUT/$f" ] && [ ! -w "$OUT/$f" ] && STALE="$f"
 done
 if [ ! -w "$OUT" ] || [ -n "$STALE" ]; then

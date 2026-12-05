@@ -18,9 +18,9 @@ Runtime dependencies: **none** (pure Python 3.11 standard library).
 make run
 ```
 
-`make run` runs the 90-test invariant suite, all four simulator evaluation
+`make run` runs the 93-test invariant suite, all four simulator evaluation
 suites (374 sessions, 1.12 M steps), the real-market replay on recorded
-Binance data, and the benchmarks. Reports go to
+Binance data (a development day and two held-out days), and the benchmarks. Reports go to
 `./reports/`. It picks the runtime automatically, through `scripts/run.sh`:
 
 | Path | When | What it does |
@@ -55,7 +55,8 @@ observed, so CI can gate on it directly.
 | `reports/summary.md` | Every table: PnL ± CI, Sharpe, max drawdown, edge/lot, toxic share, inventory vs. limit, paired tests |
 | `reports/results.json` | Raw aggregates plus the exact spec used |
 | `reports/bench.json` | Matching-engine throughput, agent decision-latency percentiles, simulator steps/s |
-| `reports/real/summary.md` | Real-market replay: PnL, markouts, adverse selection, edge vs. fees, latency sweep |
+| `reports/real/summary.md` | Real-market replay, development day: PnL, markouts, adverse selection, edge vs. fees, latency sweep |
+| `reports/real_holdout/summary.md` | The same on two held-out days never used for any decision |
 
 `reports/` is output-only (untracked). The repo ships `sample_reports/` from the
 default run, plus `sample_reports/full/` from the larger spec, so you can read
@@ -82,6 +83,7 @@ the results without running anything.
 │ GLFT stationary quotes: reservation = fair − q·c2, half-spread = c1 + c2/2                         │
 │ Overlays: markout penalty per side · VPIN excess · jump cool-down · size shrink under toxicity    │
 │ Edge-constrained touch joining (never closer to reservation than the required edge)               │
+│ Spread gate: at a 1-tick street spread, only inventory-reducing quotes                            │
 │ RiskManager.shape (caps, reduce-only, no-cross, fat-finger) ─► reconcile (keep queue priority)    │
 │ RiskManager.pre_trade_check: independent worst-case-exposure gate, rate limit, kill switch        │
 └───────────────────────────────────────────────────────────────────────────────────────────────────┘
@@ -106,9 +108,10 @@ src/mm/
   eval/                    registry (incl. ablations), runner (parallel), metrics, report, bench
   adapters/stdio.py        JSON-lines tournament adapter (fail-safe)
   replay/                  real-market replay: tape loader, queue-aware fill engine, evaluation
-tests/                     90 tests: unit, Hypothesis property tests, fuzzing, chaos agent, stress, replay fill rules
+tests/                     93 tests: unit, Hypothesis property tests, fuzzing, chaos agent, stress, replay fill rules
 data/eval_spec.json        default evaluation spec (time-boxed); eval_spec_full.json (more seeds)
-data/real/                 recorded Binance USD-M excerpts (SHA-256-verified source, see header)
+data/real/                 recorded Binance USD-M excerpts, development day (SHA-256-verified source)
+data/real_holdout/         two held-out days, used only for final checks
 scripts/fetch_binance.py   rebuilds data/real from data.binance.vision (stdlib only)
 scripts/run.sh             `make run`: Docker if reachable, else hash-locked local venv
 scripts/run_all.sh         shared entrypoint: tests -> evaluation -> benchmarks
@@ -127,8 +130,9 @@ python -m mm replay --latency-ms 100                                            
 MM_SPEC=my_spec.json MM_WORKERS=4 sh scripts/run_all.sh                                # custom data
 ```
 
-**Real-market data.** `data/real/` holds one-hour excerpts of Binance USD-M
-perpetual futures (top of book plus every trade). They are rebuilt by
+**Real-market data.** `data/real/` (5 Mar 2024) and `data/real_holdout/`
+(12 and 20 Mar 2024) hold one-hour excerpts of Binance USD-M perpetual
+futures (top of book plus every trade). They are rebuilt by
 `make fetch-data` from data.binance.vision, with each source file checked
 against Binance's SHA-256. To test another day or symbol, run
 `python scripts/fetch_binance.py --date YYYY-MM-DD --symbols XUSDT --windows HH:MM/60 --out my_tapes`

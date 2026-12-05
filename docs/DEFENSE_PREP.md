@@ -36,16 +36,22 @@ captured. That is what the industry expects: one-tick crypto books are a
 queue-priority game won by microsecond infrastructure and maker rebates.
 
 What the replay *does* show:
-* Aegis loses half as much per traded dollar as the simple touch-joiner
-  (edge −1.0 vs −2.1 bps) and beats it by +18.6 USDT per segment (t = 2.8).
-* The toxicity layer is significantly positive on real flow (t = 2.4).
+* A per-fill breakdown found where the loss comes from: fills at a 1-tick
+  spread (−0.95 ticks per lot after 30 s); wider-spread fills broke even.
+* The resulting **spread gate** (no new inventory at a 1-tick spread) was
+  fixed on 5 March, then confirmed on 12 and 20 March, which it had never
+  seen: +1.19 USDT per segment, t = 8.0, better on every symbol-day. With it,
+  Aegis ties Avellaneda–Stoikov on PnL and loses less per dollar
+  (−0.73 vs −1.05 bps); without it, Aegis lost to AS on those days (t = −6.3).
+* Aegis beats the touch-joiner by +6.3 USDT per segment held out (t = 10.3).
 * Aegis never breaches its position limit. The touch-joiner and the
-  fixed-spread maker breach theirs 23 to 113 times once cancels take time to land.
+  fixed-spread maker breach theirs 12 to 113 times once cancels take time to land.
 
-What I would change for a real desk: faster decisions (event-driven, not
-250 ms), a minimum-edge filter that stops quoting when the expected markout
-exceeds the spread, and calibration to the venue's fee tier. I did **not**
-re-tune on this data, because that would overfit the test set.
+What did *not* work: deciding faster (50–100 ms) bought more toxic fills and
+lost more; a queue-imbalance filter had no effect. What would make it
+profitable is structural, not a parameter: a rebate fee tier, instruments
+whose spread is several ticks wide in bps, or queue priority from resting
+early, which the deliberately pessimistic queue model cannot credit.
 
 **Q: Why GLFT and not Avellaneda–Stoikov?**
 AS quotes depend on the time remaining (T − t). For a continuously running
@@ -62,9 +68,8 @@ included as a baseline, and Aegis beats it by +16.7k OOS (t = 10.5).
   *smarter* adversaries than the ones simulated, which is what the live round
   is likely to contain.
 
-On **real** Binance flow the same layer is significantly positive (+3.3 USDT
-per segment, t = 2.4, 81% of segments). Real toxic flow is better at
-picking off stale quotes than the simulated adversaries are.
+On **real** Binance flow the same layer is positive on both the development
+day (+2.1 USDT per segment, t = 2.1) and the held-out days (+0.12, t = 2.3).
 
 The report states both results rather than inflating either.
 

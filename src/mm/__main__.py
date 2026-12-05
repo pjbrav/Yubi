@@ -5,7 +5,7 @@
     python -m mm bench     [--out ...]
     python -m mm serve-stdio
     python -m mm run       --scenario toxic --seed 1 --strategies aegis naive [--h2h]
-    python -m mm replay    [--data data/real] [--out reports/real] [--workers N]
+    python -m mm replay    [--data DIR] [--out reports] [--workers N]   (default: data/real, data/real_holdout)
 
 Exit code is non-zero if any invariant violation was observed.
 """
@@ -110,18 +110,23 @@ def main(argv: list[str] | None = None) -> int:
         _print_eval(agg, out)
         rc = 1 if agg["total_violations"] else 0
     if a.cmd in ("all", "replay"):
-        from mm.replay.evaluate import DATA_DIR, evaluate as replay_eval
+        from mm.replay.evaluate import DATA_DIR, HOLDOUT_DIR, evaluate as replay_eval
 
         kw = {}
         if a.cmd == "replay":
             kw = {"minutes": a.segment_minutes, "step_ms": a.step_ms, "latency_ms": a.latency_ms}
-        data = getattr(a, "data", None) or DATA_DIR
-        if any(Path(data).glob("*.csv.gz")):
-            r = replay_eval(out / "real", data, workers=a.workers, **kw)
-            _print_replay(r, out / "real")
-            rc = rc or (1 if r["agent_violations"] or r["total_errors"] else 0)
-        else:
-            print(f"\n(no real-market tapes in {data}; skipping replay)")
+        if getattr(a, "data", None):
+            runs = [(Path(a.data), "real")]
+        else:  # the development day, then the held-out days
+            runs = [(DATA_DIR, "real"), (HOLDOUT_DIR, "real_holdout")]
+        for data, sub_dir in runs:
+            if any(Path(data).glob("*.csv.gz")):
+                r = replay_eval(out / sub_dir, data, workers=a.workers, **kw)
+                print(f"\n[{sub_dir}: {Path(data).name}]")
+                _print_replay(r, out / sub_dir)
+                rc = rc or (1 if r["agent_violations"] or r["total_errors"] else 0)
+            else:
+                print(f"\n(no real-market tapes in {data}; skipping replay)")
     if a.cmd in ("all", "bench"):
         from mm.eval.bench import run_bench
 
