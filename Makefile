@@ -1,7 +1,7 @@
 IMAGE ?= aegis-mm:1.0.0
 REPORTS := $(CURDIR)/reports
 
-.PHONY: run run-docker run-local build docker-run test eval eval-full bench replay fetch-data local-install clean
+.PHONY: run run-docker run-local build docker-run test eval eval-full bench replay replay-confirm fetch-data local-install clean
 
 ## One command: tests + full evaluation + benchmarks.
 ## Uses the pinned container when Docker is reachable, otherwise the
@@ -43,10 +43,15 @@ bench:
 replay:
 	PYTHONPATH=src python -m mm replay --out reports
 
+## Confirmation days (2024-03-26/28) that chose spread-gate 3 over 2; not in `make run`
+replay-confirm:
+	PYTHONPATH=src python -m mm replay --data data/real_confirm --out reports/confirm
+
 ## Rebuild data/real from Binance public data (network; checksums verified)
 fetch-data:
 	python scripts/fetch_binance.py --date 2024-03-05 --symbols TRXUSDT AAVEUSDT NEARUSDT --windows 11:00/60 16:00/60 19:00/60
 	for d in 2024-03-12 2024-03-20; do python scripts/fetch_binance.py --date $$d --symbols TRXUSDT AAVEUSDT NEARUSDT --windows 11:00/60 16:00/60 19:00/60 --out data/real_holdout || exit 1; done
+	for d in 2024-03-26 2024-03-28; do python scripts/fetch_binance.py --date $$d --symbols TRXUSDT AAVEUSDT NEARUSDT --windows 11:00/60 16:00/60 19:00/60 --out data/real_confirm || exit 1; done
 
 clean:
 	rm -rf .pytest_cache .hypothesis **/__pycache__

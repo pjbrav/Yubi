@@ -130,12 +130,16 @@ def test_agent_never_violates_limits_on_arbitrary_observations(bids, asks, pos, 
 
 
 TIGHT = BookSnapshot(((9999, 10), (9998, 10)), ((10000, 10), (10001, 10)))   # 1-tick street spread
+TWO = BookSnapshot(((9999, 10), (9998, 10)), ((10001, 10), (10002, 10)))     # 2-tick street spread
 
 
 def test_spread_gate_on_by_default_and_open_at_wide_spread():
-    assert AegisConfig().min_street_spread == 2
+    assert AegisConfig().min_street_spread == 3
     off = AegisAgent(AegisConfig(min_street_spread=0))
     assert {a.side for a in places(off.on_observation(obs(book=TIGHT)))} == {B, S}
+    assert places(AegisAgent().on_observation(obs(book=TWO))) == []                 # 2 ticks: gated
+    two = AegisAgent(AegisConfig(min_street_spread=2))
+    assert {a.side for a in places(two.on_observation(obs(book=TWO)))} == {B, S}
     assert {a.side for a in places(AegisAgent().on_observation(obs()))} == {B, S}   # 4-tick spread
 
 

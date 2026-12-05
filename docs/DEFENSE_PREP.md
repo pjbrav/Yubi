@@ -40,16 +40,24 @@ What the replay *does* show:
   spread (−0.95 ticks per lot after 30 s); wider-spread fills broke even.
 * The resulting **spread gate** (no new inventory at a 1-tick spread) was
   fixed on 5 March, then confirmed on 12 and 20 March, which it had never
-  seen: +1.19 USDT per segment, t = 8.0, better on every symbol-day. With it,
-  Aegis ties Avellaneda–Stoikov on PnL and loses less per dollar
-  (−0.73 vs −1.05 bps); without it, Aegis lost to AS on those days (t = −6.3).
+  seen: +1.19 USDT per segment, t = 8.0, better on every symbol-day; without
+  it, Aegis lost to AS on those days (t = −6.3).
+* The threshold was later raised to **3 ticks**. Because that was screened on
+  the held-out days, it was confirmed on two more untouched days (26 and 28
+  March) against a pass rule fixed in advance (t > 2): +0.09 USDT per segment,
+  t = 4.6. Aegis now **beats** Avellaneda–Stoikov on both unseen sets
+  (+0.40, t = 6.6 held out; +0.28, t = 6.0 confirmation).
 * Aegis beats the touch-joiner by +6.3 USDT per segment held out (t = 10.3).
 * Aegis never breaches its position limit. The touch-joiner and the
   fixed-spread maker breach theirs 6 to 113 times once cancels take time to land.
 
 What did *not* work: deciding faster (50–100 ms) bought more toxic fills and
-lost more; a queue-imbalance filter had no effect. Turning touch joining off
-helps on real data (+0.98 USDT per tape held out in hftbacktest) but costs
+lost more; a queue-imbalance filter had no effect. A later screen of eleven
+more ideas (adaptive touch joining, a passive ladder, longer queue holding,
+other risk aversion, size and markout settings) found none that helped on real
+data without costing significantly in the simulator, or whose real-data gain
+survived the held-out days; only the 3-tick gate passed (docs/RESEARCH.md). Turning touch joining off
+helps a little on real data (+0.34 USDT per tape held out in hftbacktest, t = 1.5) but costs
 10.8k per session in the simulator, so it stays on. What would make it
 profitable is structural, not a parameter: a rebate fee tier, instruments
 whose spread is several ticks wide in bps, or queue priority from resting
@@ -60,20 +68,22 @@ Yes. hftbacktest is the open-source backtester used by HFT practitioners. I ran
 its two published market-making examples, unchanged, inside its own engine on
 the same Binance tapes, with Aegis attached through an adapter
 (`scripts/compare_hftbacktest.py`, results in `sample_reports/hftbacktest/`).
-* **Its GLFT grid example beats Aegis on the held-out days:** +2.29 vs −2.34
-  USDT per tape (t = 2.8), edge +1.4 vs −0.8 bps. It is the only strategy that
+* **Its GLFT grid example beats Aegis on the held-out days:** +2.29 vs −1.13
+  USDT per tape (t = 2.4), edge +1.4 vs −0.8 bps. It is the only strategy that
   profits before fees. It does this by resting 20 orders per side several ticks
   deep and filling on sweeps, while carrying up to 125–195 lots of inventory
-  against Aegis's 33–68. At Binance's 2 bps retail fee it also loses.
-* **Aegis beats its queue-based example** by +27.9 USDT per tape (t = 3.6).
+  against Aegis's 28–53. At Binance's 2 bps retail fee it also loses.
+* **Aegis beats its queue-based example** by +29.1 USDT per tape (t = 3.6).
 * **In the simulator**, the ported GLFT grid (`glft_grid`, checked against the
   original: identical PnL on 6 of 9 tapes, within 1 USDT on the rest) loses to
   Aegis in-sample (+16.2k, t = 9.8) and in 80% of unseen markets. Its unseen
   mean is close to Aegis's only because two of 60 sessions made over 500k;
   median 4.9k vs 23.3k, Sharpe 1.1 vs 9.9, 21 losing sessions vs 2.
-* The independent engine also validates my replay: Aegis's held-out edge is
-  −0.79 bps in hftbacktest vs −0.73 bps in mine, and the queue model barely
-  matters.
+* The independent engine also checks my replay. With the earlier 2-tick
+  gate, Aegis's held-out edge was −0.79 bps in hftbacktest vs −0.73 bps in
+  mine; with the 3-tick gate it is −0.83 vs −0.50, so my replay is the more
+  favourable of the two there. In both engines the 3-tick gate loses less per
+  tape than the 2-tick one, and the queue model barely matters.
 
 So: on real data, deep grid quoting with large inventory beats Aegis's
 touch-joining; in adversarial simulation, Aegis's inventory and toxicity control

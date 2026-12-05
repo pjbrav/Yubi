@@ -59,10 +59,11 @@ class AegisConfig:
 
     join_touch: bool = True             # move up to the street touch when edge allows
     # Spread gate: when the street spread (own orders excluded) is narrower than
-    # this many ticks, only inventory-reducing quotes are kept. At a 1-tick
-    # spread the half-tick captured is below the expected adverse move
-    # (measured on real Binance data, confirmed on held-out days). 0 = off.
-    min_street_spread: int = 2
+    # this many ticks, only inventory-reducing quotes are kept. At 1-2 tick
+    # spreads the spread captured is below the expected adverse move
+    # (measured on real Binance data; 2 -> 3 confirmed on two untouched days,
+    # see docs/RESEARCH.md). 0 = off.
+    min_street_spread: int = 3
 
     # --- execution hygiene ----------------------------------------------------------
     reprice_hysteresis: int = 1         # keep a resting quote up to N ticks *more passive*

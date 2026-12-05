@@ -5,9 +5,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -1.4499999999999773,
-  "value": 12866.806000000015,
-  "max_pos_lots": 10.0
+  "pnl": -0.8999999999999643,
+  "value": 7534.1960000000045,
+  "max_pos_lots": 9.0
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
@@ -25,9 +25,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -1.004999999999951,
-  "value": 7291.6290000000035,
-  "max_pos_lots": 12.000000000000002
+  "pnl": -0.0019999999999888284,
+  "value": 564.7840000000001,
+  "max_pos_lots": 4.0
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
@@ -45,7 +45,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -15.740000000001352,
+  "pnl": -15.74000000000158,
   "value": 161894.74499999947,
   "max_pos_lots": 70.0
  },
@@ -55,9 +55,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -10.330999999999706,
-  "value": 119808.30600000024,
-  "max_pos_lots": 39.0
+  "pnl": -9.936499999999674,
+  "value": 107229.64000000012,
+  "max_pos_lots": 38.0
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
@@ -75,9 +75,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -3.6664999999997576,
-  "value": 71909.40799999995,
-  "max_pos_lots": 32.0
+  "pnl": -4.381000000000089,
+  "value": 63443.84900000001,
+  "max_pos_lots": 28.0
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
@@ -95,7 +95,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -63.8300000000082,
+  "pnl": -63.830000000008425,
   "value": 813600.6600000082,
   "max_pos_lots": 100.0
  },
@@ -105,9 +105,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": 15.691500000000048,
-  "value": 189482.19699999975,
-  "max_pos_lots": 46.0
+  "pnl": 13.738500000000023,
+  "value": 177717.16799999974,
+  "max_pos_lots": 47.0
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
@@ -125,9 +125,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": 23.86049999999983,
-  "value": 103628.70799999987,
-  "max_pos_lots": 44.0
+  "pnl": 22.670999999999665,
+  "value": 94628.59199999996,
+  "max_pos_lots": 42.99999999999999
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
@@ -135,7 +135,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_glft_grid",
   "queue": "power2",
-  "pnl": 11.382499999997798,
+  "pnl": 11.382499999998025,
   "value": 66639.44499999992,
   "max_pos_lots": 195.0
  },
@@ -145,7 +145,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -293.3325000000052,
+  "pnl": -293.3325000000043,
   "value": 1155545.9550000026,
   "max_pos_lots": 145.0
  },
@@ -205,9 +205,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -7.152499999999819,
-  "value": 75634.76000000023,
-  "max_pos_lots": 39.0
+  "pnl": -2.7175000000001717,
+  "value": 29400.585,
+  "max_pos_lots": 33.0
  },
  {
   "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
@@ -225,9 +225,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -2.909999999999968,
-  "value": 51875.880000000085,
-  "max_pos_lots": 33.0
+  "pnl": -0.9474999999999909,
+  "value": 22752.264999999978,
+  "max_pos_lots": 31.0
  },
  {
   "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
@@ -255,9 +255,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": 37.88399999999925,
-  "value": 130678.99200000011,
-  "max_pos_lots": 68.0
+  "pnl": 27.923999999999282,
+  "value": 80276.52800000006,
+  "max_pos_lots": 53.0
  },
  {
   "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
@@ -275,9 +275,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": 31.24799999999992,
-  "value": 105780.14400000004,
-  "max_pos_lots": 58.0
+  "pnl": 36.03000000000026,
+  "value": 55948.03199999996,
+  "max_pos_lots": 43.0
  },
  {
   "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
@@ -295,7 +295,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -145.13000000002208,
+  "pnl": -145.13000000002071,
   "value": 1429218.140000003,
   "max_pos_lots": 130.0
  },
@@ -335,7 +335,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_glft_grid",
   "queue": "power2",
-  "pnl": 2.906999999999698,
+  "pnl": 2.907000000000153,
   "value": 11150.63925,
   "max_pos_lots": 60.0
  },
@@ -355,9 +355,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -0.43151999999979296,
-  "value": 6506.124480000019,
-  "max_pos_lots": 15.0
+  "pnl": -0.04001999999995576,
+  "value": 2792.6425799999997,
+  "max_pos_lots": 10.0
  },
  {
   "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
@@ -375,9 +375,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -0.39758999999995126,
-  "value": 12028.646100000014,
-  "max_pos_lots": 15.0
+  "pnl": -0.10788000000000864,
+  "value": 4629.249119999999,
+  "max_pos_lots": 14.0
  },
  {
   "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
@@ -395,7 +395,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -6.15090000000248,
+  "pnl": -6.150900000002537,
   "value": 169441.9743000004,
   "max_pos_lots": 95.0
  },
@@ -405,9 +405,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -13.111584999999565,
-  "value": 111127.63082999985,
-  "max_pos_lots": 40.0
+  "pnl": -12.049835000000396,
+  "value": 90722.29872000004,
+  "max_pos_lots": 35.0
  },
  {
   "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
@@ -425,9 +425,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -8.226850000000042,
-  "value": 69482.20095000007,
-  "max_pos_lots": 31.0
+  "pnl": -5.06077999999988,
+  "value": 54941.490860000005,
+  "max_pos_lots": 25.0
  },
  {
   "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
@@ -435,7 +435,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_glft_grid",
   "queue": "power2",
-  "pnl": -6.0279999999991105,
+  "pnl": -6.027999999999338,
   "value": 31401.98235000003,
   "max_pos_lots": 155.0
  },
@@ -445,7 +445,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -188.8408000000044,
+  "pnl": -188.84080000000282,
   "value": 899713.8870499956,
   "max_pos_lots": 110.0
  },
@@ -455,9 +455,9 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -1.5200000000000955,
-  "value": 19812.441000000013,
-  "max_pos_lots": 14.0
+  "pnl": -0.3420000000000165,
+  "value": 4980.419999999998,
+  "max_pos_lots": 6.000000000000001
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
@@ -475,9 +475,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -0.9214999999999589,
-  "value": 12754.207000000004,
-  "max_pos_lots": 9.0
+  "pnl": -0.05400000000000915,
+  "value": 1253.11,
+  "max_pos_lots": 5.0
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
@@ -495,7 +495,7 @@
   "date": "2024-03-12",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -8.397500000002765,
+  "pnl": -8.39750000000231,
   "value": 206579.09499999965,
   "max_pos_lots": 85.0
  },
@@ -505,9 +505,9 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -10.342500000000086,
-  "value": 110760.16199999991,
-  "max_pos_lots": 33.0
+  "pnl": -6.610499999999988,
+  "value": 66477.8179999999,
+  "max_pos_lots": 28.0
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
@@ -525,9 +525,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -4.290000000000063,
-  "value": 65829.34400000003,
-  "max_pos_lots": 19.0
+  "pnl": -3.4979999999999123,
+  "value": 55361.04500000006,
+  "max_pos_lots": 20.0
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
@@ -545,7 +545,7 @@
   "date": "2024-03-12",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -75.04750000001391,
+  "pnl": -75.04750000001448,
   "value": 734051.0900000057,
   "max_pos_lots": 95.0
  },
@@ -555,9 +555,9 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -3.648999999999932,
-  "value": 42102.35299999997,
-  "max_pos_lots": 19.0
+  "pnl": -1.2369999999999663,
+  "value": 14003.985,
+  "max_pos_lots": 9.0
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
@@ -575,9 +575,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -1.899999999999888,
-  "value": 22186.469999999976,
-  "max_pos_lots": 15.0
+  "pnl": -1.1930000000000263,
+  "value": 11024.564999999999,
+  "max_pos_lots": 9.0
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
@@ -605,9 +605,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -1.5949999999999633,
-  "value": 27141.339000000047,
-  "max_pos_lots": 13.0
+  "pnl": -0.7129999999999692,
+  "value": 11360.039999999988,
+  "max_pos_lots": 8.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
@@ -625,9 +625,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -1.1609999999999374,
-  "value": 23389.932999999983,
-  "max_pos_lots": 13.0
+  "pnl": -0.07599999999997742,
+  "value": 2075.3289999999993,
+  "max_pos_lots": 5.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
@@ -655,9 +655,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -9.754999999999878,
-  "value": 93847.75799999996,
-  "max_pos_lots": 28.0
+  "pnl": -5.122999999999996,
+  "value": 53103.34300000002,
+  "max_pos_lots": 18.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
@@ -675,9 +675,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -8.30700000000008,
-  "value": 63117.83200000007,
-  "max_pos_lots": 23.0
+  "pnl": -3.5249999999999315,
+  "value": 38426.81900000005,
+  "max_pos_lots": 15.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
@@ -695,7 +695,7 @@
   "date": "2024-03-20",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -88.31000000000522,
+  "pnl": -88.31000000000328,
   "value": 768215.4299999992,
   "max_pos_lots": 100.0
  },
@@ -705,9 +705,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -4.293500000000102,
-  "value": 47267.06900000009,
-  "max_pos_lots": 20.0
+  "pnl": -1.4050000000000236,
+  "value": 13889.899000000009,
+  "max_pos_lots": 10.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
@@ -725,9 +725,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -2.150500000000051,
-  "value": 31111.740999999995,
-  "max_pos_lots": 14.0
+  "pnl": -1.7370000000000227,
+  "value": 14545.257000000005,
+  "max_pos_lots": 9.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
@@ -745,7 +745,7 @@
   "date": "2024-03-20",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -25.750000000003723,
+  "pnl": -25.750000000003496,
   "value": 363603.4950000015,
   "max_pos_lots": 95.0
  },
@@ -755,8 +755,8 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -0.9440000000000417,
-  "value": 12062.708000000002,
+  "pnl": -0.44699999999999207,
+  "value": 5720.741,
   "max_pos_lots": 9.0
  },
  {
@@ -775,9 +775,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -0.43399999999997085,
-  "value": 8548.101999999995,
-  "max_pos_lots": 9.0
+  "pnl": -0.036000000000015575,
+  "value": 1134.396,
+  "max_pos_lots": 6.0
  },
  {
   "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
@@ -805,8 +805,8 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -0.8725000000001053,
-  "value": 43046.13100000004,
+  "pnl": -0.8250000000000579,
+  "value": 21430.982999999993,
   "max_pos_lots": 21.0
  },
  {
@@ -825,8 +825,8 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": 0.10900000000002308,
-  "value": 31046.719000000023,
+  "pnl": 0.4150000000000169,
+  "value": 15610.314999999999,
   "max_pos_lots": 22.0
  },
  {
@@ -845,7 +845,7 @@
   "date": "2024-03-12",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -56.192500000010824,
+  "pnl": -56.192500000011165,
   "value": 755022.600000011,
   "max_pos_lots": 95.0
  },
@@ -855,9 +855,9 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -0.001999999999966917,
-  "value": 6232.637999999999,
-  "max_pos_lots": 9.0
+  "pnl": 0.0,
+  "value": 155.15999999999997,
+  "max_pos_lots": 5.0
  },
  {
   "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
@@ -875,9 +875,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -0.13399999999994705,
-  "value": 7665.945999999996,
-  "max_pos_lots": 8.0
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
  },
  {
   "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
@@ -905,9 +905,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -0.21299999999997965,
-  "value": 4754.0549999999985,
-  "max_pos_lots": 7.0
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
  },
  {
   "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
@@ -925,9 +925,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -0.21299999999997965,
-  "value": 4754.0549999999985,
-  "max_pos_lots": 7.0
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
  },
  {
   "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
@@ -955,9 +955,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -5.632000000000062,
-  "value": 69687.30000000008,
-  "max_pos_lots": 14.0
+  "pnl": -2.1020000000000465,
+  "value": 32689.906000000017,
+  "max_pos_lots": 10.0
  },
  {
   "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
@@ -975,9 +975,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -2.9319999999998956,
-  "value": 43688.17999999999,
-  "max_pos_lots": 20.0
+  "pnl": -3.894000000000041,
+  "value": 47020.88200000001,
+  "max_pos_lots": 12.0
  },
  {
   "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
@@ -1005,8 +1005,8 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -0.8180000000000334,
-  "value": 15552.333999999993,
+  "pnl": 0.028000000000012903,
+  "value": 325.66,
   "max_pos_lots": 10.0
  },
  {
@@ -1025,8 +1025,8 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -0.3400000000000212,
-  "value": 15062.852000000004,
+  "pnl": 1.4210854715202004e-14,
+  "value": 271.48,
   "max_pos_lots": 10.0
  },
  {
@@ -1045,7 +1045,7 @@
   "date": "2024-03-20",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -14.870000000010478,
+  "pnl": -14.870000000010023,
   "value": 537314.3999999963,
   "max_pos_lots": 95.0
  },
@@ -1105,9 +1105,9 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -0.903060000000039,
-  "value": 12006.68904,
-  "max_pos_lots": 8.0
+  "pnl": -0.7647299999999291,
+  "value": 8507.65779,
+  "max_pos_lots": 9.0
  },
  {
   "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
@@ -1125,9 +1125,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -0.6655499999999392,
-  "value": 8371.494089999998,
-  "max_pos_lots": 9.0
+  "pnl": -0.3053699999999253,
+  "value": 4325.247629999999,
+  "max_pos_lots": 4.0
  },
  {
   "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
@@ -1205,9 +1205,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -0.0922199999999549,
-  "value": 2389.8781200000003,
-  "max_pos_lots": 5.0
+  "pnl": 0.00636000000001502,
+  "value": 149.19924000000003,
+  "max_pos_lots": 4.0
  },
  {
   "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
@@ -1225,9 +1225,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -0.351389999999995,
-  "value": 5526.70803,
-  "max_pos_lots": 5.0
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
  },
  {
   "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
@@ -1245,7 +1245,7 @@
   "date": "2024-03-20",
   "strategy": "hbt_queue_mm",
   "queue": "power2",
-  "pnl": -14.06752499999996,
+  "pnl": -14.067524999999733,
   "value": 157448.68470000065,
   "max_pos_lots": 70.0
  },
@@ -1255,9 +1255,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -1.4674399999999466,
-  "value": 25455.785039999988,
-  "max_pos_lots": 27.0
+  "pnl": -0.7541199999999435,
+  "value": 11137.028439999995,
+  "max_pos_lots": 18.0
  },
  {
   "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
@@ -1275,9 +1275,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -0.825520000000008,
-  "value": 20363.609799999987,
-  "max_pos_lots": 24.0
+  "pnl": -0.4168400000000503,
+  "value": 8858.863879999997,
+  "max_pos_lots": 20.0
  },
  {
   "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
@@ -1305,8 +1305,8 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "power2",
-  "pnl": -0.12605999999999185,
-  "value": 1280.8587000000002,
+  "pnl": -0.07490999999998671,
+  "value": 833.9179200000001,
   "max_pos_lots": 9.0
  },
  {
@@ -1325,9 +1325,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "power2",
-  "pnl": -0.10295999999999594,
-  "value": 1091.1172800000004,
-  "max_pos_lots": 5.0
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
  },
  {
   "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
@@ -1355,9 +1355,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -1.6240000000000385,
-  "value": 12822.07400000001,
-  "max_pos_lots": 11.0
+  "pnl": -0.46599999999996494,
+  "value": 4217.072000000002,
+  "max_pos_lots": 9.0
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
@@ -1375,9 +1375,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -1.004999999999951,
-  "value": 7291.6290000000035,
-  "max_pos_lots": 12.000000000000002
+  "pnl": -0.0019999999999888284,
+  "value": 564.7840000000001,
+  "max_pos_lots": 4.0
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
@@ -1395,7 +1395,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -15.740000000001807,
+  "pnl": -15.740000000001352,
   "value": 161894.74499999947,
   "max_pos_lots": 70.0
  },
@@ -1405,9 +1405,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -10.1414999999997,
-  "value": 121283.43400000004,
-  "max_pos_lots": 39.0
+  "pnl": -9.879499999999773,
+  "value": 106661.54400000015,
+  "max_pos_lots": 38.0
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
@@ -1425,9 +1425,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -3.6699999999998063,
-  "value": 72936.76900000006,
-  "max_pos_lots": 32.0
+  "pnl": -4.381000000000089,
+  "value": 63443.84900000001,
+  "max_pos_lots": 28.0
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
@@ -1445,7 +1445,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -64.50000000000742,
+  "pnl": -64.50000000000696,
   "value": 813036.9400000075,
   "max_pos_lots": 100.0
  },
@@ -1455,9 +1455,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": 15.691500000000048,
-  "value": 189482.19699999975,
-  "max_pos_lots": 46.0
+  "pnl": 13.738500000000023,
+  "value": 177717.16799999974,
+  "max_pos_lots": 47.0
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
@@ -1475,9 +1475,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": 23.1520000000001,
-  "value": 102955.51299999995,
-  "max_pos_lots": 44.0
+  "pnl": 22.255000000000067,
+  "value": 96149.50199999993,
+  "max_pos_lots": 42.99999999999999
  },
  {
   "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
@@ -1485,7 +1485,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_glft_grid",
   "queue": "riskaverse",
-  "pnl": 11.382499999998252,
+  "pnl": 11.382499999998025,
   "value": 66639.44499999992,
   "max_pos_lots": 195.0
  },
@@ -1495,7 +1495,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -296.11250000000587,
+  "pnl": -296.1125000000043,
   "value": 1153803.855000003,
   "max_pos_lots": 145.0
  },
@@ -1555,9 +1555,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -7.102499999999836,
-  "value": 75846.01000000023,
-  "max_pos_lots": 39.0
+  "pnl": -2.7175000000001717,
+  "value": 29400.585,
+  "max_pos_lots": 33.0
  },
  {
   "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
@@ -1575,9 +1575,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -2.859999999999985,
-  "value": 52087.130000000085,
-  "max_pos_lots": 33.0
+  "pnl": -0.9474999999999909,
+  "value": 22752.264999999978,
+  "max_pos_lots": 31.0
  },
  {
   "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
@@ -1605,9 +1605,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": 38.415999999998945,
-  "value": 129930.50800000012,
-  "max_pos_lots": 68.0
+  "pnl": 27.887999999999167,
+  "value": 80279.28400000006,
+  "max_pos_lots": 53.0
  },
  {
   "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
@@ -1625,9 +1625,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": 31.24799999999992,
-  "value": 105780.14400000004,
-  "max_pos_lots": 58.0
+  "pnl": 36.03000000000026,
+  "value": 55948.03199999996,
+  "max_pos_lots": 43.0
  },
  {
   "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
@@ -1645,7 +1645,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -145.4100000000207,
+  "pnl": -145.41000000001978,
   "value": 1427903.0200000028,
   "max_pos_lots": 130.0
  },
@@ -1685,7 +1685,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_glft_grid",
   "queue": "riskaverse",
-  "pnl": 2.907000000000153,
+  "pnl": 2.906999999999698,
   "value": 11150.63925,
   "max_pos_lots": 60.0
  },
@@ -1705,9 +1705,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -0.43151999999979296,
-  "value": 6506.124480000019,
-  "max_pos_lots": 15.0
+  "pnl": -0.052199999999970714,
+  "value": 2792.6826,
+  "max_pos_lots": 10.0
  },
  {
   "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
@@ -1725,9 +1725,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -0.3819299999999828,
-  "value": 12270.034560000013,
-  "max_pos_lots": 15.0
+  "pnl": -0.09047999999999945,
+  "value": 4629.23172,
+  "max_pos_lots": 14.0
  },
  {
   "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
@@ -1755,9 +1755,9 @@
   "date": "2024-03-05",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -12.92389499999959,
-  "value": 111875.79467999986,
-  "max_pos_lots": 40.0
+  "pnl": -12.049835000000396,
+  "value": 90722.29872000004,
+  "max_pos_lots": 35.0
  },
  {
   "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
@@ -1775,9 +1775,9 @@
   "date": "2024-03-05",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -10.010589999999837,
-  "value": 72094.74163000008,
-  "max_pos_lots": 31.0
+  "pnl": -4.910079999999965,
+  "value": 62708.11950000003,
+  "max_pos_lots": 25.0
  },
  {
   "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
@@ -1785,7 +1785,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_glft_grid",
   "queue": "riskaverse",
-  "pnl": -6.027999999999565,
+  "pnl": -6.0279999999991105,
   "value": 31401.98235000003,
   "max_pos_lots": 155.0
  },
@@ -1795,7 +1795,7 @@
   "date": "2024-03-05",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -186.14532500000342,
+  "pnl": -186.14532500000695,
   "value": 896312.8140999964,
   "max_pos_lots": 110.0
  },
@@ -1805,9 +1805,9 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -1.542000000000101,
-  "value": 19576.657000000017,
-  "max_pos_lots": 14.0
+  "pnl": -0.35200000000002163,
+  "value": 4849.839999999997,
+  "max_pos_lots": 6.000000000000001
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
@@ -1825,9 +1825,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -0.9374999999999785,
-  "value": 12623.583000000004,
-  "max_pos_lots": 9.0
+  "pnl": -0.0940000000000154,
+  "value": 1122.5599999999997,
+  "max_pos_lots": 5.0
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
@@ -1845,7 +1845,7 @@
   "date": "2024-03-12",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -8.292500000002406,
+  "pnl": -8.29250000000195,
   "value": 206318.26999999967,
   "max_pos_lots": 85.0
  },
@@ -1855,9 +1855,9 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -9.790000000000163,
-  "value": 111786.23099999983,
-  "max_pos_lots": 33.0
+  "pnl": -7.21349999999989,
+  "value": 73139.32699999993,
+  "max_pos_lots": 28.0
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
@@ -1875,9 +1875,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -4.373999999999761,
-  "value": 67451.96000000004,
-  "max_pos_lots": 23.0
+  "pnl": -3.4979999999999123,
+  "value": 55361.04500000006,
+  "max_pos_lots": 20.0
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
@@ -1895,7 +1895,7 @@
   "date": "2024-03-12",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -75.16750000001483,
+  "pnl": -75.16750000001494,
   "value": 733665.2200000056,
   "max_pos_lots": 95.0
  },
@@ -1905,9 +1905,9 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -3.621999999999787,
-  "value": 40528.03199999999,
-  "max_pos_lots": 19.0
+  "pnl": -1.2939999999999834,
+  "value": 13251.725999999995,
+  "max_pos_lots": 9.0
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
@@ -1925,9 +1925,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -1.899999999999888,
-  "value": 22186.469999999976,
-  "max_pos_lots": 15.0
+  "pnl": -1.1930000000000263,
+  "value": 11024.564999999999,
+  "max_pos_lots": 9.0
  },
  {
   "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
@@ -1945,7 +1945,7 @@
   "date": "2024-03-12",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -17.267500000007274,
+  "pnl": -17.2675000000075,
   "value": 352361.8900000024,
   "max_pos_lots": 100.0
  },
@@ -1955,9 +1955,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -1.5949999999999633,
-  "value": 27141.339000000044,
-  "max_pos_lots": 13.0
+  "pnl": -0.7129999999999692,
+  "value": 11360.039999999986,
+  "max_pos_lots": 8.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
@@ -1975,9 +1975,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -1.1609999999999374,
-  "value": 23389.932999999983,
-  "max_pos_lots": 13.0
+  "pnl": -0.07599999999997742,
+  "value": 2075.3289999999993,
+  "max_pos_lots": 5.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
@@ -2005,9 +2005,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -9.745999999999864,
-  "value": 93647.66099999995,
-  "max_pos_lots": 28.0
+  "pnl": -5.122999999999996,
+  "value": 53103.34300000002,
+  "max_pos_lots": 18.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
@@ -2025,9 +2025,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -8.30700000000008,
-  "value": 63117.83200000007,
-  "max_pos_lots": 23.0
+  "pnl": -3.5249999999999315,
+  "value": 38426.81900000005,
+  "max_pos_lots": 15.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
@@ -2045,7 +2045,7 @@
   "date": "2024-03-20",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -88.0450000000033,
+  "pnl": -88.04500000000341,
   "value": 767883.4649999993,
   "max_pos_lots": 100.0
  },
@@ -2055,9 +2055,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -4.2175000000000855,
-  "value": 46703.623000000065,
-  "max_pos_lots": 20.0
+  "pnl": -1.4050000000000236,
+  "value": 13889.899000000009,
+  "max_pos_lots": 10.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
@@ -2075,9 +2075,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -2.057500000000069,
-  "value": 30078.59700000001,
-  "max_pos_lots": 14.0
+  "pnl": -1.7370000000000227,
+  "value": 14545.257000000005,
+  "max_pos_lots": 9.0
  },
  {
   "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
@@ -2105,8 +2105,8 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -0.9440000000000417,
-  "value": 12062.708000000002,
+  "pnl": -0.44699999999999207,
+  "value": 5720.741,
   "max_pos_lots": 9.0
  },
  {
@@ -2125,9 +2125,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -0.43399999999997085,
-  "value": 8548.101999999995,
-  "max_pos_lots": 9.0
+  "pnl": -0.036000000000015575,
+  "value": 1134.396,
+  "max_pos_lots": 6.0
  },
  {
   "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
@@ -2155,8 +2155,8 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -0.9155000000000904,
-  "value": 42898.70400000004,
+  "pnl": -0.8250000000000579,
+  "value": 21430.982999999993,
   "max_pos_lots": 21.0
  },
  {
@@ -2175,8 +2175,8 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": 0.0840000000000174,
-  "value": 30972.11400000002,
+  "pnl": 0.4150000000000169,
+  "value": 15610.314999999999,
   "max_pos_lots": 22.0
  },
  {
@@ -2195,7 +2195,7 @@
   "date": "2024-03-12",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -56.19250000001105,
+  "pnl": -56.19250000001139,
   "value": 754282.9300000108,
   "max_pos_lots": 95.0
  },
@@ -2205,9 +2205,9 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -0.001999999999966917,
-  "value": 6232.637999999999,
-  "max_pos_lots": 9.0
+  "pnl": 0.0,
+  "value": 155.15999999999997,
+  "max_pos_lots": 5.0
  },
  {
   "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
@@ -2225,9 +2225,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -0.13399999999994705,
-  "value": 7665.945999999996,
-  "max_pos_lots": 8.0
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
  },
  {
   "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
@@ -2245,7 +2245,7 @@
   "date": "2024-03-12",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -22.680000000004895,
+  "pnl": -22.68000000000444,
   "value": 414382.50999999803,
   "max_pos_lots": 95.0
  },
@@ -2255,9 +2255,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -0.21299999999997965,
-  "value": 4754.0549999999985,
-  "max_pos_lots": 7.0
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
  },
  {
   "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
@@ -2275,9 +2275,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -0.21299999999997965,
-  "value": 4754.0549999999985,
-  "max_pos_lots": 7.0
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
  },
  {
   "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
@@ -2305,9 +2305,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -5.632000000000062,
-  "value": 69687.30000000008,
-  "max_pos_lots": 14.0
+  "pnl": -2.1140000000000327,
+  "value": 32819.45400000002,
+  "max_pos_lots": 10.0
  },
  {
   "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
@@ -2325,9 +2325,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -2.9059999999998567,
-  "value": 43894.74999999999,
-  "max_pos_lots": 20.0
+  "pnl": -3.924000000000042,
+  "value": 46894.59200000002,
+  "max_pos_lots": 12.0
  },
  {
   "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
@@ -2345,7 +2345,7 @@
   "date": "2024-03-20",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -134.83500000001902,
+  "pnl": -134.83500000001925,
   "value": 1119751.9700000132,
   "max_pos_lots": 90.0
  },
@@ -2355,8 +2355,8 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -0.8260000000000147,
-  "value": 15552.325999999992,
+  "pnl": 0.028000000000012903,
+  "value": 325.66,
   "max_pos_lots": 10.0
  },
  {
@@ -2375,8 +2375,8 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -0.3400000000000212,
-  "value": 15062.852000000004,
+  "pnl": 1.4210854715202004e-14,
+  "value": 271.48,
   "max_pos_lots": 10.0
  },
  {
@@ -2385,7 +2385,7 @@
   "date": "2024-03-20",
   "strategy": "hbt_glft_grid",
   "queue": "riskaverse",
-  "pnl": 3.3250000000001876,
+  "pnl": 3.3250000000003013,
   "value": 20849.180000000015,
   "max_pos_lots": 80.0
  },
@@ -2395,7 +2395,7 @@
   "date": "2024-03-20",
   "strategy": "hbt_queue_mm",
   "queue": "riskaverse",
-  "pnl": -14.930000000009514,
+  "pnl": -14.930000000009741,
   "value": 536633.0599999969,
   "max_pos_lots": 95.0
  },
@@ -2455,9 +2455,9 @@
   "date": "2024-03-12",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -0.9369899999999802,
-  "value": 12006.61857,
-  "max_pos_lots": 8.0
+  "pnl": -0.7986599999998703,
+  "value": 8507.587319999999,
+  "max_pos_lots": 9.0
  },
  {
   "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
@@ -2475,9 +2475,9 @@
   "date": "2024-03-12",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -0.6864299999999162,
-  "value": 8371.410569999998,
-  "max_pos_lots": 9.0
+  "pnl": -0.32624999999990223,
+  "value": 4325.164109999999,
+  "max_pos_lots": 4.0
  },
  {
   "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
@@ -2555,9 +2555,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -0.0922199999999549,
-  "value": 2389.8781200000003,
-  "max_pos_lots": 5.0
+  "pnl": 0.00636000000001502,
+  "value": 149.19924000000003,
+  "max_pos_lots": 4.0
  },
  {
   "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
@@ -2575,9 +2575,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -0.351389999999995,
-  "value": 5526.70803,
-  "max_pos_lots": 5.0
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
  },
  {
   "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
@@ -2605,9 +2605,9 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -1.4341199999999432,
-  "value": 24897.61587999999,
-  "max_pos_lots": 27.0
+  "pnl": -0.7541199999999435,
+  "value": 11137.028439999995,
+  "max_pos_lots": 18.0
  },
  {
   "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
@@ -2625,9 +2625,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -0.8513600000000388,
-  "value": 20363.594839999987,
-  "max_pos_lots": 24.0
+  "pnl": -0.4168400000000503,
+  "value": 8858.863879999997,
+  "max_pos_lots": 20.0
  },
  {
   "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
@@ -2655,8 +2655,8 @@
   "date": "2024-03-20",
   "strategy": "aegis",
   "queue": "riskaverse",
-  "pnl": -0.12605999999999185,
-  "value": 1280.8587000000002,
+  "pnl": -0.07490999999998671,
+  "value": 833.9179200000001,
   "max_pos_lots": 9.0
  },
  {
@@ -2675,9 +2675,9 @@
   "date": "2024-03-20",
   "strategy": "aegis_no_join",
   "queue": "riskaverse",
-  "pnl": -0.10295999999999594,
-  "value": 1091.1172800000004,
-  "max_pos_lots": 5.0
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
  },
  {
   "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",

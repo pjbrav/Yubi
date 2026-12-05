@@ -23,7 +23,7 @@ CLI (`run`, `eval`, `replay`, `bench`, `serve-stdio`), offline HTML dashboard, J
 * **Fair value:** microprice plus bounded flow/OFI alpha, own liquidity stripped.
 * **Toxicity overlays:** per-side markout penalty (significance-adjusted, decaying), VPIN excess, jump cool-down, size cuts.
 * **Touch joining:** quotes join the street's touch only while the required edge holds.
-* **Spread gate:** at a 1-tick street spread, only inventory-reducing quotes (half a tick < expected adverse move).
+* **Spread gate:** below a 3-tick street spread, only inventory-reducing quotes.
 * **Engine:** price → FIFO deque, bisect-sorted price list. **Evaluation:** parallel, paired via common random numbers.
 
 ## 5. Invariants, Concurrency & Edge Conditions
@@ -46,14 +46,14 @@ Tests: Hypothesis properties, fuzzing, degenerate books, duplicate/missed fills,
 | **OOS (60 unseen)** | **+17,523 ± 4,719** (t=7.4, 93%) | **+16,651 ± 3,167** (t=10.5, 97%) |
 
 * **hftbacktest's GLFT grid example (ported):** Aegis +16.2k in-sample (t=9.8); better in 80% of unseen markets (median +19.3k; mean skewed by two 500k outliers).
-* **Head-to-head:** highest mean in all 8 scenarios (CIs overlap in 5).
+* **Head-to-head:** highest mean in 7 of 8 scenarios; calm ties the GLFT grid.
 * **Ablation:** touch joining +10.8k (t=13.1); toxicity overlays raise OOS edge/lot 2.92 → 3.88 (PnL +1.3k, t=2.0).
 * **Latency:** p50 33–40 µs, p99 under 170 µs per decision; engine 50–100k ops/s.
 
-**Real Binance data** (TRX/AAVE/NEAR perpetuals, 25 ms latency; tuned 5 Mar 2024, held out 12/20 Mar):
-* Held out (108 segments): Aegis ties Avellaneda–Stoikov (edge −0.73 vs −1.05 bps) and beats touch-joining (+6.3 USDT/segment, t=10.3).
-* The spread gate, chosen on 5 Mar, adds +1.19 USDT/segment held out (t=8.0), on every symbol-day.
-* **Real product:** in hftbacktest's engine, its GLFT grid example beats Aegis held out (+4.6 USDT/hour, t=2.8; only one profitable before fees) with ~4× the inventory; Aegis beats its queue-based example (t=3.6). All lose at the 2 bps retail fee.
+**Real Binance data** (TRX/AAVE/NEAR perpetuals, 25 ms latency; tuned 5 Mar, held out 12/20 Mar, confirmed 26/28 Mar):
+* Held out (108 segments): Aegis beats Avellaneda–Stoikov (+0.40 USDT/segment, t=6.6) and touch-joining (+6.6, t=10.5).
+* Spread gate: +1.19 USDT/segment held out (t=8.0); widening it to 3 ticks added +0.09 on confirmation days (t=4.6).
+* **Real product:** in hftbacktest's engine, its GLFT grid example beats Aegis held out (+3.4 USDT/hour, t=2.4; only one profitable before fees) with ~4× the inventory; Aegis beats its queue-based example (t=3.6). All lose at the 2 bps retail fee.
 * Baselines breach limits 6–113 times under latency; Aegis never.
 
 ## 7. Trade-Off Analysis & Scalability Limits

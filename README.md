@@ -58,7 +58,7 @@ gate on it directly.
 | `reports/results.json` | Raw aggregates plus the exact spec used |
 | `reports/bench.json` | Matching-engine throughput, agent decision-latency percentiles, simulator steps/s |
 | `reports/real/summary.md` | Real-market replay, development day: PnL, markouts, adverse selection, edge vs. fees, latency sweep |
-| `reports/real_holdout/summary.md` | The same on two held-out days never used for any decision |
+| `reports/real_holdout/summary.md` | The same on two held-out days (used only to check fixed decisions) |
 
 `reports/` is output-only (untracked). The repo ships `sample_reports/` from the
 default run, plus `sample_reports/full/` from the larger spec, so you can read
@@ -85,7 +85,7 @@ the results without running anything.
 │ GLFT stationary quotes: reservation = fair − q·c2, half-spread = c1 + c2/2                         │
 │ Overlays: markout penalty per side · VPIN excess · jump cool-down · size shrink under toxicity    │
 │ Edge-constrained touch joining (never closer to reservation than the required edge)               │
-│ Spread gate: at a 1-tick street spread, only inventory-reducing quotes                            │
+│ Spread gate: below a 3-tick street spread, only inventory-reducing quotes                         │
 │ RiskManager.shape (caps, reduce-only, no-cross, fat-finger) ─► reconcile (keep queue priority)    │
 │ RiskManager.pre_trade_check: independent worst-case-exposure gate, rate limit, kill switch        │
 └───────────────────────────────────────────────────────────────────────────────────────────────────┘
@@ -114,6 +114,7 @@ tests/                     100 tests: unit, Hypothesis property tests, fuzzing, 
 data/eval_spec.json        default evaluation spec (time-boxed); eval_spec_full.json (more seeds)
 data/real/                 recorded Binance USD-M excerpts, development day (SHA-256-verified source)
 data/real_holdout/         two held-out days, used only for final checks
+data/real_confirm/         two more untouched days that confirmed the 3-tick gate (make replay-confirm)
 scripts/fetch_binance.py   rebuilds data/real from data.binance.vision (stdlib only)
 scripts/run.sh             `make run`: Docker if reachable, else hash-locked local venv
 scripts/run_all.sh         shared entrypoint: tests -> evaluation -> benchmarks
@@ -148,8 +149,8 @@ published market-making examples (GLFT grid; queue-based maker for large-tick
 assets), unchanged, inside its own engine on the same tapes, next to Aegis.
 It is optional because hftbacktest is not a dependency (`pip install hftbacktest==2.4.4`).
 Results are in `sample_reports/hftbacktest/summary.md`. On the held-out days,
-the GLFT grid beats Aegis (+4.6 USDT per tape, t = 2.8) while carrying about
-4× the inventory; Aegis beats the queue-based example (+27.9, t = 3.6). The
+the GLFT grid beats Aegis (+3.4 USDT per tape, t = 2.4) while carrying about
+4× the inventory; Aegis beats the queue-based example (+29.1, t = 3.6). The
 GLFT grid is also ported as a simulator baseline (`glft_grid`), where Aegis
 beats it in-sample (+16.2k, t = 9.8) and in 80% of unseen markets.
 

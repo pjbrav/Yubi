@@ -148,10 +148,10 @@ the street spread is ≥ 3 ticks, **but never closer to r than
 can be and is never loosened. The ablation measures this component at
 +10.8k PnL per session (t = 13).
 
-### 4.5b Spread gate (`min_street_spread = 2`)
+### 4.5b Spread gate (`min_street_spread = 3`)
 
-When the street spread (own orders excluded) is a single tick, the agent keeps
-only quotes that *reduce* inventory. Half a tick is less than the adverse move
+When the street spread (own orders excluded) is narrower than 3 ticks, the
+agent keeps only quotes that *reduce* inventory. Half a tick is less than the adverse move
 that typically follows a fill there: on the development day, Aegis fills taken
 at a 1-tick spread lost 0.95 ticks per lot after 30 s, while fills at wider
 spreads were about break-even (−0.05). The gate was fixed on that day, then
@@ -159,6 +159,15 @@ tested on two later days it had never seen (§7): +1.19 USDT per segment,
 t = 8.0, better on all six symbol-days. It never fires in isolated simulator
 runs (the street spread there is ≥ 3 ticks) and is neutral in crowded
 head-to-head runs (+148 tick-lots, t = 1.3).
+
+The threshold was then raised from 2 to 3 ticks. That choice was screened on
+the dev and held-out days (held out: +0.34 USDT per segment, t = 6.4), so
+those days were no longer clean evidence for it. The rule for confirming it was
+set *before* looking: it had to beat the 2-tick gate with t > 2 on two further
+untouched days (26 and 28 Mar 2024, `data/real_confirm/`). It did: +0.094 USDT
+per segment, t = 4.6, edge −0.48 → −0.22 bps, never worse on any symbol-day.
+In the simulator it changes nothing in isolated runs and is neutral
+head-to-head (Aegis still has the highest mean in all 8 scenarios).
 
 Two other ideas were tested and rejected on the same evidence: deciding
 faster (100 ms or 50 ms steps) bought more toxic fills and lost money
@@ -243,8 +252,10 @@ futures data** that it was never tuned on.
 * Every zip is checked against Binance's published SHA-256 before use.
 * `data/real/` is the **development day** (5 Mar 2024). `data/real_holdout/`
   holds **two held-out days** (12 and 20 Mar 2024) downloaded only after the
-  spread gate was fixed; no decision was ever made on them. `make run`
-  replays both and reports them separately (the latency sweep runs on the
+  spread gate was fixed. They were later used to screen the 3-tick threshold,
+  so `data/real_confirm/` (26 and 28 Mar 2024) holds two more days used only
+  to confirm that one decision (`make replay-confirm`). `make run`
+  replays the dev and held-out days and reports them separately (the latency sweep runs on the
   development day only, to stay inside the 3-minute budget).
 * The committed excerpts store integer ticks and quantity
   steps. Tick size and quantity step are inferred from the data (GCD of all
@@ -278,22 +289,28 @@ survives slower infrastructure.
 
 **Results** (25 ms latency; PnL in USDT per 10-minute segment; edge in bps):
 
-| | Dev day (54 segments) | Held-out days (108 segments) |
-|---|---|---|
-| Aegis | +0.04 PnL, −0.70 bps | −0.59 PnL, −0.73 bps |
-| Aegis without spread gate | −0.80, −1.01 | −1.79, −1.15 |
-| Avellaneda–Stoikov | −0.75, −0.43 | −0.65, −1.05 |
-| Touch-joiner | −19.35, −2.07 | −6.90, −1.35 |
-| Naive | −11.39, −2.61 | −1.62, −1.73 |
+| | Dev day (54 segments) | Held-out days (108) | Confirmation days (108) |
+|---|---|---|---|
+| Aegis | +0.09 PnL, −0.49 bps | −0.25 PnL, −0.50 bps | −0.04 PnL, −0.22 bps |
+| Aegis, 2-tick gate (previous default) | +0.04, −0.70 | −0.59, −0.73 | −0.13, −0.48 |
+| Aegis without spread gate | −0.80, −1.01 | −1.79, −1.15 | −0.84, −1.04 |
+| Avellaneda–Stoikov | −0.75, −0.43 | −0.65, −1.05 | −0.32, −0.99 |
+| Touch-joiner | −19.35, −2.07 | −6.90, −1.35 | −3.04, −0.93 |
+| Naive | −11.39, −2.61 | −1.62, −1.73 | −0.18, −0.64 |
+
+Aegis now beats Avellaneda–Stoikov on both unseen sets: +0.40 USDT per segment
+held out (t = 6.6) and +0.28 on the confirmation days (t = 6.0).
 
 No passive strategy profits after Binance's 2 bps retail fee: half a tick is
 0.36 bps (TRX) to 1.17 bps (NEAR). Touch joining, worth +10.8k in the
-simulator, slightly hurts on real data (−0.27 USDT per segment held out,
-t = −4.9); it is kept because the simulator and tournament reward competing
+simulator, slightly hurts on real data (−0.10 USDT per segment held out,
+t = −2.9); it is kept because the simulator and tournament reward competing
 for flow, and the gate already removes its worst fills.
 
 **Independent check.** Running Aegis inside hftbacktest's own engine on the same
-held-out tapes gives an edge of −0.79 bps (this replay: −0.73), and the result
+held-out tapes gave an edge of −0.79 bps with the earlier 2-tick gate (this
+replay: −0.73) and −0.83 bps with the 3-tick gate (this replay: −0.50; less
+agreement, so treat the replay's edge as the optimistic side), and the result
 barely changes between hftbacktest's probabilistic and risk-averse queue
 models. See `scripts/compare_hftbacktest.py` and README, "Comparison with a
 real product".
