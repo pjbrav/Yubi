@@ -48,10 +48,36 @@ What the replay *does* show:
   fixed-spread maker breach theirs 6 to 113 times once cancels take time to land.
 
 What did *not* work: deciding faster (50–100 ms) bought more toxic fills and
-lost more; a queue-imbalance filter had no effect. What would make it
+lost more; a queue-imbalance filter had no effect. Turning touch joining off
+helps on real data (+0.98 USDT per tape held out in hftbacktest) but costs
+10.8k per session in the simulator, so it stays on. What would make it
 profitable is structural, not a parameter: a rebate fee tier, instruments
 whose spread is several ticks wide in bps, or queue priority from resting
 early, which the deliberately pessimistic queue model cannot credit.
+
+**Q: Your baselines are your own reimplementations. Did you test against a real product?**
+Yes. hftbacktest is the open-source backtester used by HFT practitioners. I ran
+its two published market-making examples, unchanged, inside its own engine on
+the same Binance tapes, with Aegis attached through an adapter
+(`scripts/compare_hftbacktest.py`, results in `sample_reports/hftbacktest/`).
+* **Its GLFT grid example beats Aegis on the held-out days:** +2.29 vs −2.34
+  USDT per tape (t = 2.8), edge +1.4 vs −0.8 bps. It is the only strategy that
+  profits before fees. It does this by resting 20 orders per side several ticks
+  deep and filling on sweeps, while carrying up to 125–195 lots of inventory
+  against Aegis's 33–68. At Binance's 2 bps retail fee it also loses.
+* **Aegis beats its queue-based example** by +27.9 USDT per tape (t = 3.6).
+* **In the simulator**, the ported GLFT grid (`glft_grid`, checked against the
+  original: identical PnL on 6 of 9 tapes, within 1 USDT on the rest) loses to
+  Aegis in-sample (+16.2k, t = 9.8) and in 80% of unseen markets. Its unseen
+  mean is close to Aegis's only because two of 60 sessions made over 500k;
+  median 4.9k vs 23.3k, Sharpe 1.1 vs 9.9, 21 losing sessions vs 2.
+* The independent engine also validates my replay: Aegis's held-out edge is
+  −0.79 bps in hftbacktest vs −0.73 bps in mine, and the queue model barely
+  matters.
+
+So: on real data, deep grid quoting with large inventory beats Aegis's
+touch-joining; in adversarial simulation, Aegis's inventory and toxicity control
+win decisively.
 
 **Q: Why GLFT and not Avellaneda–Stoikov?**
 AS quotes depend on the time remaining (T − t). For a continuously running

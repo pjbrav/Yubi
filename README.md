@@ -18,8 +18,8 @@ Runtime dependencies: **none** (pure Python 3.11 standard library).
 make run
 ```
 
-`make run` runs the 93-test invariant suite, all four simulator evaluation
-suites (374 sessions, 1.12 M steps), the real-market replay on recorded
+`make run` runs the 100-test invariant suite, all four simulator evaluation
+suites (414 sessions, 1.24 M steps), the real-market replay on recorded
 Binance data (a development day and two held-out days), and the benchmarks. Reports go to
 `./reports/`. It picks the runtime automatically, through `scripts/run.sh`:
 
@@ -102,19 +102,20 @@ src/mm/
   exchange/order_book.py   CLOB matching engine + check_invariants()
   agents/base.py           Strategy interface (pure function of Observation)
   agents/aegis/            config, estimators, pricing (GLFT), risk, order_manager, agent
-  agents/baselines.py      NaiveMM (fixed spread), ASMM (Avellaneda-Stoikov)
+  agents/baselines.py      NaiveMM (fixed spread), ASMM (Avellaneda-Stoikov), TouchMM, GLFTGridMM (hftbacktest's example)
   sim/scenarios.py         scenario *distributions* + wide out-of-sample generator
   sim/market.py            adversarial multi-agent simulator, common random numbers
   eval/                    registry (incl. ablations), runner (parallel), metrics, report, bench
   adapters/stdio.py        JSON-lines tournament adapter (fail-safe)
   replay/                  real-market replay: tape loader, queue-aware fill engine, evaluation
-tests/                     93 tests: unit, Hypothesis property tests, fuzzing, chaos agent, stress, replay fill rules
+tests/                     100 tests: unit, Hypothesis property tests, fuzzing, chaos agent, stress, replay fill rules
 data/eval_spec.json        default evaluation spec (time-boxed); eval_spec_full.json (more seeds)
 data/real/                 recorded Binance USD-M excerpts, development day (SHA-256-verified source)
 data/real_holdout/         two held-out days, used only for final checks
 scripts/fetch_binance.py   rebuilds data/real from data.binance.vision (stdlib only)
 scripts/run.sh             `make run`: Docker if reachable, else hash-locked local venv
 scripts/run_all.sh         shared entrypoint: tests -> evaluation -> benchmarks
+scripts/compare_hftbacktest.py  optional: Aegis vs hftbacktest's examples in hftbacktest's own engine
 .github/workflows/ci.yml   clean-machine check of both paths, 3-minute budget enforced
 ```
 
@@ -138,6 +139,17 @@ against Binance's SHA-256. To test another day or symbol, run
 `python scripts/fetch_binance.py --date YYYY-MM-DD --symbols XUSDT --windows HH:MM/60 --out my_tapes`
 and then `python -m mm replay --data my_tapes`. Fill rules and their
 limits are in `docs/ARCHITECTURE.md §7`.
+
+**Comparison with a real product.** hftbacktest is the open-source
+backtester HFT practitioners use. `scripts/compare_hftbacktest.py` runs its two
+published market-making examples (GLFT grid; queue-based maker for large-tick
+assets), unchanged, inside its own engine on the same tapes, next to Aegis.
+It is optional because hftbacktest is not a dependency (`pip install hftbacktest==2.4.4`).
+Results are in `sample_reports/hftbacktest/summary.md`. On the held-out days,
+the GLFT grid beats Aegis (+4.6 USDT per tape, t = 2.8) while carrying about
+4× the inventory; Aegis beats the queue-based example (+27.9, t = 3.6). The
+GLFT grid is also ported as a simulator baseline (`glft_grid`), where Aegis
+beats it in-sample (+16.2k, t = 9.8) and in 80% of unseen markets.
 
 **Evaluating against your own data.** Copy `data/eval_spec.json` and change the
 scenarios, seed ranges or `overrides` (any `MarketParams` field, such as

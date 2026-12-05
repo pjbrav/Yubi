@@ -17,7 +17,7 @@ idea sits in which file.
 | Budish, Cramton & Shim (2015), *The HFT arms race* | Stale-quote sniping after public news is the dominant adverse-selection channel for makers | `snipers` in the simulator; jump cool-down in the agent |
 | Dealer markout analysis (standard desk practice) | Measure PnL from mid moves after each fill; widen the side that is getting picked off | `MarkoutTracker` (per-side, significance-adjusted) |
 | Exchange and broker pre-trade risk controls (e.g. SEC Rule 15c3-5 "market access rule") | Hard pre-trade limits independent of strategy logic: credit and position caps, fat-finger price bands, message throttles, kill switch | `RiskManager.pre_trade_check` |
-| hftbacktest (open-source HFT backtester) and its risk-averse queue model | Replay recorded order-book and trade data with latency and conservative queue position; judge makers by markouts, not just PnL | `replay/engine.py`, `replay/evaluate.py` |
+| hftbacktest (open-source HFT backtester) and its risk-averse queue model | Replay recorded order-book and trade data with latency and conservative queue position; judge makers by markouts, not just PnL | `replay/engine.py`, `replay/evaluate.py`; its published GLFT grid example is the `glft_grid` baseline, and `scripts/compare_hftbacktest.py` runs Aegis against its examples in its own engine |
 | Queue-position economics (e.g. Moallemi & Yuan) | Resting orders keep their time priority: do not cancel and replace without a reason | `reconcile` with passive-only hysteresis |
 
 ## Lessons we applied
@@ -45,3 +45,8 @@ idea sits in which file.
    while reacting faster made things worse. Test fixes on data you did not
    look at: an attractive imbalance pattern in bucketed fills failed the
    paired test.
+8. **Compare against someone else's code, in someone else's engine.** The
+   published hftbacktest GLFT grid beat Aegis on real data by quoting deep and
+   accepting 4× the inventory, a style my own baselines did not cover. In the
+   adversarial simulator the same strategy lost badly, which shows how much a
+   benchmark verdict depends on the market it is run in.

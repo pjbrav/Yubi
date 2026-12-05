@@ -37,7 +37,8 @@
       "strategies": [
         "aegis",
         "naive",
-        "avellaneda"
+        "avellaneda",
+        "glft_grid"
       ]
     },
     {
@@ -80,7 +81,8 @@
       "strategies": [
         "aegis",
         "naive",
-        "avellaneda"
+        "avellaneda",
+        "glft_grid"
       ]
     }
   ]

@@ -1,0 +1,2702 @@
+[
+ {
+  "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -1.4499999999999773,
+  "value": 12866.806000000015,
+  "max_pos_lots": 10.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -5.393499999999689,
+  "value": 44933.39399999994,
+  "max_pos_lots": 23.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -1.004999999999951,
+  "value": 7291.6290000000035,
+  "max_pos_lots": 12.000000000000002
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 1.107499999999959,
+  "value": 1821.9199999999996,
+  "max_pos_lots": 45.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -15.740000000001352,
+  "value": 161894.74499999947,
+  "max_pos_lots": 70.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -10.330999999999706,
+  "value": 119808.30600000024,
+  "max_pos_lots": 39.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -8.775500000000306,
+  "value": 150606.22599999938,
+  "max_pos_lots": 42.99999999999999
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -3.6664999999997576,
+  "value": 71909.40799999995,
+  "max_pos_lots": 32.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": -3.219999999999942,
+  "value": 8663.145000000002,
+  "max_pos_lots": 45.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -63.8300000000082,
+  "value": 813600.6600000082,
+  "max_pos_lots": 100.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": 15.691500000000048,
+  "value": 189482.19699999975,
+  "max_pos_lots": 46.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": 15.682999999999737,
+  "value": 197032.0650000004,
+  "max_pos_lots": 48.00000000000001
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": 23.86049999999983,
+  "value": 103628.70799999987,
+  "max_pos_lots": 44.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 11.382499999997798,
+  "value": 66639.44499999992,
+  "max_pos_lots": 195.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -293.3325000000052,
+  "value": 1155545.9550000026,
+  "max_pos_lots": 145.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -5.20400000000015,
+  "value": 67228.7039999999,
+  "max_pos_lots": 31.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 5.879999999999029,
+  "value": 57712.71999999999,
+  "max_pos_lots": 55.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": 7.599999999998829,
+  "value": 165147.24,
+  "max_pos_lots": 55.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -7.152499999999819,
+  "value": 75634.76000000023,
+  "max_pos_lots": 39.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -0.8174999999999528,
+  "value": 209044.20999999953,
+  "max_pos_lots": 53.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -2.909999999999968,
+  "value": 51875.880000000085,
+  "max_pos_lots": 33.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 1.162499999999909,
+  "value": 21268.224999999995,
+  "max_pos_lots": 45.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -15.88750000000205,
+  "value": 986589.0000000112,
+  "max_pos_lots": 90.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": 37.88399999999925,
+  "value": 130678.99200000011,
+  "max_pos_lots": 68.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": 37.12999999999876,
+  "value": 269723.58400000015,
+  "max_pos_lots": 78.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": 31.24799999999992,
+  "value": 105780.14400000004,
+  "max_pos_lots": 58.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 14.079999999998392,
+  "value": 65577.11999999995,
+  "max_pos_lots": 105.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -145.13000000002208,
+  "value": 1429218.140000003,
+  "max_pos_lots": 130.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": 0.09262500000011187,
+  "value": 10156.037700000003,
+  "max_pos_lots": 19.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 2.906999999999698,
+  "value": 11150.63925,
+  "max_pos_lots": 60.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -1.3751250000004518,
+  "value": 38036.499000000105,
+  "max_pos_lots": 75.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -0.43151999999979296,
+  "value": 6506.124480000019,
+  "max_pos_lots": 15.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -2.1297599999999193,
+  "value": 52930.5146399998,
+  "max_pos_lots": 29.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -0.39758999999995126,
+  "value": 12028.646100000014,
+  "max_pos_lots": 15.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 2.9753999999995813,
+  "value": 8427.9945,
+  "max_pos_lots": 110.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -6.15090000000248,
+  "value": 169441.9743000004,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -13.111584999999565,
+  "value": 111127.63082999985,
+  "max_pos_lots": 40.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -18.442940000000938,
+  "value": 163031.5522100003,
+  "max_pos_lots": 45.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -8.226850000000042,
+  "value": 69482.20095000007,
+  "max_pos_lots": 31.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": -6.0279999999991105,
+  "value": 31401.98235000003,
+  "max_pos_lots": 155.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -188.8408000000044,
+  "value": 899713.8870499956,
+  "max_pos_lots": 110.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -1.5200000000000955,
+  "value": 19812.441000000013,
+  "max_pos_lots": 14.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -3.648000000000085,
+  "value": 55924.93100000003,
+  "max_pos_lots": 25.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -0.9214999999999589,
+  "value": 12754.207000000004,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 9.827499999999873,
+  "value": 10056.619999999994,
+  "max_pos_lots": 75.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -8.397500000002765,
+  "value": 206579.09499999965,
+  "max_pos_lots": 85.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -10.342500000000086,
+  "value": 110760.16199999991,
+  "max_pos_lots": 33.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -14.215000000000359,
+  "value": 166938.2230000003,
+  "max_pos_lots": 37.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -4.290000000000063,
+  "value": 65829.34400000003,
+  "max_pos_lots": 19.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 8.045000000000073,
+  "value": 5053.049999999998,
+  "max_pos_lots": 40.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -75.04750000001391,
+  "value": 734051.0900000057,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -3.648999999999932,
+  "value": 42102.35299999997,
+  "max_pos_lots": 19.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -8.002499999999849,
+  "value": 84289.9980000003,
+  "max_pos_lots": 26.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -1.899999999999888,
+  "value": 22186.469999999976,
+  "max_pos_lots": 15.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 4.135000000000218,
+  "value": 2270.87,
+  "max_pos_lots": 45.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -17.427500000006674,
+  "value": 353030.1100000025,
+  "max_pos_lots": 100.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -1.5949999999999633,
+  "value": 27141.339000000047,
+  "max_pos_lots": 13.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -4.417499999999762,
+  "value": 58250.35599999988,
+  "max_pos_lots": 30.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -1.1609999999999374,
+  "value": 23389.932999999983,
+  "max_pos_lots": 13.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": -0.09250000000015035,
+  "value": 3903.1800000000026,
+  "max_pos_lots": 50.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -13.160000000001986,
+  "value": 205755.2400000004,
+  "max_pos_lots": 80.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -9.754999999999878,
+  "value": 93847.75799999996,
+  "max_pos_lots": 28.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -17.34200000000001,
+  "value": 146961.8929999993,
+  "max_pos_lots": 38.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -8.30700000000008,
+  "value": 63117.83200000007,
+  "max_pos_lots": 23.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 9.090000000000018,
+  "value": 19596.24999999999,
+  "max_pos_lots": 60.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -88.31000000000522,
+  "value": 768215.4299999992,
+  "max_pos_lots": 100.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -4.293500000000102,
+  "value": 47267.06900000009,
+  "max_pos_lots": 20.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -7.926999999999715,
+  "value": 86942.4860000003,
+  "max_pos_lots": 27.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -2.150500000000051,
+  "value": 31111.740999999995,
+  "max_pos_lots": 14.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 3.5625,
+  "value": 5322.829999999999,
+  "max_pos_lots": 35.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -25.750000000003723,
+  "value": 363603.4950000015,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -0.9440000000000417,
+  "value": 12062.708000000002,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -4.778999999999961,
+  "value": 59734.961000000025,
+  "max_pos_lots": 44.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -0.43399999999997085,
+  "value": 8548.101999999995,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 1.9899999999997249,
+  "value": 7017.494999999996,
+  "max_pos_lots": 65.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -11.467500000005515,
+  "value": 281436.93000000244,
+  "max_pos_lots": 80.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -0.8725000000001053,
+  "value": 43046.13100000004,
+  "max_pos_lots": 21.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -4.103000000000645,
+  "value": 133717.30800000046,
+  "max_pos_lots": 50.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": 0.10900000000002308,
+  "value": 31046.719000000023,
+  "max_pos_lots": 22.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 8.687499999999964,
+  "value": 4932.78,
+  "max_pos_lots": 125.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -56.192500000010824,
+  "value": 755022.600000011,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -0.001999999999966917,
+  "value": 6232.637999999999,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -3.491000000000014,
+  "value": 88314.60400000012,
+  "max_pos_lots": 32.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -0.13399999999994705,
+  "value": 7665.945999999996,
+  "max_pos_lots": 8.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 3.384999999999877,
+  "value": 3181.4900000000007,
+  "max_pos_lots": 50.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -22.59000000000475,
+  "value": 416396.4199999981,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -0.21299999999997965,
+  "value": 4754.0549999999985,
+  "max_pos_lots": 7.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -6.604499999999632,
+  "value": 125802.18900000045,
+  "max_pos_lots": 35.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -0.21299999999997965,
+  "value": 4754.0549999999985,
+  "max_pos_lots": 7.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 0.5474999999998005,
+  "value": 62593.950000000055,
+  "max_pos_lots": 110.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -15.472500000006278,
+  "value": 457590.0000000003,
+  "max_pos_lots": 90.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -5.632000000000062,
+  "value": 69687.30000000008,
+  "max_pos_lots": 14.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -28.604000000000156,
+  "value": 200629.3159999997,
+  "max_pos_lots": 46.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -2.9319999999998956,
+  "value": 43688.17999999999,
+  "max_pos_lots": 20.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": -7.500000000000384,
+  "value": 90310.6100000002,
+  "max_pos_lots": 110.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -134.59000000001996,
+  "value": 1121232.4000000132,
+  "max_pos_lots": 90.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -0.8180000000000334,
+  "value": 15552.333999999993,
+  "max_pos_lots": 10.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -6.229000000000504,
+  "value": 124047.53000000013,
+  "max_pos_lots": 44.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -0.3400000000000212,
+  "value": 15062.852000000004,
+  "max_pos_lots": 10.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 3.3250000000001876,
+  "value": 20849.180000000015,
+  "max_pos_lots": 80.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -14.870000000010478,
+  "value": 537314.3999999963,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": 0.06864000000001624,
+  "value": 1159.1860800000002,
+  "max_pos_lots": 5.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -1.8720000000001278,
+  "value": 22161.50352,
+  "max_pos_lots": 18.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": 0.06864000000001624,
+  "value": 1159.1860800000002,
+  "max_pos_lots": 5.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 1.981199999999717,
+  "value": 15292.367999999999,
+  "max_pos_lots": 50.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -10.997999999999593,
+  "value": 72346.02959999997,
+  "max_pos_lots": 60.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -0.903060000000039,
+  "value": 12006.68904,
+  "max_pos_lots": 8.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -3.511755000000093,
+  "value": 39785.48801999998,
+  "max_pos_lots": 30.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -0.6655499999999392,
+  "value": 8371.494089999998,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 2.753549999998313,
+  "value": 7897.912200000001,
+  "max_pos_lots": 90.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -6.329249999998979,
+  "value": 132173.63640000005,
+  "max_pos_lots": 75.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -0.7482000000001108,
+  "value": 10452.746159999997,
+  "max_pos_lots": 18.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 0.012899999999717693,
+  "value": 5090.649599999999,
+  "max_pos_lots": 25.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": 0.6191999999991822,
+  "value": 40046.0376,
+  "max_pos_lots": 35.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -0.0922199999999549,
+  "value": 2389.8781200000003,
+  "max_pos_lots": 5.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -2.8532550000001677,
+  "value": 49386.11709000004,
+  "max_pos_lots": 25.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -0.351389999999995,
+  "value": 5526.70803,
+  "max_pos_lots": 5.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": -10.032899999999586,
+  "value": 10255.174050000005,
+  "max_pos_lots": 70.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -14.06752499999996,
+  "value": 157448.68470000065,
+  "max_pos_lots": 70.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -1.4674399999999466,
+  "value": 25455.785039999988,
+  "max_pos_lots": 27.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -4.705260000000177,
+  "value": 52840.19016000001,
+  "max_pos_lots": 37.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -0.825520000000008,
+  "value": 20363.609799999987,
+  "max_pos_lots": 24.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 0.4607000000002017,
+  "value": 8314.115200000004,
+  "max_pos_lots": 50.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -23.058800000000367,
+  "value": 218564.38279999973,
+  "max_pos_lots": 90.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "power2",
+  "pnl": -0.12605999999999185,
+  "value": 1280.8587000000002,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "power2",
+  "pnl": -2.2347599999999694,
+  "value": 20599.786680000012,
+  "max_pos_lots": 26.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "power2",
+  "pnl": -0.10295999999999594,
+  "value": 1091.1172800000004,
+  "max_pos_lots": 5.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "power2",
+  "pnl": 0.9999000000000109,
+  "value": 5225.741399999998,
+  "max_pos_lots": 55.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "power2",
+  "pnl": -6.57195000000074,
+  "value": 74990.37480000006,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -1.6240000000000385,
+  "value": 12822.07400000001,
+  "max_pos_lots": 11.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -5.148499999999691,
+  "value": 44674.120999999985,
+  "max_pos_lots": 23.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -1.004999999999951,
+  "value": 7291.6290000000035,
+  "max_pos_lots": 12.000000000000002
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 1.107499999999959,
+  "value": 1821.9199999999996,
+  "max_pos_lots": 45.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -15.740000000001807,
+  "value": 161894.74499999947,
+  "max_pos_lots": 70.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -10.1414999999997,
+  "value": 121283.43400000004,
+  "max_pos_lots": 39.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -9.757000000000104,
+  "value": 150213.6429999997,
+  "max_pos_lots": 42.99999999999999
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -3.6699999999998063,
+  "value": 72936.76900000006,
+  "max_pos_lots": 32.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": -3.219999999999942,
+  "value": 8663.145000000002,
+  "max_pos_lots": 45.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -64.50000000000742,
+  "value": 813036.9400000075,
+  "max_pos_lots": 100.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": 15.691500000000048,
+  "value": 189482.19699999975,
+  "max_pos_lots": 46.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": 14.62499999999983,
+  "value": 197880.8190000001,
+  "max_pos_lots": 48.00000000000001
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": 23.1520000000001,
+  "value": 102955.51299999995,
+  "max_pos_lots": 44.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 11.382499999998252,
+  "value": 66639.44499999992,
+  "max_pos_lots": 195.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -296.11250000000587,
+  "value": 1153803.855000003,
+  "max_pos_lots": 145.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -5.000000000000028,
+  "value": 66072.11199999982,
+  "max_pos_lots": 30.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 5.879999999999029,
+  "value": 57712.71999999999,
+  "max_pos_lots": 55.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": 8.239999999999839,
+  "value": 163396.44,
+  "max_pos_lots": 55.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -7.102499999999836,
+  "value": 75846.01000000023,
+  "max_pos_lots": 39.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -1.777499999999847,
+  "value": 207011.01500000028,
+  "max_pos_lots": 55.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -2.859999999999985,
+  "value": 52087.130000000085,
+  "max_pos_lots": 33.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 1.162499999999909,
+  "value": 21268.224999999995,
+  "max_pos_lots": 45.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -15.162500000002595,
+  "value": 982778.1250000115,
+  "max_pos_lots": 100.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": 38.415999999998945,
+  "value": 129930.50800000012,
+  "max_pos_lots": 68.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": 40.3739999999997,
+  "value": 270054.6239999999,
+  "max_pos_lots": 82.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": 31.24799999999992,
+  "value": 105780.14400000004,
+  "max_pos_lots": 58.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 14.079999999998392,
+  "value": 65577.11999999995,
+  "max_pos_lots": 105.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -145.4100000000207,
+  "value": 1427903.0200000028,
+  "max_pos_lots": 130.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -0.1154250000000161,
+  "value": 9917.296050000003,
+  "max_pos_lots": 17.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 2.907000000000153,
+  "value": 11150.63925,
+  "max_pos_lots": 60.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -0.7908750000003693,
+  "value": 36840.66750000008,
+  "max_pos_lots": 75.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -0.43151999999979296,
+  "value": 6506.124480000019,
+  "max_pos_lots": 15.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -1.7147700000001578,
+  "value": 51170.80043999988,
+  "max_pos_lots": 29.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -0.3819299999999828,
+  "value": 12270.034560000013,
+  "max_pos_lots": 15.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 2.9753999999995813,
+  "value": 8427.9945,
+  "max_pos_lots": 110.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -5.959500000002322,
+  "value": 167754.5223000006,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -12.92389499999959,
+  "value": 111875.79467999986,
+  "max_pos_lots": 40.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -16.513980000000977,
+  "value": 160149.08591000034,
+  "max_pos_lots": 45.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -10.010589999999837,
+  "value": 72094.74163000008,
+  "max_pos_lots": 31.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": -6.027999999999565,
+  "value": 31401.98235000003,
+  "max_pos_lots": 155.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-05_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-05",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -186.14532500000342,
+  "value": 896312.8140999964,
+  "max_pos_lots": 110.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -1.542000000000101,
+  "value": 19576.657000000017,
+  "max_pos_lots": 14.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -3.4500000000000597,
+  "value": 56423.36200000002,
+  "max_pos_lots": 25.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -0.9374999999999785,
+  "value": 12623.583000000004,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 9.827499999999873,
+  "value": 10056.619999999994,
+  "max_pos_lots": 75.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -8.292500000002406,
+  "value": 206318.26999999967,
+  "max_pos_lots": 85.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -9.790000000000163,
+  "value": 111786.23099999983,
+  "max_pos_lots": 33.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -14.449500000000548,
+  "value": 165630.27000000002,
+  "max_pos_lots": 37.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -4.373999999999761,
+  "value": 67451.96000000004,
+  "max_pos_lots": 23.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 8.045000000000073,
+  "value": 5053.049999999998,
+  "max_pos_lots": 40.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -75.16750000001483,
+  "value": 733665.2200000056,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -3.621999999999787,
+  "value": 40528.03199999999,
+  "max_pos_lots": 19.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -7.631000000000405,
+  "value": 85033.45700000013,
+  "max_pos_lots": 26.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -1.899999999999888,
+  "value": 22186.469999999976,
+  "max_pos_lots": 15.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 4.135000000000218,
+  "value": 2270.87,
+  "max_pos_lots": 45.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -17.267500000007274,
+  "value": 352361.8900000024,
+  "max_pos_lots": 100.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -1.5949999999999633,
+  "value": 27141.339000000044,
+  "max_pos_lots": 13.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -4.417499999999762,
+  "value": 58250.35599999988,
+  "max_pos_lots": 30.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -1.1609999999999374,
+  "value": 23389.932999999983,
+  "max_pos_lots": 13.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": -0.09250000000015035,
+  "value": 3903.1800000000026,
+  "max_pos_lots": 50.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -13.060000000001509,
+  "value": 204965.30000000042,
+  "max_pos_lots": 80.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -9.745999999999864,
+  "value": 93647.66099999995,
+  "max_pos_lots": 28.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -16.643000000000384,
+  "value": 146038.9389999995,
+  "max_pos_lots": 38.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -8.30700000000008,
+  "value": 63117.83200000007,
+  "max_pos_lots": 23.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 9.090000000000018,
+  "value": 19596.24999999999,
+  "max_pos_lots": 60.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -88.0450000000033,
+  "value": 767883.4649999993,
+  "max_pos_lots": 100.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -4.2175000000000855,
+  "value": 46703.623000000065,
+  "max_pos_lots": 20.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -8.06999999999993,
+  "value": 86710.75100000025,
+  "max_pos_lots": 26.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -2.057500000000069,
+  "value": 30078.59700000001,
+  "max_pos_lots": 14.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 3.5625,
+  "value": 5322.829999999999,
+  "max_pos_lots": 35.0
+ },
+ {
+  "tape": "AAVEUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "AAVEUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -25.89500000000325,
+  "value": 363135.8800000016,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -0.9440000000000417,
+  "value": 12062.708000000002,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -4.842000000000098,
+  "value": 59830.07599999999,
+  "max_pos_lots": 44.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -0.43399999999997085,
+  "value": 8548.101999999995,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 1.9899999999997249,
+  "value": 7017.494999999996,
+  "max_pos_lots": 65.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -11.427500000005608,
+  "value": 280938.3900000024,
+  "max_pos_lots": 80.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -0.9155000000000904,
+  "value": 42898.70400000004,
+  "max_pos_lots": 21.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -3.9825000000005915,
+  "value": 134064.9840000004,
+  "max_pos_lots": 50.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": 0.0840000000000174,
+  "value": 30972.11400000002,
+  "max_pos_lots": 22.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 8.687499999999964,
+  "value": 4932.78,
+  "max_pos_lots": 125.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -56.19250000001105,
+  "value": 754282.9300000108,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -0.001999999999966917,
+  "value": 6232.637999999999,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -3.6260000000000616,
+  "value": 88081.76400000013,
+  "max_pos_lots": 32.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -0.13399999999994705,
+  "value": 7665.945999999996,
+  "max_pos_lots": 8.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 3.384999999999877,
+  "value": 3181.4900000000007,
+  "max_pos_lots": 50.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -22.680000000004895,
+  "value": 414382.50999999803,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -0.21299999999997965,
+  "value": 4754.0549999999985,
+  "max_pos_lots": 7.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -5.071499999999858,
+  "value": 125766.52500000052,
+  "max_pos_lots": 37.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -0.21299999999997965,
+  "value": 4754.0549999999985,
+  "max_pos_lots": 7.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 0.5924999999998732,
+  "value": 62593.90500000006,
+  "max_pos_lots": 110.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -15.637500000005673,
+  "value": 455640.8250000003,
+  "max_pos_lots": 90.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -5.632000000000062,
+  "value": 69687.30000000008,
+  "max_pos_lots": 14.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -26.77800000000093,
+  "value": 199137.81399999972,
+  "max_pos_lots": 49.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -2.9059999999998567,
+  "value": 43894.74999999999,
+  "max_pos_lots": 20.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": -7.500000000000384,
+  "value": 90310.6100000002,
+  "max_pos_lots": 110.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -134.83500000001902,
+  "value": 1119751.9700000132,
+  "max_pos_lots": 90.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -0.8260000000000147,
+  "value": 15552.325999999992,
+  "max_pos_lots": 10.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -5.8150000000008575,
+  "value": 123667.97000000029,
+  "max_pos_lots": 47.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -0.3400000000000212,
+  "value": 15062.852000000004,
+  "max_pos_lots": 10.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 3.3250000000001876,
+  "value": 20849.180000000015,
+  "max_pos_lots": 80.0
+ },
+ {
+  "tape": "NEARUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "NEARUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -14.930000000009514,
+  "value": 536633.0599999969,
+  "max_pos_lots": 95.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": 0.06864000000001624,
+  "value": 1159.1860800000002,
+  "max_pos_lots": 5.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -1.8595200000002592,
+  "value": 21831.332639999997,
+  "max_pos_lots": 18.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": 0.06864000000001624,
+  "value": 1159.1860800000002,
+  "max_pos_lots": 5.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 1.981199999999717,
+  "value": 15292.367999999999,
+  "max_pos_lots": 50.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -12.16799999999921,
+  "value": 71107.73279999995,
+  "max_pos_lots": 65.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -0.9369899999999802,
+  "value": 12006.61857,
+  "max_pos_lots": 8.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -3.2794650000001297,
+  "value": 38821.95692999999,
+  "max_pos_lots": 28.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -0.6864299999999162,
+  "value": 8371.410569999998,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 2.753549999998313,
+  "value": 7897.912200000001,
+  "max_pos_lots": 90.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -5.820299999999065,
+  "value": 131829.65145000006,
+  "max_pos_lots": 75.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -0.7791599999999335,
+  "value": 9774.185519999997,
+  "max_pos_lots": 13.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": 0.0,
+  "value": 0.0,
+  "max_pos_lots": 0.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 0.012899999999717693,
+  "value": 5090.649599999999,
+  "max_pos_lots": 25.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-12_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-12",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": 1.638299999998651,
+  "value": 38349.89400000001,
+  "max_pos_lots": 35.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -0.0922199999999549,
+  "value": 2389.8781200000003,
+  "max_pos_lots": 5.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -2.90174999999995,
+  "value": 48434.86461000002,
+  "max_pos_lots": 28.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -0.351389999999995,
+  "value": 5526.70803,
+  "max_pos_lots": 5.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": -10.032899999999586,
+  "value": 10255.174050000005,
+  "max_pos_lots": 70.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1100_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -14.055599999999941,
+  "value": 157168.92420000068,
+  "max_pos_lots": 75.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -1.4341199999999432,
+  "value": 24897.61587999999,
+  "max_pos_lots": 27.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -4.328540000000199,
+  "value": 52545.40336,
+  "max_pos_lots": 36.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -0.8513600000000388,
+  "value": 20363.594839999987,
+  "max_pos_lots": 24.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 0.4607000000002017,
+  "value": 8314.115200000004,
+  "max_pos_lots": 50.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1600_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -23.16080000000023,
+  "value": 218020.95399999982,
+  "max_pos_lots": 90.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis",
+  "queue": "riskaverse",
+  "pnl": -0.12605999999999185,
+  "value": 1280.8587000000002,
+  "max_pos_lots": 9.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_gate",
+  "queue": "riskaverse",
+  "pnl": -2.266109999999891,
+  "value": 20527.179420000004,
+  "max_pos_lots": 27.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "aegis_no_join",
+  "queue": "riskaverse",
+  "pnl": -0.10295999999999594,
+  "value": 1091.1172800000004,
+  "max_pos_lots": 5.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_glft_grid",
+  "queue": "riskaverse",
+  "pnl": 0.9999000000000109,
+  "value": 5225.741399999998,
+  "max_pos_lots": 55.0
+ },
+ {
+  "tape": "TRXUSDT_2024-03-20_1900_60m.csv.gz",
+  "symbol": "TRXUSDT",
+  "date": "2024-03-20",
+  "strategy": "hbt_queue_mm",
+  "queue": "riskaverse",
+  "pnl": -6.538950000000725,
+  "value": 74910.69300000006,
+  "max_pos_lots": 95.0
+ }
+]

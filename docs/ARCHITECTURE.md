@@ -292,6 +292,12 @@ simulator, slightly hurts on real data (−0.27 USDT per segment held out,
 t = −4.9); it is kept because the simulator and tournament reward competing
 for flow, and the gate already removes its worst fills.
 
+**Independent check.** Running Aegis inside hftbacktest's own engine on the same
+held-out tapes gives an edge of −0.79 bps (this replay: −0.73), and the result
+barely changes between hftbacktest's probabilistic and risk-averse queue
+models. See `scripts/compare_hftbacktest.py` and README, "Comparison with a
+real product".
+
 **What it cannot show:**
 * market impact and queue displacement by our own size;
 * hidden or iceberg liquidity;
