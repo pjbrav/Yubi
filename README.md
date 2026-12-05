@@ -19,7 +19,7 @@ make run
 ```
 
 `make run` runs the 100-test invariant suite, all four simulator evaluation
-suites (414 sessions, 1.24 M steps), the real-market replay on recorded
+suites (342 sessions, 1.03 M steps), the real-market replay on recorded
 Binance data (a development day and two held-out days), and the benchmarks. Reports go to
 `./reports/`. It picks the runtime automatically, through `scripts/run.sh`:
 
@@ -33,9 +33,9 @@ Both paths run the same `scripts/run_all.sh` with the same environment
 `make run-docker` / `make run-local`, or with `MM_MODE=docker|local sh scripts/run.sh`
 when `make` is not installed.
 
-Measured on a 16-core Windows laptop: Docker path **37 s** with a cached
-image (the very first build adds the base-image pull); local path **43 s**.
-On a 4-core GitHub runner both paths are being re-timed after the latest speed-up. CI (`.github/workflows/ci.yml`) runs both paths
+Measured on a 16-core Windows laptop: Docker path about **40 s** with a cached
+image (the very first build adds the base-image pull); local path about **40 s**.
+The GitHub runner (4 cores, slower, noisy) is re-timed after every push. CI (`.github/workflows/ci.yml`) runs both paths
 on a clean Ubuntu runner on every push and fails if either exceeds 3 minutes.
 
 Without `make` or Git Bash (Windows PowerShell 5.1 has no `&&`):

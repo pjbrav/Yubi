@@ -8,7 +8,7 @@
 A market maker earns the spread from uninformed flow but faces **adverse selection** (informed traders and snipers hit quotes before moves) and **inventory risk** (one-sided flow builds risky positions). Goal: profitable quoting under hard limits against unseen regimes and opponents.
 
 ## 2. Solution Approach with Use Case
-1. `make run` (pinned container, or hash-locked virtualenv without Docker) runs 100 tests, 414 simulated sessions and 1,458 real-data replays in about a minute; CI checks both.
+1. `make run` (pinned container, or hash-locked virtualenv without Docker) runs 100 tests, 342 simulated sessions and 1,458 real-data replays in about a minute; CI checks both.
 2. The agent sees only venue data (book, tape, own fills/orders) and returns place/cancel actions; `serve-stdio` (JSON lines) plugs into tournaments.
 
 **Trade-offs:** makers act one step stale (realistic latency); integer-only ledger, zero dependencies (exact conservation); disjoint, wider out-of-sample (OOS) scenarios.

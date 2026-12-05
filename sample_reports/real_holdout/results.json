@@ -913,8 +913,8 @@
   }
  ],
  "n_jobs": 756,
- "elapsed_s": 7.200212099996861,
- "workers": 16,
+ "elapsed_s": 13.07207280001603,
+ "workers": 4,
  "segment_minutes": 10,
  "step_ms": 250,
  "latency_ms": 25,

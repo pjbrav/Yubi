@@ -7,19 +7,19 @@
   },
   "matching_engine": {
     "ops": 200000,
-    "seconds": 3.1715879999974277,
-    "ops_per_sec": 63059.89302524862,
+    "seconds": 2.309253899991745,
+    "ops_per_sec": 86608.05985895052,
     "fills": 67076,
-    "mean_ns_per_op": 15857.939999987137
+    "mean_ns_per_op": 11546.269499958726
   },
   "agent_latency": {
     "decisions": 6000,
-    "p50_us": 41.2,
-    "p90_us": 81.2,
-    "p99_us": 146.3,
-    "p999_us": 416.0,
-    "max_us": 462.3,
-    "sim_steps_per_sec": 7427.512124055647,
+    "p50_us": 34.3,
+    "p90_us": 40.1,
+    "p99_us": 93.1,
+    "p999_us": 232.0,
+    "max_us": 318.6,
+    "sim_steps_per_sec": 10561.8629434575,
     "violations": 0
   }
 }

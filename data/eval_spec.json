@@ -1,5 +1,5 @@
 {
-  "description": "Default (time-boxed) evaluation spec used by `make run`: sized to finish well inside the 3-minute budget on 2 CPU cores. data/eval_spec_full.json has ~1.6x the seeds for tighter confidence intervals. Scenarios are parameter *distributions*; every seed draws fresh environment parameters. Out-of-sample seeds (10001+) are disjoint from development seeds (1-8) and draw from much wider ranges.",
+  "description": "Default (time-boxed) evaluation spec used by `make run`: sized to finish well inside the 3-minute budget on 2 CPU cores. data/eval_spec_full.json has about 2x the seeds for tighter confidence intervals. Scenarios are parameter *distributions*; every seed draws fresh environment parameters. Out-of-sample seeds (10001+) are disjoint from development seeds (1-8) and draw from much wider ranges.",
   "n_steps": 3000,
   "suites": [
     {
@@ -32,7 +32,7 @@
       ],
       "seeds": [
         10001,
-        10040
+        10030
       ],
       "strategies": [
         "aegis",
@@ -52,7 +52,7 @@
       ],
       "seeds": [
         20001,
-        20006
+        20004
       ],
       "strategies": [
         "aegis",

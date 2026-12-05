@@ -1,6 +1,6 @@
 # Evaluation summary
 
-* runs: **414**, simulated steps: **1,242,000**, wall time: **18.4s** on 16 worker(s)
+* runs: **342**, simulated steps: **1,026,000**, wall time: **29.7s** on 4 worker(s)
 * invariant violations across all runs: **0**
 * PnL in tick-lots, marked to the true fundamental at session end; mean +/- 95% CI across seeds
 
@@ -55,62 +55,62 @@ Paired test, Aegis minus other (common random numbers):
 
 | scenario | strategy | PnL mean +/- CI | Sharpe | MaxDD | edge/lot | toxic share | max abs inv / limit | P(PnL>0) |
 |---|---|---|---|---|---|---|---|---|
-| random | aegis | 30,418 +/- 6,787 | 10.53 | 1,958 | 2.90 | 0.07 | 98/100 | 0.95 |
-| random | naive | 12,035 +/- 6,187 | 2.52 | 10,528 | 0.86 | 0.14 | 100/100 | 0.78 |
-| random | avellaneda | 13,032 +/- 4,227 | 9.90 | 764 | 1.31 | 0.14 | 65/100 | 0.90 |
-| random | glft_grid | 20,685 +/- 26,260 | 1.07 | 12,196 | 2.70 | 0.21 | 162/200 | 0.65 |
+| random | aegis | 33,684 +/- 8,029 | 11.70 | 1,679 | 3.01 | 0.07 | 98/100 | 0.97 |
+| random | naive | 14,797 +/- 6,632 | 3.04 | 8,986 | 1.02 | 0.13 | 100/100 | 0.80 |
+| random | avellaneda | 15,566 +/- 5,200 | 11.56 | 661 | 1.59 | 0.13 | 65/100 | 0.97 |
+| random | glft_grid | 28,497 +/- 34,885 | 1.36 | 11,413 | 5.52 | 0.18 | 132/200 | 0.70 |
 
 Paired test, Aegis minus other (common random numbers):
 
 | vs | scope | mean diff +/- CI | t-stat | Aegis win rate | n |
 |---|---|---|---|---|---|
-| avellaneda | random | 17,386 +/- 4,282 | 8.21 | 0.95 | 40 |
-| avellaneda | **pooled** | 17,386 +/- 4,282 | 8.21 | 0.95 | 40 |
-| glft_grid | random | 9,732 +/- 25,203 | 0.78 | 0.82 | 40 |
-| glft_grid | **pooled** | 9,732 +/- 25,203 | 0.78 | 0.82 | 40 |
-| naive | random | 18,383 +/- 6,465 | 5.75 | 0.93 | 40 |
-| naive | **pooled** | 18,383 +/- 6,465 | 5.75 | 0.93 | 40 |
+| avellaneda | random | 18,118 +/- 5,022 | 7.38 | 0.97 | 30 |
+| avellaneda | **pooled** | 18,118 +/- 5,022 | 7.38 | 0.97 | 30 |
+| glft_grid | random | 5,187 +/- 33,443 | 0.32 | 0.80 | 30 |
+| glft_grid | **pooled** | 5,187 +/- 33,443 | 0.32 | 0.80 | 30 |
+| naive | random | 18,886 +/- 5,940 | 6.50 | 0.93 | 30 |
+| naive | **pooled** | 18,886 +/- 5,940 | 6.50 | 0.93 | 30 |
 
 ## Suite `ablation` (isolated)
 
 | scenario | strategy | PnL mean +/- CI | Sharpe | MaxDD | edge/lot | toxic share | max abs inv / limit | P(PnL>0) |
 |---|---|---|---|---|---|---|---|---|
-| toxic | aegis | 11,274 +/- 1,257 | 9.38 | 561 | 1.91 | 0.08 | 53/100 | 1.00 |
-| toxic | aegis_no_toxicity | 11,676 +/- 1,275 | 10.56 | 776 | 1.68 | 0.10 | 62/100 | 1.00 |
-| toxic | aegis_no_alpha | 11,484 +/- 802 | 9.48 | 677 | 1.82 | 0.09 | 59/100 | 1.00 |
-| toxic | aegis_no_join | 3,185 +/- 1,759 | 3.83 | 514 | 1.84 | 0.10 | 35/100 | 1.00 |
-| jumpy | aegis | 458 +/- 5,180 | 0.80 | 3,577 | 0.84 | 0.07 | 36/100 | 0.50 |
-| jumpy | aegis_no_toxicity | 2,083 +/- 5,315 | 1.52 | 2,843 | 0.49 | 0.10 | 28/100 | 0.67 |
-| jumpy | aegis_no_alpha | -814 +/- 4,070 | 0.20 | 3,510 | 0.31 | 0.09 | 58/100 | 0.17 |
-| jumpy | aegis_no_join | -5,272 +/- 2,673 | -2.11 | 5,697 | -2.86 | 0.20 | 28/100 | 0.00 |
-| trending | aegis | 17,318 +/- 1,455 | 10.18 | 755 | 2.13 | 0.02 | 51/100 | 1.00 |
-| trending | aegis_no_toxicity | 15,841 +/- 1,514 | 14.37 | 589 | 1.93 | 0.03 | 41/100 | 1.00 |
-| trending | aegis_no_alpha | 16,826 +/- 1,615 | 12.01 | 673 | 2.09 | 0.03 | 47/100 | 1.00 |
-| trending | aegis_no_join | 5,477 +/- 1,135 | 5.05 | 693 | 1.90 | 0.04 | 36/100 | 1.00 |
-| random | aegis | 33,102 +/- 19,241 | 10.72 | 2,160 | 3.82 | 0.11 | 58/100 | 1.00 |
-| random | aegis_no_toxicity | 27,854 +/- 22,760 | 8.99 | 3,745 | 2.66 | 0.14 | 67/100 | 0.83 |
-| random | aegis_no_alpha | 32,401 +/- 21,082 | 10.01 | 2,595 | 3.72 | 0.11 | 69/100 | 1.00 |
-| random | aegis_no_join | 17,683 +/- 15,115 | 5.57 | 1,410 | 4.34 | 0.12 | 49/100 | 0.83 |
+| toxic | aegis | 11,814 +/- 1,597 | 10.25 | 545 | 1.92 | 0.10 | 53/100 | 1.00 |
+| toxic | aegis_no_toxicity | 11,879 +/- 2,217 | 11.46 | 696 | 1.70 | 0.11 | 62/100 | 1.00 |
+| toxic | aegis_no_alpha | 11,878 +/- 592 | 10.26 | 642 | 1.83 | 0.11 | 59/100 | 1.00 |
+| toxic | aegis_no_join | 3,838 +/- 2,725 | 4.48 | 495 | 2.08 | 0.11 | 35/100 | 1.00 |
+| jumpy | aegis | 1,810 +/- 7,578 | 1.57 | 3,043 | 1.01 | 0.07 | 36/100 | 0.50 |
+| jumpy | aegis_no_toxicity | 3,903 +/- 7,226 | 2.48 | 2,238 | 0.63 | 0.10 | 28/100 | 0.75 |
+| jumpy | aegis_no_alpha | 417 +/- 6,443 | 0.87 | 2,942 | 0.59 | 0.09 | 32/100 | 0.25 |
+| jumpy | aegis_no_join | -4,712 +/- 4,581 | -1.86 | 5,097 | -2.26 | 0.19 | 28/100 | 0.00 |
+| trending | aegis | 17,660 +/- 1,831 | 10.68 | 781 | 2.18 | 0.02 | 46/100 | 1.00 |
+| trending | aegis_no_toxicity | 16,601 +/- 595 | 15.52 | 480 | 1.99 | 0.03 | 41/100 | 1.00 |
+| trending | aegis_no_alpha | 16,981 +/- 1,650 | 12.59 | 744 | 2.14 | 0.02 | 38/100 | 1.00 |
+| trending | aegis_no_join | 5,430 +/- 2,200 | 5.13 | 747 | 2.12 | 0.04 | 34/100 | 1.00 |
+| random | aegis | 33,663 +/- 22,195 | 14.48 | 1,650 | 3.81 | 0.08 | 49/100 | 1.00 |
+| random | aegis_no_toxicity | 33,405 +/- 22,783 | 12.64 | 1,715 | 3.09 | 0.10 | 58/100 | 1.00 |
+| random | aegis_no_alpha | 34,741 +/- 22,161 | 13.69 | 1,501 | 3.81 | 0.08 | 56/100 | 1.00 |
+| random | aegis_no_join | 17,814 +/- 17,120 | 7.49 | 1,121 | 4.74 | 0.08 | 43/100 | 1.00 |
 
 Paired test, Aegis minus other (common random numbers):
 
 | vs | scope | mean diff +/- CI | t-stat | Aegis win rate | n |
 |---|---|---|---|---|---|
-| aegis_no_alpha | toxic | -210 +/- 572 | -0.94 | 0.33 | 6 |
-| aegis_no_alpha | jumpy | 1,272 +/- 2,443 | 1.34 | 0.50 | 6 |
-| aegis_no_alpha | trending | 492 +/- 932 | 1.36 | 0.67 | 6 |
-| aegis_no_alpha | random | 701 +/- 3,560 | 0.51 | 0.50 | 6 |
-| aegis_no_alpha | **pooled** | 564 +/- 867 | 1.35 | 0.50 | 24 |
-| aegis_no_join | toxic | 8,090 +/- 878 | 23.67 | 1.00 | 6 |
-| aegis_no_join | jumpy | 5,730 +/- 2,954 | 4.98 | 1.00 | 6 |
-| aegis_no_join | trending | 11,841 +/- 1,266 | 24.01 | 1.00 | 6 |
-| aegis_no_join | random | 15,419 +/- 7,468 | 5.30 | 1.00 | 6 |
-| aegis_no_join | **pooled** | 10,270 +/- 2,211 | 9.61 | 1.00 | 24 |
-| aegis_no_toxicity | toxic | -402 +/- 1,180 | -0.87 | 0.17 | 6 |
-| aegis_no_toxicity | jumpy | -1,625 +/- 847 | -4.93 | 0.00 | 6 |
-| aegis_no_toxicity | trending | 1,477 +/- 1,103 | 3.44 | 0.83 | 6 |
-| aegis_no_toxicity | random | 5,248 +/- 8,487 | 1.59 | 0.67 | 6 |
-| aegis_no_toxicity | **pooled** | 1,175 +/- 1,978 | 1.23 | 0.42 | 24 |
+| aegis_no_alpha | toxic | -65 +/- 1,013 | -0.20 | 0.50 | 4 |
+| aegis_no_alpha | jumpy | 1,393 +/- 3,939 | 1.12 | 0.50 | 4 |
+| aegis_no_alpha | trending | 679 +/- 1,535 | 1.40 | 0.75 | 4 |
+| aegis_no_alpha | random | -1,078 +/- 1,811 | -1.88 | 0.25 | 4 |
+| aegis_no_alpha | **pooled** | 233 +/- 871 | 0.57 | 0.50 | 16 |
+| aegis_no_join | toxic | 7,976 +/- 1,427 | 17.65 | 1.00 | 4 |
+| aegis_no_join | jumpy | 6,523 +/- 3,917 | 5.26 | 1.00 | 4 |
+| aegis_no_join | trending | 12,229 +/- 810 | 47.69 | 1.00 | 4 |
+| aegis_no_join | random | 15,848 +/- 13,075 | 3.83 | 1.00 | 4 |
+| aegis_no_join | **pooled** | 10,644 +/- 2,893 | 7.84 | 1.00 | 16 |
+| aegis_no_toxicity | toxic | -66 +/- 2,028 | -0.10 | 0.25 | 4 |
+| aegis_no_toxicity | jumpy | -2,093 +/- 579 | -11.43 | 0.00 | 4 |
+| aegis_no_toxicity | trending | 1,058 +/- 1,667 | 2.01 | 0.75 | 4 |
+| aegis_no_toxicity | random | 258 +/- 3,343 | 0.24 | 0.50 | 4 |
+| aegis_no_toxicity | **pooled** | -211 +/- 910 | -0.49 | 0.38 | 16 |
 
 ## Suite `head_to_head` (head_to_head)
 
